@@ -1,7 +1,7 @@
 from django.shortcuts import render, redirect
 from django.contrib import messages
 from django.db.models import Q 
-from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe
+from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe, Allergen, UserAllergen
 
 def recipes(request):
      # check if user is authenticated
@@ -13,12 +13,14 @@ def recipes(request):
     recipe_types = Type.objects.all()
     prep_times = PrepTime.objects.all()
     cuisines = Cuisine.objects.all()
+    allergens = Allergen.objects.all()
 
     context = {
         'main_ingredients': main_ingredients,
         'recipe_types': recipe_types,
         'prep_times': prep_times,
-        'cuisines': cuisines
+        'cuisines': cuisines,
+        'allergens': allergens
     }
     if request.method == 'POST':
         form = request.POST
@@ -42,6 +44,11 @@ def recipes(request):
                 recipe.recipe_image = form['recipe_image']
             recipe.save()
 
+            # Add allergens
+            allergen_ids = form.getlist('allergens')
+            if allergen_ids:
+                recipe.allergens.add(*allergen_ids)
+
             return redirect('home')
         # handle errors
         except Exception as e:
@@ -54,6 +61,12 @@ def advanced_search(request):
     recipe_types = Type.objects.all()
     prep_times = PrepTime.objects.all()
     cuisines = Cuisine.objects.all()
+    allergens = Allergen.objects.all()
+    
+    # Get user's allergens if logged in
+    user_allergens = []
+    if request.user.is_authenticated:
+        user_allergens = [ua.allergen.id for ua in UserAllergen.objects.filter(user=request.user)]
 
     if request.method == 'POST':
         form = request.POST
@@ -64,7 +77,64 @@ def advanced_search(request):
             Q(recipe_cuisine__cuisine_name__icontains=form['cuisine']) &
             Q(recipe_type__type_name__icontains=form['recipe_type']) & 
             Q(recipe_prep_time__prep_time__icontains=form['prep_time'])  
-        ) 
+        )
+        
+        # Filter out recipes with selected allergens
+        allergen_ids = form.getlist('allergens')
+        if allergen_ids:
+            # Get the allergen names for text search
+            allergen_names = Allergen.objects.filter(id__in=allergen_ids).values_list('name', flat=True)
+            
+            # Create Q objects for each allergen to check marked allergens
+            allergen_q = Q(allergens__id__in=allergen_ids)
+            
+            # Create Q objects for each allergen name to check in text fields
+            for allergen_name in allergen_names:
+                # Check recipe name
+                allergen_q |= Q(recipe_name__icontains=allergen_name)
+                # Check recipe description
+                allergen_q |= Q(recipe_description__icontains=allergen_name)
+                # Check recipe ingredients
+                allergen_q |= Q(recipe_ingredients__icontains=allergen_name)
+                
+                # Also check for common variations of allergen names
+                if allergen_name.lower() == "milk":
+                    allergen_q |= Q(recipe_ingredients__icontains="dairy")
+                    allergen_q |= Q(recipe_ingredients__icontains="cream")
+                    allergen_q |= Q(recipe_ingredients__icontains="butter")
+                    allergen_q |= Q(recipe_ingredients__icontains="cheese")
+                elif allergen_name.lower() == "eggs":
+                    allergen_q |= Q(recipe_ingredients__icontains="egg")
+                    allergen_q |= Q(recipe_ingredients__icontains="mayonnaise")
+                elif allergen_name.lower() == "wheat":
+                    allergen_q |= Q(recipe_ingredients__icontains="flour")
+                    allergen_q |= Q(recipe_ingredients__icontains="bread")
+                    allergen_q |= Q(recipe_ingredients__icontains="pasta")
+                elif allergen_name.lower() == "tree nuts":
+                    allergen_q |= Q(recipe_ingredients__icontains="almond")
+                    allergen_q |= Q(recipe_ingredients__icontains="cashew")
+                    allergen_q |= Q(recipe_ingredients__icontains="walnut")
+                    allergen_q |= Q(recipe_ingredients__icontains="pecan")
+                    allergen_q |= Q(recipe_ingredients__icontains="pistachio")
+                elif allergen_name.lower() == "shellfish":
+                    allergen_q |= Q(recipe_ingredients__icontains="shrimp")
+                    allergen_q |= Q(recipe_ingredients__icontains="crab")
+                    allergen_q |= Q(recipe_ingredients__icontains="lobster")
+                    allergen_q |= Q(recipe_ingredients__icontains="prawn")
+                elif allergen_name.lower() == "fish":
+                    allergen_q |= Q(recipe_ingredients__icontains="salmon")
+                    allergen_q |= Q(recipe_ingredients__icontains="tuna")
+                    allergen_q |= Q(recipe_ingredients__icontains="cod")
+                    allergen_q |= Q(recipe_ingredients__icontains="fish sauce")
+                elif allergen_name.lower() == "soy":
+                    allergen_q |= Q(recipe_ingredients__icontains="soya")
+                    allergen_q |= Q(recipe_ingredients__icontains="tofu")
+                    allergen_q |= Q(recipe_ingredients__icontains="soy sauce")
+                    allergen_q |= Q(recipe_ingredients__icontains="edamame")
+                
+            # Exclude recipes that match any of the allergen conditions
+            recipes = recipes.exclude(allergen_q)
+            
         context = {
             'recipes': recipes,
             'msg': 'Found ' + str(len(recipes)) + ' results for your search query' 
@@ -75,7 +145,9 @@ def advanced_search(request):
         'main_ingredients': main_ingredients,
         'recipe_types': recipe_types,
         'prep_times': prep_times,
-        'cuisines': cuisines
+        'cuisines': cuisines,
+        'allergens': allergens,
+        'user_allergens': user_allergens
     }
     return render(request, 'recipes/search.html', context)
 
@@ -145,12 +217,14 @@ def update_recipe(request, id):
     recipe_types = Type.objects.all()
     prep_times = PrepTime.objects.all()
     cuisines = Cuisine.objects.all()
+    allergens = Allergen.objects.all()
 
     context = {
         'main_ingredients': main_ingredients,
         'recipe_types': recipe_types,
         'prep_times': prep_times,
         'cuisines': cuisines,
+        'allergens': allergens,
         'recipe': recipe
     }
 
@@ -170,6 +244,13 @@ def update_recipe(request, id):
                 recipe.recipe_description = form['recipe_description']
             if form['recipe_image'] != '':
                 recipe.recipe_image = form['recipe_image']
+                
+            # Update allergens
+            recipe.allergens.clear()  # Remove existing allergens
+            allergen_ids = form.getlist('allergens')
+            if allergen_ids:
+                recipe.allergens.add(*allergen_ids)
+                
             # save the recipe    
             recipe.save()
 

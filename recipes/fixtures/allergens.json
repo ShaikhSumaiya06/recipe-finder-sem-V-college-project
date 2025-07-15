@@ -1,0 +1,56 @@
+[
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Peanuts"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Tree Nuts"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Milk"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Eggs"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Fish"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Shellfish"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Soy"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Wheat"
+    }
+  },
+  {
+    "model": "recipes.allergen",
+    "fields": {
+      "name": "Sesame"
+    }
+  }
+] 

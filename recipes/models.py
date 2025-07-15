@@ -39,6 +39,27 @@ class Cuisine(models.Model):
   def __str__(self) -> str:
     return self.cuisine_name
 
+class Allergen(models.Model):
+  id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+  name = models.CharField(max_length=100, unique=True)
+  
+  class Meta:
+    ordering = ('name', )
+    
+  def __str__(self) -> str:
+    return self.name
+
+class UserAllergen(models.Model):
+  id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+  user = models.ForeignKey(User, on_delete=models.CASCADE)
+  allergen = models.ForeignKey(Allergen, on_delete=models.CASCADE)
+  
+  class Meta:
+    unique_together = ('user', 'allergen')
+    
+  def __str__(self) -> str:
+    return f"{self.user.username} - {self.allergen.name}"
+
 class Recipe(models.Model):
   id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
   recipe_author = models.ForeignKey(
@@ -71,6 +92,7 @@ class Recipe(models.Model):
       on_delete=models.CASCADE,
       null=True
   )
+  allergens = models.ManyToManyField(Allergen, blank=True)
   updated_at = models.DateTimeField(auto_now=True)
   created_at = models.DateTimeField(auto_now_add=True)
     

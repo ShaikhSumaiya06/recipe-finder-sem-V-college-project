@@ -81,6 +81,30 @@
     </div>
   </div>
 
+  <!-- Allergen Filter Section -->
+  <div class="row mt-3">
+    <div class="col-12">
+      <h5>Exclude Allergens</h5>
+      <div class="allergen-checkboxes">
+        {% for allergen in allergens %}
+        <div class="form-check form-check-inline">
+          <input
+            class="form-check-input"
+            type="checkbox"
+            name="allergens"
+            value="{{ allergen.id }}"
+            id="allergen_{{ allergen.id }}"
+            {% if allergen.id in user_allergens %}checked{% endif %}
+          >
+          <label class="form-check-label" for="allergen_{{ allergen.id }}">
+            {{ allergen.name }}
+          </label>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </div>
+
   <!-- Submit button -->
   <button class="btn mt-2 btn-outline-success" type="submit">Search</button>
 </form>

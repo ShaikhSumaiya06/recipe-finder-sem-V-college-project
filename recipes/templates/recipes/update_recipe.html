@@ -1,142 +1,148 @@
 
 {% extends 'main.html' %} {% block content %}
+
 <div class="container">
 <form method="post" action="">
   {% csrf_token %}
+  <div class="mb-3">
+    <label for="recipe_name" class="form-label">Recipe Name</label>
+    <input
+      type="text"
+      class="form-control form-control-md"
+      name="recipe_name"
+      placeholder="Enter recipe name..."
+      value="{{ recipe.recipe_name }}"
+      required
+    />
+  </div>
 
-  <div class="row">
-    <!-- First column -->
-    <div class="col-md-6">
-      <div class="mb-3">
-        <label for="recipe_name" class="form-label">Recipe Name</label>
+  <div class="mb-3">
+    <label for="recipe_description" class="form-label">Recipe Description</label>
+    <input
+      type="text"
+      class="form-control form-control-md"
+      name="recipe_description"
+      placeholder="Enter recipe description..."
+      value="{{ recipe.recipe_description }}"
+    />
+  </div>
+
+  <div class="mb-3">
+    <label for="recipe_ingredients" class="form-label">Recipe Ingredients</label>
+    <textarea
+      class="form-control"
+      name="recipe_ingredients"
+      rows="3"
+      placeholder="Enter recipe ingredients..."
+      required
+    >{{ recipe.recipe_ingredients }}</textarea>
+  </div>
+
+  <div class="mb-3">
+    <label for="recipe_method" class="form-label">Recipe Method</label>
+    <textarea
+      class="form-control"
+      name="recipe_method"
+      rows="3"
+      placeholder="Enter recipe method..."
+      required
+    >{{ recipe.recipe_method }}</textarea>
+  </div>
+
+  <div class="mb-3">
+    <label for="recipe_image" class="form-label">Recipe Image URL</label>
+    <input
+      type="text"
+      class="form-control form-control-md"
+      name="recipe_image"
+      placeholder="Enter recipe image URL..."
+      value="{{ recipe.recipe_image }}"
+    />
+  </div>
+
+  <label for="main_ingredient" class="form-label">Main Ingredient</label>
+  <select
+    name="main_ingredient"
+    class="form-select mb-2"
+    aria-label="Default select example"
+    required
+  >
+    <option value="">Select main ingredient</option>
+    {% for ingredient in main_ingredients %}
+    <option value="{{ingredient}}" {% if ingredient == recipe.recipe_main_ingredient %}selected{% endif %}>
+      {{ ingredient }}
+    </option>
+    {% endfor %}
+  </select>
+
+  <label for="cuisine" class="form-label">Cuisine</label>
+  <select
+    name="cuisine"
+    class="form-select mb-2"
+    aria-label="Default select example"
+    required
+  >
+    <option value="">Select cuisine</option>
+    {% for cuisine in cuisines %}
+    <option value="{{cuisine}}" {% if cuisine == recipe.recipe_cuisine %}selected{% endif %}>
+      {{ cuisine }}
+    </option>
+    {% endfor %}
+  </select>
+
+  <label for="recipe_type" class="form-label">Recipe Type</label>
+  <select
+    name="recipe_type"
+    class="form-select mb-2"
+    aria-label="Default select example"
+    required
+  >
+    <option value="">Select recipe type</option>
+    {% for recipe_type in recipe_types %}
+    <option value="{{recipe_type}}" {% if recipe_type == recipe.recipe_type %}selected{% endif %}>
+      {{ recipe_type }}
+    </option>
+    {% endfor %}
+  </select>
+
+  <label for="prep_time" class="form-label">Preparation Time</label>
+  <select
+    name="prep_time"
+    class="form-select mb-2"
+    aria-label="Default select example"
+    required
+  >
+    <option value="">Select preparation time</option>
+    {% for prep_time in prep_times %}
+    <option value="{{prep_time}}" {% if prep_time == recipe.recipe_prep_time %}selected{% endif %}>
+      {{ prep_time }}
+    </option>
+    {% endfor %}
+  </select>
+
+  <!-- Allergen Selection Section -->
+  <div class="mt-3">
+    <h5>Contains Allergens</h5>
+    <div class="allergen-checkboxes">
+      {% for allergen in allergens %}
+      <div class="form-check form-check-inline">
         <input
-          type="text"
-          class="form-control form-control-md"
-          name="recipe_name"
-          required
-          value="{{recipe.recipe_name}}"
-          placeholder="Name of your recipe..."
-        />
-      </div>
-      <div class="mb-3">
-        <label for="recipe_description" class="form-label"
-          >Recipe Description</label
+          class="form-check-input"
+          type="checkbox"
+          name="allergens"
+          value="{{ allergen.id }}"
+          id="allergen_{{ allergen.id }}"
+          {% if allergen in recipe.allergens.all %}checked{% endif %}
         >
-        <input
-          type="text"
-          class="form-control form-control-md"
-          name="recipe_description"
-          value="{{recipe.recipe_description}}"
-          placeholder="Describe your recipe (optional)..."
-        />
+        <label class="form-check-label" for="allergen_{{ allergen.id }}">
+          {{ allergen.name }}
+        </label>
       </div>
-      <div class="mb-3">
-        <label for="recipe_image" class="form-label">Recipe Image</label>
-        <input
-          type="text"
-          class="form-control form-control-md"
-          name="recipe_image"
-          value="{{recipe.recipe_image}}"
-          placeholder="URL of the recipe image (optional)..."
-        />
-      </div>
-      <div class="mb-3">
-        <label for="recipe_method" class="form-label">Recipe Method</label>
-        <textarea
-          class="form-control form-control-md"
-          name="recipe_method"
-          rows="4"
-          required
-          minlength="50"
-          placeholder="Step-by-step method for the recipe..."
-        >{{recipe.recipe_method}}</textarea>
-      </div>
-    </div>
-
-    <!-- Second column -->
-    <div class="col-md-6">
-      <label for="main_ingredient" class="form-label">Main Ingredient</label>
-      <select
-        name="main_ingredient"
-        class="form-select mb-2"
-        aria-label="Default select example"
-      >
-        <option selected value="{{recipe.recipe_main_ingredient}}">
-          {{recipe.recipe_main_ingredient}}
-        </option>
-        {% for ingredient in main_ingredients %} 
-          {% if ingredient != recipe.recipe_main_ingredient %}
-            <option value="{{ingredient}}">{{ ingredient }}</option>
-          {% endif %} 
-        {% endfor %}
-      </select>
-
-      <label for="cuisine" class="form-label">Cuisine</label>
-      <select
-        name="cuisine"
-        class="form-select mb-2"
-        aria-label="Default select example"
-      >
-      <option selected value="{{recipe.recipe_cuisine}}">
-        {{recipe.recipe_cuisine}}
-      </option>
-        {% for cuisine in cuisines %}
-          {% if cuisine != recipe.recipe_cuisine %}
-            <option value="{{cuisine}}">{{ cuisine }}</option>
-          {% endif %} 
-        {% endfor %}
-      </select>
-
-      <label for="recipe_type" class="form-label">Recipe Type</label>
-      <select
-        name="recipe_type"
-        class="form-select mb-2"
-        aria-label="Default select example"
-      >
-      <option selected value="{{recipe.recipe_type}}">
-        {{recipe.recipe_type}}
-      </option>
-        {% for recipe_type in recipe_types %}
-          {% if recipe_type != recipe.recipe_type %}
-          <option value="{{recipe_type}}">{{ recipe_type }}</option>
-          {% endif %} 
-        {% endfor %}
-      </select>
-
-      <label for="prep_time" class="form-label">Preparation Time</label>
-      <select
-        name="prep_time"
-        class="form-select mb-2"
-        aria-label="Default select example"
-      >
-      <option selected value="{{recipe.recipe_prep_time}}">
-        {{recipe.recipe_prep_time}}
-      </option>
-        {% for prep_time in prep_times %}
-          {% if prep_time != recipe.recipe_prep_time %}
-          <option value="{{prep_time}}">{{ prep_time }}</option>
-          {% endif %} 
-        
-        {% endfor %}
-      </select>
-      <div class="mb-3">
-        <label for="recipe_ingredients" class="form-label"
-          >Recipe Ingredients</label
-        >
-        <textarea
-          placeholder="List all ingredients needed..."
-          required
-          minlength="5"
-          class="form-control form-control-md"
-          name="recipe_ingredients"
-          rows="4"
-        >{{recipe.recipe_ingredients}}</textarea>
-      </div>
+      {% endfor %}
     </div>
   </div>
 
-  <!-- Submit button -->
-  <button type="submit" class="btn btn-primary">Submit</button>
+  <button class="btn mt-2 btn-outline-success" type="submit">Update</button>
 </form>
 
 {% if messages %}
