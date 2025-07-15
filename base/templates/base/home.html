@@ -1,0 +1,120 @@
+{% extends 'main.html' %} 
+{% block content %}
+
+<!-- Hero Section -->
+<div class="hero-section">
+  <div class="hero-content">
+    <h1 class="hero-title">Discover Amazing Recipes</h1>
+    <p class="hero-subtitle">Share your culinary creations with the world</p>
+    
+    <!-- Search Section -->
+    <div class="search-container" data-aos="fade-up" data-aos-delay="200">
+      <form method="get" action="{% url 'home' %}" class="search-form" role="search">
+        <div class="search-wrapper">
+          <i class="fas fa-search search-icon"></i>
+          <input
+            class="search-input"
+            type="search"
+            placeholder="Search for recipes, cuisines, or ingredients..."
+            aria-label="Search"
+            name="q"
+            autocomplete="off"
+          />
+          <button class="search-button" type="submit">
+            Search Recipes
+          </button>
+        </div>
+        <div class="search-tags">
+          <span>Popular:</span>
+          <a href="?q=italian" class="tag">Italian</a>
+          <a href="?q=chicken" class="tag">Chicken</a>
+          <a href="?q=vegetarian" class="tag">Vegetarian</a>
+          <a href="?q=dessert" class="tag">Dessert</a>
+        </div>
+      </form>
+    </div>
+
+    <div class="hero-actions">
+      {% if user.is_authenticated %}
+      <a href="{% url 'recipes' %}" class="cta-button">Create Recipe</a>
+      <a href="{% url 'advanced-search' %}" class="cta-button cta-secondary">Advanced Search</a>
+      {% else %}
+      <a href="{% url 'log-in' %}" class="cta-button">Join Now</a>
+      <a href="{% url 'advanced-search' %}" class="cta-button cta-secondary">Advanced Search</a>
+      {% endif %}
+    </div>
+  </div>
+</div>
+
+<!-- Search Message -->
+{% if msg %}
+<div class="search-results">
+  <h2 class="results-title">{{msg}}</h2>
+</div>
+{% endif %}
+
+<!-- Recipe Grid -->
+<div class="container">
+  <div class="recipe-grid">
+    {% for recipe in recipes %}
+    <div class="recipe-card" data-aos="fade-up">
+      <div class="recipe-image-container">
+        <img class="recipe-image" src="{{ recipe.recipe_image }}" alt="{{ recipe.recipe_name }}" loading="lazy"/>
+        <div class="recipe-overlay">
+          <a href="{% url 'recipe-page' recipe.id %}" class="view-recipe-btn">View Recipe</a>
+        </div>
+      </div>
+      
+      <div class="recipe-content">
+        <div class="recipe-header">
+          <h3 class="recipe-title">{{ recipe.recipe_name }}</h3>
+          {% if user.is_superuser or user == recipe.recipe_author %}
+          <div class="recipe-actions">
+            <a href="{% url 'update-recipe' recipe.id %}" class="edit-btn" title="Edit Recipe">
+              <i class="fas fa-edit"></i>
+            </a>
+            <a href="{% url 'delete-recipe' recipe.id %}" class="delete-btn" title="Delete Recipe">
+              <i class="fas fa-trash"></i>
+            </a>
+          </div>
+          {% endif %}
+        </div>
+
+        <p class="recipe-description">
+          {% if recipe.recipe_description %}
+          {{ recipe.recipe_description|truncatechars:100 }}
+          {% else %}
+          No description available
+          {% endif %}
+        </p>
+
+        <div class="recipe-meta">
+          <div class="recipe-author">
+            <i class="fas fa-user"></i>
+            <a href="{% url 'user-profiles' recipe.recipe_author.id %}">{{ recipe.recipe_author }}</a>
+          </div>
+          <div class="recipe-info">
+            <span class="cuisine-tag">{{ recipe.recipe_cuisine }}</span>
+            <span class="prep-time">
+              <i class="fas fa-clock"></i>
+              {{ recipe.recipe_prep_time }}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</div>
+
+<!-- Initialize AOS -->
+<script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true,
+    offset: 100
+  });
+</script>
+
+{% endblock %}
