@@ -1,0 +1,128 @@
+<meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Share</title>
+    <link rel="icon" type="image/x-icon" href="/static/images/favicon.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/static/stylesheets/main.css">
+
+
+{% extends 'main.html' %}
+
+{% block content %}
+<div class="container py-5">
+    <div class="row">
+        <div class="col-12">
+            <!-- Search Results Header -->
+            <div class="card shadow mb-4">
+                <div class="card-body p-4">
+                    <div class="row align-items-center">
+                        <!-- Uploaded Image -->
+                        <div class="col-md-3 mb-4 mb-md-0">
+                            <img src="{{ search_image.url }}" alt="Search Query" class="img-fluid rounded shadow-sm" style="height: 200px; object-fit: cover; width: 100%;">
+                        </div>
+                        
+                        <!-- Search Info -->
+                        <div class="col-md-9">
+                            <h2 class="fw-bold mb-3">Search Results</h2>
+                            <p class="text-muted mb-3">{{ msg }}</p>
+                            
+                            {% if detected_items %}
+                            <div class="mb-4">
+                                <h3 class="text-muted small mb-2">Detected in image:</h3>
+                                <div class="d-flex flex-wrap gap-2">
+                                    {% for item in detected_items %}
+                                    <span class="badge bg-primary bg-opacity-10 text-primary">
+                                        {{ item }}
+                                    </span>
+                                    {% endfor %}
+                                </div>
+                            </div>
+                            {% endif %}
+                            
+                            <a href="{% url 'image-search' %}" class="btn btn-primary d-inline-flex align-items-center">
+                                <svg class="me-2" style="width: 1rem; height: 1rem;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                                </svg>
+                                Try Another Search
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recipe Grid -->
+            {% if recipes %}
+            <div class="row g-4">
+                {% for recipe in recipes %}
+                <div class="col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm hover-shadow-lg transition">
+                        <div style="height: 200px; overflow: hidden;">
+                            <img class="card-img-top h-100 w-100" src="{{ recipe.recipe_image.url }}" alt="{{ recipe.recipe_name }}" style="object-fit: cover;">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title h5 fw-semibold mb-2">{{ recipe.recipe_name }}</h3>
+                            <p class="card-text text-muted small mb-3" style="display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;">
+                                {{ recipe.recipe_description }}
+                            </p>
+                            
+                            <div class="mb-3">
+                                {% if recipe.recipe_cuisine %}
+                                <span class="badge bg-warning bg-opacity-10 text-warning me-2">
+                                    {{ recipe.recipe_cuisine }}
+                                </span>
+                                {% endif %}
+                                {% if recipe.recipe_type %}
+                                <span class="badge bg-success bg-opacity-10 text-success me-2">
+                                    {{ recipe.recipe_type }}
+                                </span>
+                                {% endif %}
+                                {% if recipe.recipe_prep_time %}
+                                <span class="badge bg-purple bg-opacity-10 text-purple">
+                                    {{ recipe.recipe_prep_time }}
+                                </span>
+                                {% endif %}
+                            </div>
+                            
+                            <a href="{% url 'recipe' recipe.id %}" 
+                               class="btn btn-link text-primary p-0 d-inline-flex align-items-center">
+                                View Recipe
+                                <svg class="ms-1" style="width: 1rem; height: 1rem;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+            {% else %}
+            <div class="text-center py-5">
+                <div class="d-inline-flex align-items-center justify-content-center bg-warning bg-opacity-10 rounded-circle mb-3" style="width: 4rem; height: 4rem;">
+                    <svg class="text-warning" style="width: 2rem; height: 2rem;" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
+                    </svg>
+                </div>
+                <h3 class="h4 fw-medium text-dark mb-2">No Recipes Found</h3>
+                <p class="text-muted">We couldn't find any recipes that match your image. Try uploading a different image.</p>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+
+<style>
+.hover-shadow-lg {
+    transition: box-shadow 0.3s ease;
+}
+.hover-shadow-lg:hover {
+    box-shadow: 0 1rem 3rem rgba(0,0,0,.175)!important;
+}
+.text-purple {
+    color: #6f42c1;
+}
+.bg-purple {
+    background-color: #6f42c1;
+}
+</style>
+{% endblock %} 

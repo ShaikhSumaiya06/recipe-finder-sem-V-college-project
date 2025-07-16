@@ -36,11 +36,11 @@
 
     <div class="hero-actions">
       {% if user.is_authenticated %}
-      <a href="{% url 'recipes' %}" class="cta-button">Create Recipe</a>
-      <a href="{% url 'advanced-search' %}" class="cta-button cta-secondary">Advanced Search</a>
+      <a href="{% url 'create-recipe' %}" class="cta-button">Create Recipe</a>
+      <a href="{% url 'search' %}" class="cta-button cta-secondary">Advanced Search</a>
       {% else %}
       <a href="{% url 'log-in' %}" class="cta-button">Join Now</a>
-      <a href="{% url 'advanced-search' %}" class="cta-button cta-secondary">Advanced Search</a>
+      <a href="{% url 'search' %}" class="cta-button cta-secondary">Advanced Search</a>
       {% endif %}
     </div>
   </div>
@@ -59,9 +59,9 @@
     {% for recipe in recipes %}
     <div class="recipe-card" data-aos="fade-up">
       <div class="recipe-image-container">
-        <img class="recipe-image" src="{{ recipe.recipe_image }}" alt="{{ recipe.recipe_name }}" loading="lazy"/>
+        <img class="recipe-image" src="{{ recipe.recipe_image.url }}" alt="{{ recipe.recipe_name }}" loading="lazy"/>
         <div class="recipe-overlay">
-          <a href="{% url 'recipe-page' recipe.id %}" class="view-recipe-btn">View Recipe</a>
+          <a href="{% url 'recipe' recipe.id %}" class="view-recipe-btn">View Recipe</a>
         </div>
       </div>
       
@@ -91,7 +91,11 @@
         <div class="recipe-meta">
           <div class="recipe-author">
             <i class="fas fa-user"></i>
-            <a href="{% url 'user-profiles' recipe.recipe_author.id %}">{{ recipe.recipe_author }}</a>
+            {% if recipe.recipe_author %}
+            <span>{{ recipe.recipe_author }}</span>
+            {% else %}
+            <span>Anonymous</span>
+            {% endif %}
           </div>
           <div class="recipe-info">
             <span class="cuisine-tag">{{ recipe.recipe_cuisine }}</span>

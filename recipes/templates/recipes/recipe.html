@@ -43,7 +43,7 @@
   .recipe-image-container {
     position: relative;
     width: 100%;
-    max-width: 800px;
+
     margin: 0 auto 3rem;
     border-radius: 16px;
     overflow: hidden;
@@ -169,7 +169,7 @@
 
   <div class="recipe-image-container">
     {% if recipe.recipe_image %}
-    <img class="recipe-image" src="{{recipe.recipe_image}}" alt="{{ recipe.recipe_name }}" />
+    <img class="recipe-image" src="{{recipe.recipe_image.url}}" alt="{{ recipe.recipe_name }}" />
     {% else %}
     <p>no image</p>
     {% endif %}

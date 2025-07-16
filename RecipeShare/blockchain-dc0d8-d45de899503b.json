@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "blockchain-dc0d8",
+  "private_key_id": "d45de899503b75cc1f3041f05f032adb19f5ed4c",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCeUVQ9Xm41+8o4\n/m7nFz3AQXt3xB0zWTc6knnBZsYZqm/yIQUDOwXVx8HFD1t1vU3tfzdTDwh7VV8e\nd7NkycG5IFKAdci/13CsnFuzNDZZUQvReSHrtjqiGVGHl5A8R8aB9meeQbNsLARH\nknVNpJj8KeVJxdoQJMnQ7k0SaK88Z60qnjxtABvtZyk45idTOIeevXg4Epcwn8pk\nQ0793mgprqRSUFXuCmZXmRqKd6GE1pXp6V4GpVUBrWVnsNNFZybEn7mBcFy45Ad5\nfnZNZmMSa/uBSr++W3yoB2BfJNsysNRyMImsDqC14YEZngAh5wV9mu4fFFmx4YU4\n4cRU941xAgMBAAECggEABjjUvZDmXKV5S6o6OK3p51JB555tdfac/4BBHAstoKJ/\nzrPVnKXw8B3ItujIQI7j6JnUYyWgp0I4oDvcypdmtbkeub3UGcmkiLztAK4kYngk\nMmnj93DPvWeooKwILX2C2g0EtcxH7Vz0frPNLucK/FwQ9UhUlK5X2fSuBdnXfm4j\nC/maONxjb8HLdma1neQZI6yr8s7Ls5RaRxsqRpVwdeOJR/O8K72nab0xzJpw8vej\nAu/ZrKRV2Av4H+p2msbmhvnESrAGXWgveTe1ojox4zaJvBCxOZVYF6vxfkVAl8LD\nQLx1p38SCZC65PVf+zQjX/HMxFr3976u3HW/BPGGrQKBgQDLw458WEhF0t2TlUQp\n9cBZ9KgEYS9UCSYQd+9r53VbG37ZFq8hyxLaOtKbs6J0ienmrW+fTGfaKtui+/VD\nat9puzUEZ5UjMhUcUxbGHHrf5hgStFCa8ycKMCkcSjILNnE7Y447bR9MYkoGApZ9\nKchqJUddhd5DGVHfe+GQPvufpQKBgQDG50SRVdqW0iv0eEkbNSeHQ63BDzQ8gyUJ\ny0P4nvqd308ASObmeUlr4VFuqc3PfGJxFrrqXdL7eDYfrqPM1jiXg3ilPhVN7b50\nxfx1aWgjl3hgbdYHza2Hg1RfWAJL5D1ZqjEZQli3feGmw5zD47UYEHaZeUSbcUVv\nfFNP/ccM3QKBgE9+m7gnOQsEmS1arp0wIzr1GBedUrmWWCNUpzORuVcyAuruzqSA\ndXpuOHxGOLr+kyJLx6B+ToXu8oFDiwwiRccaIjT1tFlm0JWcVOY1djqjqgCiGFBb\nTH/NCjzfNWbqdoKU9Ih6qhtCvV5a5Bswkd/Xa2AxOeUzm5101ytPZxuBAoGAdTkX\nUBApI3n6Lbo2W7KX+UAJxx4Oyxr/WSZSiNQpH6HcDW7ppisU+l9wfqfUg9PqsHuU\n7UsebNYMD9/86VvXPnRdRgWwyJy1Al0szIWyukcqyqnw2eh9vL/JmedkcxWwkoeb\nKCfR4VJvCrl+SnSI5gXN3+V4aaP4KBw9fYczKIECgYEAiYXkJYIjgeKIKTQglOUN\nd6MxzA5ycGzhe4xXsODmoaUUTajVcpoU8uY3yELIdZi8j2EkmLF4S5IUG79xHSuU\nfolRexVBZpL+hr6ch9MlBGxLlLd0fWXdOwoc8c3gECzQFoYVqTvrGoSvYSotj+Ve\nhemIcF4ELhURKZFyqxOPlks=\n-----END PRIVATE KEY-----\n",
+  "client_email": "vision-access@blockchain-dc0d8.iam.gserviceaccount.com",
+  "client_id": "107356899459253589738",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/vision-access%40blockchain-dc0d8.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

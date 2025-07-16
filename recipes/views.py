@@ -1,7 +1,17 @@
 from django.shortcuts import render, redirect
 from django.contrib import messages
 from django.db.models import Q 
-from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe, Allergen, UserAllergen
+from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe, Allergen, UserAllergen, ImageSearchQuery
+from django.core.files.storage import default_storage
+from django.core.files.base import ContentFile
+import json
+import logging
+import os
+from PIL import Image
+import io
+import tempfile
+
+logger = logging.getLogger(__name__)
 
 def recipes(request):
      # check if user is authenticated
@@ -40,8 +50,8 @@ def recipes(request):
             # include optional fields if they exist
             if form['recipe_description'] != '':
                 recipe.recipe_description = form['recipe_description']
-            if form['recipe_image'] != '':
-                recipe.recipe_image = form['recipe_image']
+            if 'recipe_image' in request.FILES:
+                recipe.recipe_image = request.FILES['recipe_image']
             recipe.save()
 
             # Add allergens
@@ -242,23 +252,20 @@ def update_recipe(request, id):
             # include optional fields if they exist
             if form['recipe_description'] != '':
                 recipe.recipe_description = form['recipe_description']
-            if form['recipe_image'] != '':
-                recipe.recipe_image = form['recipe_image']
-                
+            if 'recipe_image' in request.FILES:
+                recipe.recipe_image = request.FILES['recipe_image']
+
             # Update allergens
             recipe.allergens.clear()  # Remove existing allergens
             allergen_ids = form.getlist('allergens')
             if allergen_ids:
                 recipe.allergens.add(*allergen_ids)
                 
-            # save the recipe    
             recipe.save()
-
-            return redirect('home')
-        # handle errors
+            return redirect('recipe', id=id)
         except Exception as e:
             messages.warning(request, e)
-
+            
     return render(request, 'recipes/update_recipe.html', context)
 
 def delete_recipe(request, id):
@@ -275,3 +282,69 @@ def delete_recipe(request, id):
     else:
         context = {'error': 'You are not authorized to delete this recipe'}
         return render(request, 'error.html', context)
+
+def image_search(request):
+    """Handle image-based recipe search using CLIP and FAISS"""
+    if request.method == 'POST' and request.FILES.get('image'):
+        try:
+            # Save the uploaded image temporarily
+            uploaded_image = request.FILES['image']
+            
+            # Create a temporary ImageSearchQuery to extract features
+            search_query = ImageSearchQuery(
+                user=request.user,
+                query_image=uploaded_image
+            )
+            search_query.save()  # This will extract features
+            
+            # Get features from the search query
+            query_features = search_query.extract_image_features()
+            
+            if not query_features:
+                messages.error(request, "Could not process the uploaded image. Please try another image.")
+                return render(request, 'recipes/image_search.html')
+            
+            # Find similar recipes using FAISS
+            similar_recipes = Recipe.find_similar_recipes(
+                query_features=query_features,
+                threshold=0.3,  # Lower threshold for more results
+                max_results=10
+            )
+            
+            context = {
+                'results': [],
+                'query_image': search_query.query_image,
+                'msg': 'No matching recipes found. Try another image.'
+            }
+            
+            if similar_recipes:
+                # Format results
+                results = []
+                for match in similar_recipes:
+                    recipe = match['recipe']
+                    score = match['score']
+                    
+                    results.append({
+                        'recipe': recipe,
+                        'score': f"{score:.2%}",
+                        'match_details': [
+                            f"Visual similarity score: {score:.2%}",
+                            f"Recipe type: {recipe.recipe_type}",
+                            f"Main ingredient: {recipe.recipe_main_ingredient}",
+                            f"Cuisine: {recipe.recipe_cuisine}"
+                        ]
+                    })
+
+                context.update({
+                    'results': results,
+                    'msg': f'Found {len(results)} visually similar recipes'
+                })
+            
+            return render(request, 'recipes/image_search_results.html', context)
+
+        except Exception as e:
+            logger.error(f"Error in image search: {str(e)}")
+            messages.error(request, "An error occurred during image search. Please try again.")
+            return render(request, 'recipes/image_search.html', {'error': str(e)})
+
+    return render(request, 'recipes/image_search.html')

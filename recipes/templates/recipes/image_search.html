@@ -1,0 +1,67 @@
+{% extends 'main.html' %}
+
+{% block content %}
+<div class="container mt-4">
+    <h2>Recipe Image Search</h2>
+    
+    <!-- Image Upload Form -->
+    <div class="card mb-4">
+        <div class="card-body">
+            <form method="POST" enctype="multipart/form-data">
+                {% csrf_token %}
+                <div class="form-group">
+                    <label for="image">Upload a food image:</label>
+                    <input type="file" class="form-control-file" id="image" name="image" accept="image/*" required>
+                </div>
+                <button type="submit" class="btn btn-primary mt-2">Search Recipes</button>
+            </form>
+        </div>
+    </div>
+
+    {% if results %}
+    <!-- Search Results -->
+    <div class="row">
+        <!-- Query Image -->
+        <div class="col-md-4 mb-4">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">Your Search Image</h5>
+                </div>
+                <img src="{{ query_image.url }}" class="card-img-top" alt="Search Image">
+            </div>
+        </div>
+
+        <!-- Results List -->
+        <div class="col-md-8">
+            <h3>{{ msg }}</h3>
+            {% for result in results %}
+            <div class="card mb-3">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img src="{{ result.recipe.recipe_image.url }}" class="img-fluid rounded-start" alt="{{ result.recipe.recipe_name }}">
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">{{ result.recipe.recipe_name }}</h5>
+                            <p class="card-text">
+                                <small class="text-muted">Match Score: {{ result.score }}</small>
+                            </p>
+                            
+                            <!-- Match Details -->
+                            <div class="match-details">
+                                {% for detail in result.match_details %}
+                                <p class="mb-1"><small>{{ detail }}</small></p>
+                                {% endfor %}
+                            </div>
+                            
+                            <a href="{% url 'recipe' result.recipe.id %}" class="btn btn-sm btn-primary mt-2">View Recipe</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %} 

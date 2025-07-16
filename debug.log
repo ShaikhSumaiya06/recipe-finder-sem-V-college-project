@@ -1,0 +1,1493 @@
+INFO 2025-07-16 12:45:33,305 autoreload 27768 32108 Watching for file changes with StatReloader
+INFO 2025-07-16 12:46:44,396 basehttp 27768 10964 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28747
+INFO 2025-07-16 12:46:44,490 basehttp 27768 10964 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:46:46,941 log 27768 17216 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:46:46,942 basehttp 27768 17216 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 12:46:56,981 models 27768 17216 Error during Vision API calls: 403 This API method requires billing to be enabled. Please enable billing on project #40590844521 by visiting https://console.developers.google.com/billing/enable?project=40590844521 then retry. If you enabled billing for this project recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "BILLING_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "vision.googleapis.com"
+}
+metadata {
+  key: "containerInfo"
+  value: "40590844521"
+}
+metadata {
+  key: "consumer"
+  value: "projects/40590844521"
+}
+, locale: "en-US"
+message: "This API method requires billing to be enabled. Please enable billing on project #40590844521 by visiting https://console.developers.google.com/billing/enable?project=40590844521 then retry. If you enabled billing for this project recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console billing"
+  url: "https://console.developers.google.com/billing/enable?project=40590844521"
+}
+]
+INFO 2025-07-16 12:46:57,000 basehttp 27768 17216 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:46:57,068 basehttp 27768 17216 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 29162
+INFO 2025-07-16 12:46:57,107 basehttp 27768 17216 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:46:59,054 log 27768 17216 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:46:59,056 basehttp 27768 17216 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:47:07,378 basehttp 27768 17216 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 12:47:08,647 basehttp 27768 17216 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 12:47:09,300 log 27768 17216 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:47:09,301 basehttp 27768 17216 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 12:47:10,607 log 27768 17216 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:47:10,608 basehttp 27768 17216 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:47:10,941 basehttp 27768 17216 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 28757
+INFO 2025-07-16 12:47:10,985 basehttp 27768 17216 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:47:12,854 log 27768 5752 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:47:12,855 basehttp 27768 5752 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:47:13,372 basehttp 27768 5752 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 12:47:13,414 log 27768 17512 Not Found: /robots.txt
+WARNING 2025-07-16 12:47:13,415 basehttp 27768 17512 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:47:13,425 log 27768 41836 Not Found: /robots.txt
+WARNING 2025-07-16 12:47:13,426 basehttp 27768 41836 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:47:15,263 log 27768 5752 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:47:15,264 basehttp 27768 5752 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 12:47:52,201 log 27768 32184 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:47:52,202 basehttp 27768 32184 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:48:08,775 autoreload 24784 23024 Watching for file changes with StatReloader
+INFO 2025-07-16 12:48:15,227 basehttp 24784 14456 "GET /recipes/image-search/ HTTP/1.1" 200 13842
+INFO 2025-07-16 12:48:15,290 basehttp 24784 14456 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+WARNING 2025-07-16 12:48:19,816 log 24784 14456 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:48:19,817 basehttp 24784 14456 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 12:48:28,914 models 24784 19900 Error during Vision API calls: 403 This API method requires billing to be enabled. Please enable billing on project #40590844521 by visiting https://console.developers.google.com/billing/enable?project=40590844521 then retry. If you enabled billing for this project recently, wait a few minutes for the action to propagate to our systems and retry. [reason: "BILLING_DISABLED"
+domain: "googleapis.com"
+metadata {
+  key: "service"
+  value: "vision.googleapis.com"
+}
+metadata {
+  key: "containerInfo"
+  value: "40590844521"
+}
+metadata {
+  key: "consumer"
+  value: "projects/40590844521"
+}
+, locale: "en-US"
+message: "This API method requires billing to be enabled. Please enable billing on project #40590844521 by visiting https://console.developers.google.com/billing/enable?project=40590844521 then retry. If you enabled billing for this project recently, wait a few minutes for the action to propagate to our systems and retry."
+, links {
+  description: "Google developers console billing"
+  url: "https://console.developers.google.com/billing/enable?project=40590844521"
+}
+]
+INFO 2025-07-16 12:48:28,921 basehttp 24784 19900 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:48:28,934 basehttp 24784 19900 "GET /recipes/image-search/ HTTP/1.1" 200 14181
+WARNING 2025-07-16 12:48:31,106 log 24784 19900 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:48:31,107 basehttp 24784 19900 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 12:49:06,992 log 24784 17400 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:49:06,993 basehttp 24784 17400 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:50:48,957 autoreload 24784 23024 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 12:51:14,312 autoreload 37720 43624 Watching for file changes with StatReloader
+INFO 2025-07-16 12:51:16,817 autoreload 37720 43624 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\RecipeShare\settings.py changed, reloading.
+INFO 2025-07-16 12:51:23,092 autoreload 31976 18548 Watching for file changes with StatReloader
+INFO 2025-07-16 12:51:32,828 basehttp 31976 44520 "GET /recipes/image-search/ HTTP/1.1" 200 13842
+WARNING 2025-07-16 12:51:35,948 log 31976 44520 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:51:35,949 basehttp 31976 44520 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:51:37,073 basehttp 31976 44520 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 12:51:37,160 basehttp 31976 44520 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:51:39,589 log 31976 44520 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:51:39,590 basehttp 31976 44520 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:51:40,589 basehttp 31976 44520 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:51:40,652 basehttp 31976 44520 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 12:51:40,699 basehttp 31976 44520 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 12:51:42,548 basehttp 31976 3604 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 12:51:42,651 basehttp 31976 3604 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:51:42,677 log 31976 3604 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:51:42,681 basehttp 31976 3604 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 12:51:44,713 log 31976 3604 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:51:44,714 basehttp 31976 3604 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:52:11,942 models 31976 29824 Successfully analyzed search image for user admin
+INFO 2025-07-16 12:52:11,944 models 31976 29824 Found 3 objects
+INFO 2025-07-16 12:52:11,968 basehttp 31976 29824 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:52:11,987 basehttp 31976 29824 "GET /recipes/image-search/ HTTP/1.1" 200 14181
+WARNING 2025-07-16 12:52:14,017 log 31976 41768 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:52:14,019 basehttp 31976 41768 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 12:52:50,197 log 31976 17060 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:52:50,198 basehttp 31976 17060 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:54:29,106 autoreload 31976 18548 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 12:54:37,011 models 17452 21820 Successfully loaded YOLO model
+INFO 2025-07-16 12:54:37,064 autoreload 17452 21820 Watching for file changes with StatReloader
+INFO 2025-07-16 12:55:44,824 models 16684 29420 Successfully loaded YOLO model
+INFO 2025-07-16 12:55:49,158 models 21156 42580 Successfully loaded YOLO model
+INFO 2025-07-16 12:55:49,292 autoreload 21156 42580 Watching for file changes with StatReloader
+INFO 2025-07-16 12:55:55,738 basehttp 21156 24256 "GET /recipes/image-search/ HTTP/1.1" 200 13842
+WARNING 2025-07-16 12:55:58,326 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:55:58,327 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:55:59,856 basehttp 21156 28628 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 12:55:59,926 basehttp 21156 28628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:02,148 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:02,149 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:02,998 basehttp 21156 28628 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:56:03,069 basehttp 21156 28628 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 12:56:03,126 basehttp 21156 28628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:05,048 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:05,049 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:05,441 basehttp 21156 28628 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 12:56:05,487 basehttp 21156 28628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:07,363 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:07,364 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:07,470 basehttp 21156 28628 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 12:56:07,535 log 21156 10012 Not Found: /robots.txt
+WARNING 2025-07-16 12:56:07,536 basehttp 21156 10012 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:56:07,546 log 21156 11112 Not Found: /robots.txt
+WARNING 2025-07-16 12:56:07,547 basehttp 21156 11112 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:56:09,413 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:09,414 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:09,583 basehttp 21156 28628 "GET /admin/recipes/recipe/9c54ee73-e107-4d05-9a45-5ab77f9d2665/change/ HTTP/1.1" 200 28711
+INFO 2025-07-16 12:56:09,657 basehttp 21156 28628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:11,601 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:11,601 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:12,069 basehttp 21156 28628 "POST /admin/recipes/recipe/9c54ee73-e107-4d05-9a45-5ab77f9d2665/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:56:12,109 basehttp 21156 28628 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 12:56:12,156 basehttp 21156 28628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:14,052 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:14,053 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:14,166 basehttp 21156 28628 "GET /admin/recipes/recipe/9c54ee73-e107-4d05-9a45-5ab77f9d2665/change/ HTTP/1.1" 200 28711
+INFO 2025-07-16 12:56:14,241 basehttp 21156 28628 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:14,245 log 21156 11112 Not Found: /robots.txt
+WARNING 2025-07-16 12:56:14,246 basehttp 21156 11112 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:56:14,256 log 21156 10012 Not Found: /robots.txt
+WARNING 2025-07-16 12:56:14,257 basehttp 21156 10012 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:56:16,224 log 21156 28628 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:16,225 basehttp 21156 28628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:18,388 basehttp 21156 10244 "POST /admin/recipes/recipe/9c54ee73-e107-4d05-9a45-5ab77f9d2665/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:56:18,427 basehttp 21156 10244 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 12:56:18,474 basehttp 21156 10244 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:20,329 log 21156 10244 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:20,330 basehttp 21156 10244 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:20,930 basehttp 21156 10244 "GET /admin/recipes/recipe/9c54ee73-e107-4d05-9a45-5ab77f9d2665/change/ HTTP/1.1" 200 28711
+INFO 2025-07-16 12:56:20,977 basehttp 21156 10244 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:22,914 log 21156 10244 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:22,915 basehttp 21156 10244 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:23,366 basehttp 21156 10244 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 12:56:23,416 log 21156 26328 Not Found: /robots.txt
+WARNING 2025-07-16 12:56:23,417 basehttp 21156 26328 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:56:23,427 log 21156 8788 Not Found: /robots.txt
+WARNING 2025-07-16 12:56:23,428 basehttp 21156 8788 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 12:56:25,281 log 21156 10244 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:25,282 basehttp 21156 10244 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:25,714 basehttp 21156 10244 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 12:56:25,757 basehttp 21156 10244 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:27,699 log 21156 9576 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:27,700 basehttp 21156 9576 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:28,549 basehttp 21156 9576 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:56:28,577 basehttp 21156 9576 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 12:56:28,626 basehttp 21156 9576 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 12:56:30,484 log 21156 9576 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:30,485 basehttp 21156 9576 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:33,592 basehttp 21156 9576 "GET /recipes/image-search/ HTTP/1.1" 200 13842
+WARNING 2025-07-16 12:56:35,637 log 21156 9576 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:35,637 basehttp 21156 9576 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 12:56:41,980 basehttp 21156 33276 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 12:56:41,992 basehttp 21156 33276 "GET /recipes/image-search/ HTTP/1.1" 200 14213
+WARNING 2025-07-16 12:56:44,030 log 21156 33276 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:56:44,030 basehttp 21156 33276 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 12:57:19,989 log 21156 33276 Not Found: /serviceworker.js
+WARNING 2025-07-16 12:57:19,989 basehttp 21156 33276 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:01:07,940 autoreload 21156 42580 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\views.py changed, reloading.
+INFO 2025-07-16 13:01:15,141 models 45244 30164 Successfully loaded YOLO model
+INFO 2025-07-16 13:01:15,299 autoreload 45244 30164 Watching for file changes with StatReloader
+INFO 2025-07-16 13:01:50,836 autoreload 45244 30164 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 13:01:57,725 models 42868 41976 Successfully loaded YOLO model
+INFO 2025-07-16 13:01:57,909 autoreload 42868 41976 Watching for file changes with StatReloader
+INFO 2025-07-16 13:02:03,022 autoreload 42868 41976 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\urls.py changed, reloading.
+INFO 2025-07-16 13:02:09,507 models 25692 14080 Successfully loaded YOLO model
+INFO 2025-07-16 13:02:09,657 autoreload 25692 14080 Watching for file changes with StatReloader
+ERROR 2025-07-16 13:02:17,260 log 25692 23468 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\base\views.py", line 16, in home_page
+    return render(request, 'base/home.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'create-recipe' not found. 'create-recipe' is not a valid view function or pattern name.
+ERROR 2025-07-16 13:02:17,264 basehttp 25692 23468 "GET / HTTP/1.1" 500 176461
+WARNING 2025-07-16 13:02:20,032 log 25692 8736 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:02:20,033 basehttp 25692 8736 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:02:56,129 log 25692 8736 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:02:56,129 basehttp 25692 8736 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:02:56,303 log 25692 8736 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\base\views.py", line 16, in home_page
+    return render(request, 'base/home.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'create-recipe' not found. 'create-recipe' is not a valid view function or pattern name.
+ERROR 2025-07-16 13:02:56,305 basehttp 25692 8736 "GET / HTTP/1.1" 500 176296
+WARNING 2025-07-16 13:02:58,367 log 25692 8736 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:02:58,368 basehttp 25692 8736 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:03:10,039 log 25692 8736 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\base\views.py", line 16, in home_page
+    return render(request, 'base/home.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'recipe' with no arguments not found. 1 pattern(s) tried: ['recipes/(?P<id>[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})/\\Z']
+ERROR 2025-07-16 13:03:10,042 basehttp 25692 8736 "GET / HTTP/1.1" 500 178386
+WARNING 2025-07-16 13:03:12,160 log 25692 8736 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:03:12,160 basehttp 25692 8736 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:03:29,834 log 25692 8736 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\base\views.py", line 16, in home_page
+    return render(request, 'base/home.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'create-recipe' not found. 'create-recipe' is not a valid view function or pattern name.
+ERROR 2025-07-16 13:03:29,835 basehttp 25692 8736 "GET / HTTP/1.1" 500 176296
+WARNING 2025-07-16 13:03:31,806 log 25692 8736 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:03:31,806 basehttp 25692 8736 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:03:56,311 log 25692 10736 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\base\views.py", line 16, in home_page
+    return render(request, 'base/home.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'create-recipe' not found. 'create-recipe' is not a valid view function or pattern name.
+ERROR 2025-07-16 13:03:56,313 basehttp 25692 10736 "GET / HTTP/1.1" 500 176296
+WARNING 2025-07-16 13:03:58,296 log 25692 33164 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:03:58,297 basehttp 25692 33164 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:04:35,210 log 25692 32336 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:04:35,212 basehttp 25692 32336 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:04:43,674 log 25692 32336 Internal Server Error: /
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\base\views.py", line 16, in home_page
+    return render(request, 'base/home.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'create-recipe' not found. 'create-recipe' is not a valid view function or pattern name.
+ERROR 2025-07-16 13:04:43,676 basehttp 25692 32336 "GET / HTTP/1.1" 500 176296
+INFO 2025-07-16 13:04:43,706 autoreload 25692 14080 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\urls.py changed, reloading.
+INFO 2025-07-16 13:04:50,359 models 34208 40108 Successfully loaded YOLO model
+INFO 2025-07-16 13:04:50,504 autoreload 34208 40108 Watching for file changes with StatReloader
+INFO 2025-07-16 13:04:53,130 basehttp 34208 22232 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 13:04:53,201 log 34208 17784 Not Found: /robots.txt
+WARNING 2025-07-16 13:04:53,202 basehttp 34208 17784 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:04:53,290 basehttp 34208 22232 "GET /static/stylesheets/main.css HTTP/1.1" 200 7791
+INFO 2025-07-16 13:04:53,291 basehttp 34208 43072 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-07-16 13:04:53,520 basehttp 34208 43072 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:04:53,568 basehttp 34208 43072 "GET /static/stylesheets/main.css HTTP/1.1" 200 7791
+INFO 2025-07-16 13:04:53,572 basehttp 34208 22232 "GET /static/images/logo.png HTTP/1.1" 200 21085
+WARNING 2025-07-16 13:04:53,574 log 34208 17784 Not Found: /robots.txt
+WARNING 2025-07-16 13:04:53,575 basehttp 34208 17784 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:04:53,757 basehttp 34208 22232 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:04:53,792 basehttp 34208 22232 "GET /static/stylesheets/main.css HTTP/1.1" 200 7791
+WARNING 2025-07-16 13:04:53,796 log 34208 17784 Not Found: /robots.txt
+INFO 2025-07-16 13:04:53,796 basehttp 34208 43072 "GET /static/images/logo.png HTTP/1.1" 200 21085
+WARNING 2025-07-16 13:04:53,797 basehttp 34208 17784 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:04:56,647 basehttp 34208 22232 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-07-16 13:04:56,649 basehttp 34208 43072 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-07-16 13:04:56,649 basehttp 34208 42336 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-07-16 13:04:56,653 basehttp 34208 46076 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-07-16 13:04:56,659 basehttp 34208 38848 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-07-16 13:04:56,660 basehttp 34208 43072 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-07-16 13:04:56,670 basehttp 34208 22232 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-07-16 13:04:56,674 basehttp 34208 42336 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-07-16 13:04:56,680 basehttp 34208 19900 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-07-16 13:04:56,685 basehttp 34208 46076 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-07-16 13:04:56,689 basehttp 34208 38848 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-07-16 13:04:56,704 basehttp 34208 38848 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-07-16 13:04:56,716 basehttp 34208 43072 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-07-16 13:04:56,799 basehttp 34208 46076 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-07-16 13:04:56,803 basehttp 34208 38848 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-07-16 13:04:56,805 basehttp 34208 43072 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-07-16 13:05:21,201 basehttp 34208 39640 "GET /recipes/create-recipe/ HTTP/1.1" 200 16276
+WARNING 2025-07-16 13:05:23,472 log 34208 39640 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:23,474 basehttp 34208 39640 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:05:28,810 basehttp 34208 13524 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:05:29,148 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:29,152 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:05:30,939 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:30,940 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:05:40,199 models 34208 13524 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmptnhgcb6m. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:05:40,200 basehttp 34208 13524 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:05:40,215 basehttp 34208 13524 "GET /recipes/image-search/ HTTP/1.1" 200 9834
+WARNING 2025-07-16 13:05:42,287 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:42,288 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:05:46,253 basehttp 34208 13524 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+INFO 2025-07-16 13:05:46,340 basehttp 34208 13524 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:05:47,053 log 34208 13524 Not Found: /favicon.ico
+WARNING 2025-07-16 13:05:47,055 basehttp 34208 13524 "GET /favicon.ico HTTP/1.1" 404 3212
+INFO 2025-07-16 13:05:48,366 basehttp 34208 13524 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 13:05:48,509 basehttp 34208 13524 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:05:48,921 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:48,923 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:05:50,439 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:50,440 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:05:51,685 basehttp 34208 13524 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:05:51,771 basehttp 34208 13524 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 13:05:51,828 basehttp 34208 13524 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:05:53,703 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:53,705 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:05:53,957 basehttp 34208 13524 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 13:05:54,004 basehttp 34208 13524 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:05:55,914 log 34208 13524 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:55,915 basehttp 34208 13524 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:05:56,712 basehttp 34208 13524 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:05:56,756 log 34208 30840 Not Found: /robots.txt
+WARNING 2025-07-16 13:05:56,756 basehttp 34208 30840 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:05:56,770 log 34208 5404 Not Found: /robots.txt
+WARNING 2025-07-16 13:05:56,771 basehttp 34208 5404 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:05:58,449 basehttp 34208 42904 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 28757
+INFO 2025-07-16 13:05:58,496 basehttp 34208 42904 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:05:58,672 log 34208 42904 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:05:58,673 basehttp 34208 42904 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:06:00,474 log 34208 42904 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:06:00,475 basehttp 34208 42904 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:06:00,951 basehttp 34208 42904 "POST /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:06:00,995 basehttp 34208 42904 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15191
+INFO 2025-07-16 13:06:01,035 basehttp 34208 42904 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 13:06:02,818 basehttp 34208 42904 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 28757
+INFO 2025-07-16 13:06:02,860 basehttp 34208 42904 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:06:02,878 log 34208 7224 Not Found: /robots.txt
+WARNING 2025-07-16 13:06:02,881 basehttp 34208 7224 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:06:02,896 log 34208 17700 Not Found: /robots.txt
+WARNING 2025-07-16 13:06:02,903 basehttp 34208 17700 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:06:02,910 log 34208 42904 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:06:02,915 basehttp 34208 42904 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:06:04,655 basehttp 34208 42904 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:06:04,949 log 34208 42904 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:06:04,949 basehttp 34208 42904 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:06:06,682 log 34208 42904 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:06:06,683 basehttp 34208 42904 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:06:43,210 log 34208 35272 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:06:43,211 basehttp 34208 35272 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:09:16,867 basehttp 34208 4084 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 13:09:19,937 log 34208 21792 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:09:19,938 basehttp 34208 21792 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:09:20,427 basehttp 34208 21792 "GET /recipes/60190f30-1417-4538-92a3-5f11f8a7d741/ HTTP/1.1" 200 12478
+WARNING 2025-07-16 13:09:22,491 log 34208 21792 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:09:22,492 basehttp 34208 21792 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:09:25,322 log 34208 21792 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:09:25,331 basehttp 34208 21792 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:09:38,806 basehttp 34208 44900 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:09:40,864 log 34208 44900 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:09:40,865 basehttp 34208 44900 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:09:56,200 models 34208 44900 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmp2fzhwg88. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:09:56,202 basehttp 34208 44900 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:09:56,213 basehttp 34208 44900 "GET /recipes/image-search/ HTTP/1.1" 200 9834
+WARNING 2025-07-16 13:09:58,387 log 34208 44900 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:09:58,389 basehttp 34208 44900 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:10:22,076 autoreload 34208 40108 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 13:10:31,159 models 37716 32528 Successfully loaded YOLO model
+INFO 2025-07-16 13:10:31,206 autoreload 37716 32528 Watching for file changes with StatReloader
+WARNING 2025-07-16 13:10:34,233 log 37716 3920 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:10:34,234 basehttp 37716 3920 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:10:41,197 autoreload 37716 32528 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\views.py changed, reloading.
+INFO 2025-07-16 13:10:47,362 models 32408 16100 Successfully loaded YOLO model
+INFO 2025-07-16 13:10:47,488 autoreload 32408 16100 Watching for file changes with StatReloader
+INFO 2025-07-16 13:10:52,261 basehttp 32408 9156 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:10:52,342 log 32408 13520 Not Found: /robots.txt
+WARNING 2025-07-16 13:10:52,344 basehttp 32408 13520 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:10:52,415 basehttp 32408 27516 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-07-16 13:10:52,417 basehttp 32408 9156 "GET /static/stylesheets/main.css HTTP/1.1" 200 7791
+INFO 2025-07-16 13:10:53,299 basehttp 32408 27516 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-07-16 13:10:53,693 basehttp 32408 27516 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-07-16 13:10:55,308 basehttp 32408 28568 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 13:10:55,385 basehttp 32408 28568 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:10:56,076 log 32408 28568 Not Found: /favicon.ico
+WARNING 2025-07-16 13:10:56,078 basehttp 32408 28568 "GET /favicon.ico HTTP/1.1" 404 3212
+WARNING 2025-07-16 13:10:57,847 log 32408 28568 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:10:57,848 basehttp 32408 28568 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:10:58,588 basehttp 32408 28568 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:10:58,641 basehttp 32408 28568 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 13:10:58,701 basehttp 32408 28568 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:00,646 log 32408 28568 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:00,647 basehttp 32408 28568 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:00,766 basehttp 32408 28568 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28881
+INFO 2025-07-16 13:11:00,804 basehttp 32408 28568 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:02,719 log 32408 28568 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:02,720 basehttp 32408 28568 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:18,788 basehttp 32408 15400 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:11:18,819 basehttp 32408 15400 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 13:11:18,871 basehttp 32408 15400 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:20,760 log 32408 15400 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:20,761 basehttp 32408 15400 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:21,767 basehttp 32408 15400 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28747
+INFO 2025-07-16 13:11:21,814 basehttp 32408 15400 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 13:11:23,605 basehttp 32408 15400 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:11:23,717 log 32408 26680 Not Found: /robots.txt
+WARNING 2025-07-16 13:11:23,718 basehttp 32408 26680 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:11:23,734 log 32408 38764 Not Found: /robots.txt
+WARNING 2025-07-16 13:11:23,736 basehttp 32408 38764 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:11:23,767 log 32408 15400 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:23,768 basehttp 32408 15400 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:25,510 basehttp 32408 3512 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 28757
+INFO 2025-07-16 13:11:25,562 basehttp 32408 3512 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:25,658 log 32408 3512 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:25,659 basehttp 32408 3512 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:11:27,527 log 32408 3512 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:27,529 basehttp 32408 3512 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:28,230 basehttp 32408 3512 "POST /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:11:28,268 basehttp 32408 3512 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15191
+INFO 2025-07-16 13:11:28,318 basehttp 32408 3512 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:30,246 log 32408 3512 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:30,246 basehttp 32408 3512 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:31,397 basehttp 32408 3512 "GET /admin/recipes/recipe/6f904ff2-2106-498b-a26f-e2eff134d6ca/change/ HTTP/1.1" 200 28727
+INFO 2025-07-16 13:11:31,440 basehttp 32408 3512 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:33,499 log 32408 3512 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:33,500 basehttp 32408 3512 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:33,582 basehttp 32408 27416 "POST /admin/recipes/recipe/6f904ff2-2106-498b-a26f-e2eff134d6ca/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:11:33,622 basehttp 32408 27416 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15192
+INFO 2025-07-16 13:11:33,677 basehttp 32408 27416 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 13:11:35,584 basehttp 32408 23712 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 28757
+INFO 2025-07-16 13:11:35,663 basehttp 32408 23712 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:35,677 log 32408 10608 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:35,678 basehttp 32408 10608 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:11:37,610 log 32408 10608 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:37,610 basehttp 32408 10608 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:37,927 basehttp 32408 10608 "POST /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:11:37,974 basehttp 32408 10608 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15191
+INFO 2025-07-16 13:11:38,017 basehttp 32408 10608 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:38,025 log 32408 7416 Not Found: /robots.txt
+WARNING 2025-07-16 13:11:38,028 basehttp 32408 7416 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:11:38,037 log 32408 17508 Not Found: /robots.txt
+WARNING 2025-07-16 13:11:38,038 basehttp 32408 17508 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:11:39,900 log 32408 10608 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:39,902 basehttp 32408 10608 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:40,068 basehttp 32408 10608 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 28757
+INFO 2025-07-16 13:11:40,117 basehttp 32408 10608 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:11:42,002 log 32408 10608 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:42,004 basehttp 32408 10608 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:43,397 basehttp 32408 10608 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:11:45,305 log 32408 10608 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:45,306 basehttp 32408 10608 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:11:46,219 basehttp 32408 10608 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:11:48,441 log 32408 10608 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:48,442 basehttp 32408 10608 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:11:56,880 models 32408 10608 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmpw4j2o57j. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:11:56,882 basehttp 32408 10608 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:11:56,897 basehttp 32408 10608 "GET /recipes/image-search/ HTTP/1.1" 200 9835
+WARNING 2025-07-16 13:11:59,089 log 32408 17316 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:11:59,090 basehttp 32408 17316 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:12:34,920 log 32408 31376 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:12:34,920 basehttp 32408 31376 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:13:15,525 autoreload 32408 16100 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 13:13:23,112 models 40136 9244 Successfully loaded YOLO model
+INFO 2025-07-16 13:13:23,271 autoreload 40136 9244 Watching for file changes with StatReloader
+INFO 2025-07-16 13:13:36,787 autoreload 40136 9244 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\views.py changed, reloading.
+INFO 2025-07-16 13:13:42,006 models 32060 13820 Successfully loaded YOLO model
+INFO 2025-07-16 13:13:42,132 autoreload 32060 13820 Watching for file changes with StatReloader
+INFO 2025-07-16 13:15:30,713 basehttp 32060 10712 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:15:40,896 log 32060 10712 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:15:40,897 basehttp 32060 10712 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:15:45,084 basehttp 32060 10712 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:15:45,428 basehttp 32060 10712 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,429 basehttp 32060 34056 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,436 basehttp 32060 6132 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,436 basehttp 32060 10712 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,438 basehttp 32060 10500 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,444 basehttp 32060 32648 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,446 basehttp 32060 10712 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,447 basehttp 32060 6132 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,447 basehttp 32060 10500 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,453 basehttp 32060 6132 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,458 basehttp 32060 6132 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:45,461 basehttp 32060 6132 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:46,680 basehttp 32060 6132 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:46,680 basehttp 32060 10500 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:15:46,680 basehttp 32060 10712 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 13:15:48,315 log 32060 10712 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:15:48,315 basehttp 32060 10712 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:15:49,522 basehttp 32060 29000 "GET /recipes/create-recipe/ HTTP/1.1" 200 16276
+WARNING 2025-07-16 13:15:51,569 log 32060 29000 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:15:51,570 basehttp 32060 29000 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:15:53,233 basehttp 32060 29000 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28747
+INFO 2025-07-16 13:15:53,293 basehttp 32060 29000 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 13:15:55,532 basehttp 32060 29000 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:15:55,613 basehttp 32060 29000 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 13:15:55,669 basehttp 32060 29000 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:15:55,777 log 32060 29000 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:15:55,778 basehttp 32060 29000 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:15:57,610 log 32060 29000 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:15:57,611 basehttp 32060 29000 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:15:57,697 basehttp 32060 29000 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28747
+INFO 2025-07-16 13:15:57,759 basehttp 32060 29000 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:15:57,766 log 32060 17304 Not Found: /robots.txt
+WARNING 2025-07-16 13:15:57,769 basehttp 32060 17304 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:15:57,785 log 32060 36928 Not Found: /robots.txt
+WARNING 2025-07-16 13:15:57,785 basehttp 32060 36928 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:15:59,419 basehttp 32060 29000 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:15:59,827 log 32060 29000 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:15:59,828 basehttp 32060 29000 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:16:01,448 log 32060 29000 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:01,449 basehttp 32060 29000 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:16:03,830 basehttp 32060 29000 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:16:05,918 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:05,919 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:16:16,658 models 32060 25684 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmpil0sh97x. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:16:16,660 basehttp 32060 25684 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:16:16,678 basehttp 32060 25684 "GET /recipes/image-search/ HTTP/1.1" 200 9829
+WARNING 2025-07-16 13:16:18,884 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:18,884 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:16:30,410 models 32060 25684 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmpyjbgy1ku. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:16:30,412 basehttp 32060 25684 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:16:30,424 basehttp 32060 25684 "GET /recipes/image-search/ HTTP/1.1" 200 9829
+WARNING 2025-07-16 13:16:32,614 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:32,614 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:16:40,529 models 32060 25684 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmpdkkthcpb. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:16:40,531 basehttp 32060 25684 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:16:40,540 basehttp 32060 25684 "GET /recipes/image-search/ HTTP/1.1" 200 9829
+WARNING 2025-07-16 13:16:42,498 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:42,499 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:16:43,941 basehttp 32060 25684 "GET /recipes/image-search/ HTTP/1.1" 200 9619
+WARNING 2025-07-16 13:16:43,995 log 32060 18924 Not Found: /robots.txt
+WARNING 2025-07-16 13:16:43,996 basehttp 32060 18924 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:16:45,922 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:45,923 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 13:16:55,044 models 32060 25684 Error analyzing image: No images or videos found in C:\Users\Admin\AppData\Local\Temp\tmpc8hrlpsl. Supported formats are:
+images: ('bmp', 'dng', 'jpeg', 'jpg', 'mpo', 'png', 'tif', 'tiff', 'webp', 'pfm')
+videos: ('asf', 'avi', 'gif', 'm4v', 'mkv', 'mov', 'mp4', 'mpeg', 'mpg', 'ts', 'wmv', 'webm')
+INFO 2025-07-16 13:16:55,047 basehttp 32060 25684 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:16:55,058 basehttp 32060 25684 "GET /recipes/image-search/ HTTP/1.1" 200 9829
+WARNING 2025-07-16 13:16:57,114 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:16:57,115 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:17:00,097 basehttp 32060 25684 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 13:17:02,317 log 32060 25684 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:17:02,320 basehttp 32060 25684 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:17:39,220 log 32060 20648 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:17:39,220 basehttp 32060 20648 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:21:17,234 autoreload 32060 13820 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 13:21:25,008 models 19280 11076 Successfully loaded YOLO model
+INFO 2025-07-16 13:21:25,071 autoreload 19280 11076 Watching for file changes with StatReloader
+INFO 2025-07-16 13:21:46,348 autoreload 19280 11076 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 13:21:52,226 models 15088 40724 Successfully loaded YOLO model
+INFO 2025-07-16 13:21:52,293 autoreload 15088 40724 Watching for file changes with StatReloader
+INFO 2025-07-16 13:22:01,554 autoreload 15088 40724 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\views.py changed, reloading.
+INFO 2025-07-16 13:22:08,289 models 6988 34832 Successfully loaded YOLO model
+INFO 2025-07-16 13:22:08,432 autoreload 6988 34832 Watching for file changes with StatReloader
+INFO 2025-07-16 13:22:29,973 basehttp 6988 45280 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:22:35,132 basehttp 6988 36752 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-07-16 13:22:36,257 basehttp 6988 36752 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 13:22:36,684 log 6988 36752 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:36,685 basehttp 6988 36752 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:22:42,546 basehttp 6988 36752 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+INFO 2025-07-16 13:22:42,612 basehttp 6988 36752 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:22:45,163 log 6988 13912 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:45,164 basehttp 6988 13912 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:22:46,369 basehttp 6988 13912 "GET /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 200 28759
+INFO 2025-07-16 13:22:46,418 basehttp 6988 13912 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:22:48,393 log 6988 13912 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:48,393 basehttp 6988 13912 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:22:50,931 basehttp 6988 13912 "POST /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:22:50,980 basehttp 6988 13912 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15185
+INFO 2025-07-16 13:22:51,028 basehttp 6988 13912 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:22:52,994 log 6988 13912 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:52,995 basehttp 6988 13912 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:22:53,400 basehttp 6988 13912 "GET /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 200 28759
+INFO 2025-07-16 13:22:53,441 basehttp 6988 13912 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 13:22:55,114 basehttp 6988 20536 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:22:55,160 log 6988 28144 Not Found: /robots.txt
+WARNING 2025-07-16 13:22:55,160 basehttp 6988 28144 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:22:55,174 log 6988 36728 Not Found: /robots.txt
+WARNING 2025-07-16 13:22:55,175 basehttp 6988 36728 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:22:55,348 log 6988 20536 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:55,349 basehttp 6988 20536 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:22:56,913 basehttp 6988 20536 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28747
+INFO 2025-07-16 13:22:56,958 basehttp 6988 20536 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:22:57,060 log 6988 20536 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:57,062 basehttp 6988 20536 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:22:58,925 log 6988 20536 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:22:58,926 basehttp 6988 20536 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:22:59,515 basehttp 6988 20536 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:22:59,550 basehttp 6988 20536 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 13:22:59,592 basehttp 6988 20536 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:23:01,493 log 6988 20536 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:01,494 basehttp 6988 20536 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:01,761 basehttp 6988 20536 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 28747
+INFO 2025-07-16 13:23:01,809 basehttp 6988 20536 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:23:01,812 log 6988 36728 Not Found: /robots.txt
+WARNING 2025-07-16 13:23:01,813 basehttp 6988 36728 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:23:01,821 log 6988 28144 Not Found: /robots.txt
+WARNING 2025-07-16 13:23:01,822 basehttp 6988 28144 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+INFO 2025-07-16 13:23:03,422 basehttp 6988 20536 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:23:03,860 log 6988 20536 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:03,861 basehttp 6988 20536 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:23:05,452 log 6988 1408 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:05,454 basehttp 6988 1408 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:06,398 basehttp 6988 1408 "GET /admin/recipes/recipe/28a71988-2ee4-4263-a50b-9ab4f739f0fe/change/ HTTP/1.1" 200 28562
+INFO 2025-07-16 13:23:06,550 basehttp 6988 1408 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:23:08,557 log 6988 1408 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:08,558 basehttp 6988 1408 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:08,826 basehttp 6988 1408 "POST /admin/recipes/recipe/28a71988-2ee4-4263-a50b-9ab4f739f0fe/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:23:08,858 basehttp 6988 1408 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15186
+INFO 2025-07-16 13:23:08,907 basehttp 6988 1408 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:23:10,919 log 6988 1408 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:10,920 basehttp 6988 1408 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:11,343 basehttp 6988 1408 "GET /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 200 29430
+INFO 2025-07-16 13:23:11,386 basehttp 6988 1408 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:23:13,328 log 6988 1408 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:13,329 basehttp 6988 1408 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:13,841 basehttp 6988 1408 "POST /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:23:13,871 basehttp 6988 1408 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15204
+INFO 2025-07-16 13:23:13,912 basehttp 6988 1408 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 13:23:15,842 log 6988 29812 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:15,843 basehttp 6988 29812 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:16,470 basehttp 6988 29812 "GET /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 200 29430
+INFO 2025-07-16 13:23:16,516 basehttp 6988 29812 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 13:23:18,259 basehttp 6988 29812 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 13:23:18,328 log 6988 5100 Not Found: /robots.txt
+WARNING 2025-07-16 13:23:18,336 basehttp 6988 5100 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:23:18,358 log 6988 5100 Not Found: /robots.txt
+WARNING 2025-07-16 13:23:18,359 basehttp 6988 5100 "GET /robots.txt?486847 HTTP/1.1" 404 3216
+WARNING 2025-07-16 13:23:18,449 log 6988 29812 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:18,450 basehttp 6988 29812 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:23:20,252 log 6988 29812 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:20,253 basehttp 6988 29812 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:23,302 basehttp 6988 29812 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 13:23:25,527 log 6988 29812 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:25,527 basehttp 6988 29812 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:30,377 basehttp 6988 29812 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:23:30,446 basehttp 6988 29812 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:23:30,658 basehttp 6988 37436 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-07-16 13:23:30,659 basehttp 6988 29812 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-07-16 13:23:30,665 basehttp 6988 17308 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 13:23:30,667 basehttp 6988 35940 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 13:23:30,668 basehttp 6988 14628 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 13:23:32,161 basehttp 6988 14628 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 13:23:32,631 log 6988 14628 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:32,633 basehttp 6988 14628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:37,934 basehttp 6988 24696 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 13:23:39,940 log 6988 24696 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:39,941 basehttp 6988 24696 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:45,730 basehttp 6988 24696 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:23:45,789 basehttp 6988 24696 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:23:45,979 basehttp 6988 24696 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 13:23:47,890 log 6988 24696 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:47,891 basehttp 6988 24696 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:50,281 basehttp 6988 8952 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 13:23:52,211 log 6988 8952 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:23:52,212 basehttp 6988 8952 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:23:59,882 basehttp 6988 8952 "POST /recipes/image-search/ HTTP/1.1" 302 0
+INFO 2025-07-16 13:23:59,938 basehttp 6988 8952 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 13:24:00,183 basehttp 6988 8952 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 13:24:02,264 log 6988 8952 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:24:02,265 basehttp 6988 8952 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 13:24:39,218 log 6988 8952 Not Found: /serviceworker.js
+WARNING 2025-07-16 13:24:39,220 basehttp 6988 8952 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 13:25:20,442 models 31932 12972 Successfully loaded YOLO model
+INFO 2025-07-16 13:25:24,833 models 9448 37292 Successfully loaded YOLO model
+INFO 2025-07-16 13:25:24,956 autoreload 9448 37292 Watching for file changes with StatReloader
+INFO 2025-07-16 16:02:16,929 models 11092 9212 Successfully loaded YOLO model
+INFO 2025-07-16 16:02:21,554 models 35364 18592 Successfully loaded YOLO model
+INFO 2025-07-16 16:02:21,736 autoreload 35364 18592 Watching for file changes with StatReloader
+INFO 2025-07-16 16:02:39,768 basehttp 35364 45104 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 16:02:39,972 basehttp 35364 45104 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:39,972 basehttp 35364 42384 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,364 basehttp 35364 42384 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,365 basehttp 35364 45104 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,369 basehttp 35364 42384 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,376 basehttp 35364 42384 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,381 basehttp 35364 45104 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,384 basehttp 35364 21568 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,389 basehttp 35364 17672 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,395 basehttp 35364 45104 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,398 basehttp 35364 38872 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,407 basehttp 35364 45104 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,408 basehttp 35364 17672 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,416 basehttp 35364 38872 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:41,518 basehttp 35364 38872 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:42,654 basehttp 35364 45104 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:42,654 basehttp 35364 38872 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:02:42,656 basehttp 35364 17672 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 16:02:44,258 log 35364 9332 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:02:44,259 basehttp 35364 9332 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:02:45,633 basehttp 35364 9332 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:02:47,708 log 35364 9332 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:02:47,710 basehttp 35364 9332 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:02:57,885 basehttp 35364 22172 "POST /recipes/image-search/ HTTP/1.1" 200 10879
+WARNING 2025-07-16 16:03:01,414 log 35364 25696 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:01,416 basehttp 35364 25696 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:03:01,442 log 35364 45700 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:01,443 basehttp 35364 45700 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:03:14,946 basehttp 35364 25696 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:03:16,999 log 35364 25696 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:17,000 basehttp 35364 25696 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:03:23,724 basehttp 35364 23772 "POST /recipes/image-search/ HTTP/1.1" 200 10879
+INFO 2025-07-16 16:03:25,531 basehttp 35364 23772 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:03:25,602 log 35364 31672 Not Found: /robots.txt
+WARNING 2025-07-16 16:03:25,603 basehttp 35364 31672 "GET /robots.txt?486850 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:03:25,962 log 35364 23772 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:25,963 basehttp 35364 23772 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:03:25,990 log 35364 21544 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:25,992 basehttp 35364 21544 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:03:27,622 log 35364 23772 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:27,624 basehttp 35364 23772 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:03:35,490 basehttp 35364 41280 "POST /recipes/image-search/ HTTP/1.1" 200 10879
+INFO 2025-07-16 16:03:38,485 basehttp 35364 41280 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:03:38,554 log 35364 12864 Not Found: /robots.txt
+WARNING 2025-07-16 16:03:38,558 basehttp 35364 12864 "GET /robots.txt?486850 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:03:38,663 log 35364 41280 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:38,665 basehttp 35364 41280 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:03:38,689 log 35364 35644 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:38,691 basehttp 35364 35644 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:03:40,713 log 35364 44232 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:40,714 basehttp 35364 44232 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:03:40,736 log 35364 28596 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:03:40,736 basehttp 35364 28596 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:04:18,231 log 35364 18100 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:04:18,233 basehttp 35364 18100 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:08:31,014 autoreload 35364 18592 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:09:10,629 image_utils 21684 40932 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:09:10,760 models 21684 40932 Successfully loaded YOLO model
+INFO 2025-07-16 16:09:10,852 autoreload 21684 40932 Watching for file changes with StatReloader
+INFO 2025-07-16 16:10:13,932 autoreload 21684 40932 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:10:15,709 autoreload 25616 13460 Watching for file changes with StatReloader
+INFO 2025-07-16 16:10:41,855 autoreload 25616 13460 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:10:42,614 autoreload 27132 7304 Watching for file changes with StatReloader
+INFO 2025-07-16 16:10:54,276 autoreload 27132 7304 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:10:54,956 autoreload 33368 37836 Watching for file changes with StatReloader
+INFO 2025-07-16 16:15:14,500 autoreload 33368 37836 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:15:15,496 autoreload 28448 22268 Watching for file changes with StatReloader
+INFO 2025-07-16 16:15:23,089 autoreload 28448 22268 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:15:23,926 autoreload 14316 5352 Watching for file changes with StatReloader
+INFO 2025-07-16 16:16:44,411 autoreload 14316 5352 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:17:09,174 image_utils 44428 36132 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:17:09,361 models 44428 36132 Successfully loaded YOLO model
+INFO 2025-07-16 16:17:16,187 image_utils 7284 42840 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:17:16,346 models 7284 42840 Successfully loaded YOLO model
+INFO 2025-07-16 16:17:16,379 autoreload 7284 42840 Watching for file changes with StatReloader
+INFO 2025-07-16 16:17:34,988 image_utils 38224 20596 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:17:35,124 models 38224 20596 Successfully loaded YOLO model
+INFO 2025-07-16 16:17:51,158 image_utils 35040 6312 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:17:51,339 models 35040 6312 Successfully loaded YOLO model
+INFO 2025-07-16 16:18:06,507 image_utils 20496 26976 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:18:06,694 models 20496 26976 Successfully loaded YOLO model
+INFO 2025-07-16 16:18:14,011 image_utils 22656 19384 Successfully loaded ResNet model for feature extraction
+INFO 2025-07-16 16:18:14,185 models 22656 19384 Successfully loaded YOLO model
+INFO 2025-07-16 16:18:14,225 autoreload 22656 19384 Watching for file changes with StatReloader
+INFO 2025-07-16 16:18:19,003 basehttp 22656 38524 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 16:18:22,949 log 22656 7740 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:22,950 basehttp 22656 7740 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:22,969 log 22656 10160 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:22,970 basehttp 22656 10160 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:28,238 basehttp 22656 7740 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15363
+INFO 2025-07-16 16:18:28,491 basehttp 22656 7740 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:31,519 log 22656 30100 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:31,520 basehttp 22656 30100 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:31,552 log 22656 17628 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:31,554 basehttp 22656 17628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:33,575 basehttp 22656 30100 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:18:33,640 basehttp 22656 30100 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:35,766 log 22656 30100 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:35,767 basehttp 22656 30100 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:35,806 log 22656 17628 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:35,808 basehttp 22656 17628 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:39,236 basehttp 22656 30100 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:18:39,306 basehttp 22656 30100 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 16:18:39,404 basehttp 22656 30100 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:41,297 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:41,299 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:41,520 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:41,536 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:41,569 basehttp 22656 1504 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:18:41,633 basehttp 22656 1504 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:43,609 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:43,611 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:43,901 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:43,902 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:46,370 basehttp 22656 1504 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:18:48,400 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:48,401 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:48,542 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:48,547 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:48,860 basehttp 22656 1504 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:18:48,923 basehttp 22656 1504 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:50,878 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:50,880 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:50,901 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:50,903 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:51,499 basehttp 22656 1504 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:18:51,564 basehttp 22656 1504 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 16:18:51,621 basehttp 22656 1504 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:53,693 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:53,694 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:53,723 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:53,724 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:54,061 basehttp 22656 1504 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 27342
+INFO 2025-07-16 16:18:54,115 basehttp 22656 1504 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:56,086 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:56,088 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:56,234 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:56,236 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:56,737 basehttp 22656 1504 "POST /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:18:56,785 basehttp 22656 1504 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15191
+INFO 2025-07-16 16:18:56,843 basehttp 22656 1504 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:18:58,760 log 22656 1504 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:58,762 basehttp 22656 1504 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:18:58,918 log 22656 9496 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:18:58,919 basehttp 22656 9496 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:18:59,381 basehttp 22656 1504 "GET /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 200 27344
+INFO 2025-07-16 16:18:59,440 basehttp 22656 1504 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:01,373 log 22656 34764 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:01,377 basehttp 22656 34764 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:01,398 log 22656 26092 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:01,400 basehttp 22656 26092 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:01,765 basehttp 22656 34764 "POST /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:19:01,818 basehttp 22656 34764 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15185
+INFO 2025-07-16 16:19:01,881 basehttp 22656 34764 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 16:19:03,647 basehttp 22656 34764 "GET /admin/recipes/recipe/b36f47ff-8fcc-4670-af39-54b6473d71e7/change/ HTTP/1.1" 200 27342
+INFO 2025-07-16 16:19:03,706 basehttp 22656 34764 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:03,822 log 22656 34764 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:03,823 basehttp 22656 34764 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:04,094 log 22656 26092 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:04,095 basehttp 22656 26092 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:05,469 basehttp 22656 34764 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:19:05,537 log 22656 38500 Not Found: /robots.txt
+WARNING 2025-07-16 16:19:05,538 basehttp 22656 38500 "GET /robots.txt?486850 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:19:05,552 log 22656 42028 Not Found: /robots.txt
+WARNING 2025-07-16 16:19:05,554 basehttp 22656 42028 "GET /robots.txt?486850 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:19:05,746 log 22656 34764 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:05,747 basehttp 22656 34764 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:07,552 log 22656 34764 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:07,554 basehttp 22656 34764 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:07,590 log 22656 26092 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:07,593 basehttp 22656 26092 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:08,749 basehttp 22656 34764 "GET /admin/recipes/recipe/3779860c-7976-4462-aad4-543e8342582a/change/ HTTP/1.1" 200 27203
+INFO 2025-07-16 16:19:08,805 basehttp 22656 34764 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:10,865 log 22656 22724 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:10,866 basehttp 22656 22724 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:11,467 basehttp 22656 22724 "POST /admin/recipes/recipe/3779860c-7976-4462-aad4-543e8342582a/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:19:11,531 basehttp 22656 22724 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15188
+INFO 2025-07-16 16:19:11,583 basehttp 22656 22724 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:13,497 log 22656 22724 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:13,500 basehttp 22656 22724 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:13,607 log 22656 33516 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:13,609 basehttp 22656 33516 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:14,118 basehttp 22656 22724 "GET /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 200 28015
+INFO 2025-07-16 16:19:14,167 basehttp 22656 22724 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:16,084 log 22656 22724 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:16,086 basehttp 22656 22724 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:16,280 log 22656 33516 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:16,282 basehttp 22656 33516 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:16,837 basehttp 22656 22724 "POST /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:19:16,914 basehttp 22656 22724 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15204
+INFO 2025-07-16 16:19:16,971 basehttp 22656 22724 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:18,917 log 22656 22724 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:18,919 basehttp 22656 22724 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:19,084 log 22656 33516 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:19,086 basehttp 22656 33516 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:19,738 basehttp 22656 22724 "GET /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 200 28015
+INFO 2025-07-16 16:19:19,808 basehttp 22656 22724 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:19:21,751 log 22656 29848 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:21,752 basehttp 22656 29848 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:40,138 basehttp 22656 29848 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 16:19:42,398 basehttp 22656 27136 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:19:42,662 log 22656 27136 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:42,665 basehttp 22656 27136 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:42,725 log 22656 45700 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:42,726 basehttp 22656 45700 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:44,541 log 22656 27136 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:44,542 basehttp 22656 27136 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:19:44,570 log 22656 45700 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:44,571 basehttp 22656 45700 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 16:19:52,225 models 22656 27136 Error extracting features from search image: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpf2l9oj9f'
+INFO 2025-07-16 16:19:52,230 basehttp 22656 27136 "POST /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:19:54,414 log 22656 27136 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:54,415 basehttp 22656 27136 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:19:56,850 basehttp 22656 27136 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:19:56,912 log 22656 37180 Not Found: /robots.txt
+WARNING 2025-07-16 16:19:56,913 basehttp 22656 37180 "GET /robots.txt?486850 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:19:58,954 log 22656 27136 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:19:58,956 basehttp 22656 27136 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 16:20:03,826 models 22656 34720 Error extracting features from search image: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpuyz0d9df'
+INFO 2025-07-16 16:20:03,833 basehttp 22656 34720 "POST /recipes/image-search/ HTTP/1.1" 200 8356
+INFO 2025-07-16 16:20:05,565 basehttp 22656 34720 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:20:05,613 log 22656 12020 Not Found: /robots.txt
+WARNING 2025-07-16 16:20:05,614 basehttp 22656 12020 "GET /robots.txt?486850 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:20:05,830 log 22656 34720 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:05,831 basehttp 22656 34720 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:20:07,438 basehttp 22656 34720 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 16:20:07,630 log 22656 34720 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:07,631 basehttp 22656 34720 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:20:07,783 log 22656 23640 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:07,784 basehttp 22656 23640 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:20:10,199 log 22656 34720 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:10,201 basehttp 22656 34720 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:20:10,226 log 22656 23640 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:10,228 basehttp 22656 23640 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:20:12,464 basehttp 22656 5912 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:20:14,692 log 22656 5912 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:14,694 basehttp 22656 5912 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:20:51,250 log 22656 9608 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:51,252 basehttp 22656 9608 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:20:51,272 log 22656 8752 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:20:51,273 basehttp 22656 8752 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:27:26,140 autoreload 22656 19384 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\image_utils.py changed, reloading.
+INFO 2025-07-16 16:27:39,616 autoreload 5944 21552 Watching for file changes with StatReloader
+INFO 2025-07-16 16:35:49,073 autoreload 44680 37128 Watching for file changes with StatReloader
+INFO 2025-07-16 16:38:30,816 autoreload 31692 32856 Watching for file changes with StatReloader
+INFO 2025-07-16 16:41:27,389 autoreload 32996 38432 Watching for file changes with StatReloader
+INFO 2025-07-16 16:44:54,724 image_utils 26984 12524 Successfully loaded CLIP model on cpu
+INFO 2025-07-16 16:45:06,597 image_utils 20048 23348 Successfully loaded CLIP model on cpu
+INFO 2025-07-16 16:45:06,721 autoreload 20048 23348 Watching for file changes with StatReloader
+INFO 2025-07-16 16:45:31,492 basehttp 20048 6492 "GET / HTTP/1.1" 200 32996
+INFO 2025-07-16 16:45:31,729 basehttp 20048 6492 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,310 basehttp 20048 6492 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,323 basehttp 20048 12676 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,323 basehttp 20048 6492 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,332 basehttp 20048 12676 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,333 basehttp 20048 22428 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,340 basehttp 20048 30312 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,341 basehttp 20048 12676 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,344 basehttp 20048 6492 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,352 basehttp 20048 46036 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,355 basehttp 20048 22428 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,369 basehttp 20048 22428 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:33,383 basehttp 20048 22428 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:35,201 basehttp 20048 16896 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:35,208 basehttp 20048 36264 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-07-16 16:45:35,214 basehttp 20048 23176 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+WARNING 2025-07-16 16:45:36,185 log 20048 23176 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:36,195 basehttp 20048 23176 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:45:40,901 basehttp 20048 23176 "GET /recipes/69484292-4b91-4f1f-adde-e80ab98e4f83/ HTTP/1.1" 200 12674
+WARNING 2025-07-16 16:45:43,172 log 20048 23176 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:43,173 basehttp 20048 23176 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:45:43,249 log 20048 35264 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:43,250 basehttp 20048 35264 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:45:43,677 basehttp 20048 9068 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 16:45:46,207 log 20048 9068 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:46,209 basehttp 20048 9068 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:45:46,237 log 20048 5352 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:46,238 basehttp 20048 5352 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:45:47,007 basehttp 20048 9068 "GET /recipes/69484292-4b91-4f1f-adde-e80ab98e4f83/ HTTP/1.1" 200 12484
+WARNING 2025-07-16 16:45:49,126 log 20048 29692 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:49,128 basehttp 20048 29692 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:45:49,162 log 20048 13060 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:49,164 basehttp 20048 13060 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:45:51,522 basehttp 20048 29692 "GET /recipes/60190f30-1417-4538-92a3-5f11f8a7d741/ HTTP/1.1" 200 12478
+WARNING 2025-07-16 16:45:51,588 log 20048 29692 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:51,591 basehttp 20048 29692 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:45:53,647 log 20048 29692 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:53,649 basehttp 20048 29692 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:45:53,737 log 20048 13060 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:53,738 basehttp 20048 13060 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:45:56,710 log 20048 29692 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:45:56,712 basehttp 20048 29692 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:45:58,072 basehttp 20048 29692 "GET /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 200 28015
+INFO 2025-07-16 16:45:58,223 basehttp 20048 29692 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:46:00,915 log 20048 15920 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:00,916 basehttp 20048 15920 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:00,942 log 20048 43460 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:00,943 basehttp 20048 43460 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:05,338 basehttp 20048 15920 "POST /admin/recipes/recipe/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:46:05,476 basehttp 20048 15920 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15204
+INFO 2025-07-16 16:46:05,542 basehttp 20048 15920 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:46:07,490 log 20048 15920 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:07,492 basehttp 20048 15920 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:07,709 log 20048 43460 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:07,726 basehttp 20048 43460 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:07,746 basehttp 20048 15920 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:46:07,807 basehttp 20048 15920 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:46:09,777 log 20048 15592 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:09,780 basehttp 20048 15592 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:10,427 basehttp 20048 15592 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:46:10,492 basehttp 20048 15592 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 16:46:10,539 basehttp 20048 15592 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:46:12,520 log 20048 24500 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:12,530 basehttp 20048 24500 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:12,558 basehttp 20048 15592 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:46:12,639 basehttp 20048 15592 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:46:12,651 log 20048 7316 Not Found: /robots.txt
+WARNING 2025-07-16 16:46:12,655 log 20048 29484 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:12,656 basehttp 20048 7316 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:46:12,659 basehttp 20048 29484 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:12,673 log 20048 7316 Not Found: /robots.txt
+WARNING 2025-07-16 16:46:12,674 basehttp 20048 7316 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:46:14,575 log 20048 15592 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:14,576 basehttp 20048 15592 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:15,185 basehttp 20048 15592 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:46:17,165 log 20048 15592 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:17,167 basehttp 20048 15592 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:17,589 log 20048 29484 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:17,591 basehttp 20048 29484 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:20,186 basehttp 20048 9080 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:46:22,307 log 20048 9080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:22,308 basehttp 20048 9080 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 16:46:28,126 models 20048 9080 Error extracting features from search image: name 'tempfile' is not defined
+INFO 2025-07-16 16:46:28,132 basehttp 20048 9080 "POST /recipes/image-search/ HTTP/1.1" 200 8356
+INFO 2025-07-16 16:46:30,218 basehttp 20048 37080 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:46:30,286 log 20048 12488 Not Found: /robots.txt
+WARNING 2025-07-16 16:46:30,287 basehttp 20048 12488 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:46:30,376 log 20048 37080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:30,378 basehttp 20048 37080 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:30,395 log 20048 31356 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:30,397 basehttp 20048 31356 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:31,718 basehttp 20048 37080 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 16:46:32,260 log 20048 37080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:32,266 basehttp 20048 37080 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:34,197 log 20048 37080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:34,199 basehttp 20048 37080 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:34,299 log 20048 31356 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:34,303 basehttp 20048 31356 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:36,689 basehttp 20048 37080 "GET /recipes/search/ HTTP/1.1" 200 16515
+WARNING 2025-07-16 16:46:40,177 log 20048 27656 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:40,178 basehttp 20048 27656 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:43,071 basehttp 20048 27656 "POST /recipes/search/ HTTP/1.1" 200 18903
+WARNING 2025-07-16 16:46:45,264 log 20048 27656 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:45,265 basehttp 20048 27656 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:46:45,296 log 20048 6708 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:45,299 basehttp 20048 6708 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:46,821 basehttp 20048 27656 "GET /recipes/search/ HTTP/1.1" 200 16405
+WARNING 2025-07-16 16:46:46,878 log 20048 34124 Not Found: /robots.txt
+WARNING 2025-07-16 16:46:46,882 basehttp 20048 34124 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:46:48,799 log 20048 35076 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:48,799 basehttp 20048 35076 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:50,020 basehttp 20048 35076 "GET /recipes/search/ HTTP/1.1" 200 16405
+WARNING 2025-07-16 16:46:52,095 log 20048 35076 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:46:52,096 basehttp 20048 35076 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:46:59,949 basehttp 20048 35076 "POST /recipes/search/ HTTP/1.1" 200 9420
+WARNING 2025-07-16 16:47:02,417 log 20048 35076 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:02,418 basehttp 20048 35076 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:47:03,354 basehttp 20048 35076 "GET /recipes/search/ HTTP/1.1" 200 16405
+WARNING 2025-07-16 16:47:03,418 log 20048 13800 Not Found: /robots.txt
+WARNING 2025-07-16 16:47:03,418 basehttp 20048 13800 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:47:05,416 log 20048 35076 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:05,418 basehttp 20048 35076 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:47:05,485 log 20048 35168 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:05,486 basehttp 20048 35168 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:47:09,107 basehttp 20048 35076 "POST /recipes/search/ HTTP/1.1" 200 11025
+WARNING 2025-07-16 16:47:11,312 log 20048 35076 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:11,313 basehttp 20048 35076 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:47:11,335 log 20048 35168 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:11,335 basehttp 20048 35168 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:47:13,193 basehttp 20048 35076 "GET /recipes/b5d27838-f8b1-4997-82ed-cf712a504545/ HTTP/1.1" 200 12546
+WARNING 2025-07-16 16:47:15,283 log 20048 29208 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:15,284 basehttp 20048 29208 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:47:17,494 log 20048 29208 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:17,495 basehttp 20048 29208 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:47:17,588 log 20048 8968 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:17,589 basehttp 20048 8968 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:47:17,626 basehttp 20048 29208 "GET /recipes/search/ HTTP/1.1" 200 16405
+WARNING 2025-07-16 16:47:17,683 log 20048 19200 Not Found: /robots.txt
+WARNING 2025-07-16 16:47:17,684 basehttp 20048 19200 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:47:19,695 log 20048 29208 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:19,696 basehttp 20048 29208 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:47:19,797 log 20048 8968 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:19,798 basehttp 20048 8968 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:47:21,543 basehttp 20048 29208 "GET / HTTP/1.1" 200 32996
+WARNING 2025-07-16 16:47:24,925 log 20048 25824 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:24,926 basehttp 20048 25824 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:47:24,948 log 20048 37560 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:47:24,949 basehttp 20048 37560 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:48:00,594 log 20048 37280 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:48:00,596 basehttp 20048 37280 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:48:53,925 basehttp 20048 36160 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:48:58,032 log 20048 36160 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:48:58,034 basehttp 20048 36160 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:48:58,053 log 20048 15192 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:48:58,053 basehttp 20048 15192 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 16:49:03,503 models 20048 21328 Error extracting features from search image: name 'tempfile' is not defined
+INFO 2025-07-16 16:49:03,511 basehttp 20048 21328 "POST /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:49:05,745 log 20048 21328 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:49:05,746 basehttp 20048 21328 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:49:05,771 log 20048 6804 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:49:05,773 basehttp 20048 6804 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 16:49:11,813 models 20048 21796 Error extracting features from search image: name 'tempfile' is not defined
+INFO 2025-07-16 16:49:11,818 basehttp 20048 21796 "POST /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:49:14,033 log 20048 21796 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:49:14,035 basehttp 20048 21796 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:49:14,081 log 20048 24552 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:49:14,082 basehttp 20048 24552 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:49:44,330 autoreload 20048 23348 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:50:07,002 image_utils 42704 41924 Successfully loaded CLIP model on cpu
+INFO 2025-07-16 16:50:07,194 autoreload 42704 41924 Watching for file changes with StatReloader
+INFO 2025-07-16 16:50:59,933 basehttp 42704 11452 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:51:03,452 log 42704 11452 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:03,453 basehttp 42704 11452 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:51:03,474 log 42704 34340 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:03,475 basehttp 42704 34340 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-07-16 16:51:11,185 models 42704 17652 Error extracting features from search image: [WinError 32] The process cannot access the file because it is being used by another process: 'C:\\Users\\Admin\\AppData\\Local\\Temp\\tmpjt75py79'
+INFO 2025-07-16 16:51:11,191 basehttp 42704 17652 "POST /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:51:13,522 log 42704 17652 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:13,523 basehttp 42704 17652 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:51:29,767 basehttp 42704 588 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27727
+INFO 2025-07-16 16:51:29,885 basehttp 42704 588 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 16:51:30,547 basehttp 42704 588 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+WARNING 2025-07-16 16:51:32,667 log 42704 588 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:32,668 basehttp 42704 588 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:51:45,822 basehttp 42704 18656 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:51:45,942 basehttp 42704 18656 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 16:51:46,016 basehttp 42704 18656 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:51:48,038 log 42704 18656 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:48,039 basehttp 42704 18656 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:51:48,576 basehttp 42704 18656 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:51:48,630 basehttp 42704 18656 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:51:50,698 log 42704 25456 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:50,698 basehttp 42704 25456 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:51:55,310 basehttp 42704 25456 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:51:57,452 log 42704 25456 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:57,453 basehttp 42704 25456 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:51:57,692 basehttp 42704 25456 "GET /admin/recipes/recipe/9c54ee73-e107-4d05-9a45-5ab77f9d2665/change/ HTTP/1.1" 200 27296
+INFO 2025-07-16 16:51:57,752 basehttp 42704 25456 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:51:59,892 log 42704 33660 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:51:59,893 basehttp 42704 33660 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:02,651 basehttp 42704 33660 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+INFO 2025-07-16 16:52:04,430 basehttp 42704 33660 "GET /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 200 27344
+INFO 2025-07-16 16:52:04,476 basehttp 42704 33660 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:52:04,599 log 42704 33660 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:04,600 basehttp 42704 33660 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:52:06,598 log 42704 33660 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:06,598 basehttp 42704 33660 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:07,130 basehttp 42704 33660 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:52:07,197 log 42704 11332 Not Found: /robots.txt
+WARNING 2025-07-16 16:52:07,198 basehttp 42704 11332 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:52:07,207 log 42704 7460 Not Found: /robots.txt
+WARNING 2025-07-16 16:52:07,208 basehttp 42704 7460 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+INFO 2025-07-16 16:52:08,820 basehttp 42704 33660 "GET /admin/recipes/recipe/6f904ff2-2106-498b-a26f-e2eff134d6ca/change/ HTTP/1.1" 200 27312
+INFO 2025-07-16 16:52:08,870 basehttp 42704 33660 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:52:09,093 log 42704 1740 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:09,096 basehttp 42704 1740 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:10,503 basehttp 42704 1740 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:52:10,843 log 42704 1740 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:10,844 basehttp 42704 1740 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:12,557 basehttp 42704 1740 "GET /admin/recipes/recipe/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/change/ HTTP/1.1" 200 27186
+WARNING 2025-07-16 16:52:12,559 log 42704 17080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:12,561 basehttp 42704 17080 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:12,616 basehttp 42704 17080 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 16:52:14,459 basehttp 42704 17080 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:52:14,569 log 42704 13672 Not Found: /robots.txt
+WARNING 2025-07-16 16:52:14,578 basehttp 42704 13672 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:52:14,600 log 42704 39868 Not Found: /robots.txt
+WARNING 2025-07-16 16:52:14,602 basehttp 42704 39868 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:52:14,609 log 42704 17080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:14,610 basehttp 42704 17080 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:52:16,467 log 42704 17080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:16,468 basehttp 42704 17080 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:16,822 basehttp 42704 17080 "GET /admin/recipes/recipe/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/change/ HTTP/1.1" 200 27926
+INFO 2025-07-16 16:52:16,863 basehttp 42704 17080 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:52:18,771 log 42704 17080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:18,772 basehttp 42704 17080 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:19,175 basehttp 42704 17080 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:52:21,128 log 42704 17080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:21,129 basehttp 42704 17080 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:21,257 basehttp 42704 17080 "GET /admin/recipes/recipe/1b8dd26b-0602-4f87-b40b-8b96ccf95c1b/change/ HTTP/1.1" 200 27280
+INFO 2025-07-16 16:52:21,340 basehttp 42704 17080 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:52:23,343 log 42704 17080 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:23,344 basehttp 42704 17080 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:23,629 basehttp 42704 17080 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:52:23,682 log 42704 39868 Not Found: /robots.txt
+WARNING 2025-07-16 16:52:23,683 basehttp 42704 39868 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:52:23,692 log 42704 13672 Not Found: /robots.txt
+WARNING 2025-07-16 16:52:23,693 basehttp 42704 13672 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:52:25,629 log 42704 10596 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:25,630 basehttp 42704 10596 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:52:28,818 basehttp 42704 10596 "GET /admin/recipes/recipe/60190f30-1417-4538-92a3-5f11f8a7d741/change/ HTTP/1.1" 200 27222
+INFO 2025-07-16 16:52:28,866 basehttp 42704 10596 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:52:30,812 log 42704 10596 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:52:30,813 basehttp 42704 10596 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:53:07,262 log 42704 36716 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:53:07,263 basehttp 42704 36716 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:53:57,947 autoreload 42704 41924 C:\Users\Admin\Desktop\test\new\recipe-finder-django-main\recipe-finder-with image search\recipes\models.py changed, reloading.
+INFO 2025-07-16 16:54:11,060 image_utils 20952 41560 Successfully loaded CLIP model on cpu
+INFO 2025-07-16 16:54:11,140 autoreload 20952 41560 Watching for file changes with StatReloader
+INFO 2025-07-16 16:55:00,990 image_utils 36592 40688 Successfully loaded CLIP model on cpu
+INFO 2025-07-16 16:55:09,678 image_utils 39144 31672 Successfully loaded CLIP model on cpu
+INFO 2025-07-16 16:55:09,758 autoreload 39144 31672 Watching for file changes with StatReloader
+INFO 2025-07-16 16:55:17,925 basehttp 39144 8372 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+INFO 2025-07-16 16:55:18,168 basehttp 39144 8372 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 16:55:20,641 basehttp 39144 8372 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:55:20,826 basehttp 39144 8372 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:55:20,901 log 39144 8372 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:20,905 basehttp 39144 8372 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:55:23,082 log 39144 8372 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:23,083 basehttp 39144 8372 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:55:23,674 basehttp 39144 8372 "POST /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:55:23,736 basehttp 39144 8372 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15199
+INFO 2025-07-16 16:55:23,797 basehttp 39144 8372 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-07-16 16:55:25,888 basehttp 39144 38820 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 27332
+INFO 2025-07-16 16:55:25,947 basehttp 39144 38820 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:55:25,974 log 39144 38820 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:25,975 basehttp 39144 38820 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:55:27,774 basehttp 39144 38820 "GET /admin/recipes/recipe/ HTTP/1.1" 200 14947
+WARNING 2025-07-16 16:55:27,858 log 39144 26384 Not Found: /robots.txt
+WARNING 2025-07-16 16:55:27,859 basehttp 39144 26384 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:55:27,875 log 39144 8324 Not Found: /robots.txt
+WARNING 2025-07-16 16:55:27,876 basehttp 39144 8324 "GET /robots.txt?486851 HTTP/1.1" 404 3216
+WARNING 2025-07-16 16:55:28,158 log 39144 38820 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:28,160 basehttp 39144 38820 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:55:29,847 basehttp 39144 38820 "GET /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 200 27344
+WARNING 2025-07-16 16:55:29,940 log 39144 19968 Not Found: /serviceworker.js
+INFO 2025-07-16 16:55:29,942 basehttp 39144 38820 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:55:29,943 basehttp 39144 19968 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:55:32,244 log 39144 38820 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:32,247 basehttp 39144 38820 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:55:32,262 basehttp 39144 19968 "POST /admin/recipes/recipe/af27eea2-e612-48a2-adf5-caa760c051a6/change/ HTTP/1.1" 302 0
+INFO 2025-07-16 16:55:32,344 basehttp 39144 19968 "GET /admin/recipes/recipe/ HTTP/1.1" 200 15185
+INFO 2025-07-16 16:55:32,424 basehttp 39144 19968 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+WARNING 2025-07-16 16:55:34,703 log 39144 8868 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:34,704 basehttp 39144 8868 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:55:36,583 basehttp 39144 8868 "GET /recipes/image-search/ HTTP/1.1" 200 8356
+WARNING 2025-07-16 16:55:41,623 log 39144 16552 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:41,628 basehttp 39144 16552 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-07-16 16:55:52,105 basehttp 39144 19700 "POST /recipes/image-search/ HTTP/1.1" 200 10853
+WARNING 2025-07-16 16:55:55,025 log 39144 19700 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:55:55,026 basehttp 39144 19700 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-07-16 16:56:24,420 log 39144 20000 Not Found: /serviceworker.js
+WARNING 2025-07-16 16:56:24,421 basehttp 39144 20000 "GET /serviceworker.js HTTP/1.1" 404 3227

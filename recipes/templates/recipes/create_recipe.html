@@ -1,7 +1,7 @@
 {% extends 'main.html' %} {% block content %}
 
 <div class="container">
-<form method="post" action="">
+<form method="post" action="" enctype="multipart/form-data">
   {% csrf_token %}
   <div class="mb-3">
     <label for="recipe_name" class="form-label">Recipe Name</label>
@@ -47,13 +47,15 @@
   </div>
 
   <div class="mb-3">
-    <label for="recipe_image" class="form-label">Recipe Image URL</label>
+    <label for="recipe_image" class="form-label">Recipe Image</label>
     <input
-      type="text"
+      type="file"
       class="form-control form-control-md"
       name="recipe_image"
-      placeholder="Enter recipe image URL..."
+      accept="image/*"
+      required
     />
+    <div class="form-text">Upload an image of your recipe</div>
   </div>
 
   <label for="main_ingredient" class="form-label">Main Ingredient</label>
