@@ -10,6 +10,7 @@ import os
 from PIL import Image
 import io
 import tempfile
+from django.utils import timezone
 
 logger = logging.getLogger(__name__)
 
@@ -284,67 +285,95 @@ def delete_recipe(request, id):
         return render(request, 'error.html', context)
 
 def image_search(request):
-    """Handle image-based recipe search using CLIP and FAISS"""
+    """Handle image-based recipe search using CLIP"""
+    context = {
+        'error': None,
+        'results': [],
+        'query_image': None,
+        'msg': None
+    }
+
     if request.method == 'POST' and request.FILES.get('image'):
         try:
-            # Save the uploaded image temporarily
+            # Validate image file
             uploaded_image = request.FILES['image']
+            if not uploaded_image.content_type.startswith('image/'):
+                raise ValueError("Please upload a valid image file (JPEG, PNG, etc.)")
             
+            if uploaded_image.size > 5 * 1024 * 1024:  # 5MB limit
+                raise ValueError("Image size should be less than 5MB")
+
             # Create a temporary ImageSearchQuery to extract features
             search_query = ImageSearchQuery(
-                user=request.user,
+                user=request.user if request.user.is_authenticated else None,
                 query_image=uploaded_image
             )
             search_query.save()  # This will extract features
             
             # Get features from the search query
-            query_features = search_query.extract_image_features()
+            query_features = search_query.image_features
             
             if not query_features:
-                messages.error(request, "Could not process the uploaded image. Please try another image.")
-                return render(request, 'recipes/image_search.html')
+                search_query.delete()  # Clean up failed search query
+                raise ValueError("Could not process the uploaded image. Please ensure it's a clear, well-lit food image.")
             
             # Find similar recipes using FAISS
             similar_recipes = Recipe.find_similar_recipes(
                 query_features=query_features,
-                threshold=0.3,  # Lower threshold for more results
-                max_results=10
+                threshold=0.4,  # Adjusted threshold for better results
+                max_results=12  # Show more results
             )
             
-            context = {
-                'results': [],
-                'query_image': search_query.query_image,
-                'msg': 'No matching recipes found. Try another image.'
-            }
-            
-            if similar_recipes:
-                # Format results
-                results = []
-                for match in similar_recipes:
-                    recipe = match['recipe']
-                    score = match['score']
-                    
-                    results.append({
-                        'recipe': recipe,
-                        'score': f"{score:.2%}",
-                        'match_details': [
-                            f"Visual similarity score: {score:.2%}",
-                            f"Recipe type: {recipe.recipe_type}",
-                            f"Main ingredient: {recipe.recipe_main_ingredient}",
-                            f"Cuisine: {recipe.recipe_cuisine}"
-                        ]
-                    })
-
+            if not similar_recipes:
                 context.update({
-                    'results': results,
-                    'msg': f'Found {len(results)} visually similar recipes'
+                    'query_image': search_query.query_image,
+                    'msg': 'No matching recipes found. Try another image or check our search tips.',
+                    'show_tips': True
                 })
+                return render(request, 'recipes/image_search_results.html', context)
+            
+            # Format results
+            results = []
+            for match in similar_recipes:
+                recipe = match['recipe']
+                score = match['score']
+                
+                # Format score as percentage
+                score_percent = f"{score * 100:.1f}%"
+                
+                results.append({
+                    'recipe': recipe,
+                    'score': score_percent,
+                    'match_details': [
+                        f"Visual similarity: {score_percent}",
+                        f"Recipe type: {recipe.recipe_type}",
+                        f"Main ingredient: {recipe.recipe_main_ingredient}",
+                        f"Cuisine: {recipe.recipe_cuisine}"
+                    ]
+                })
+
+            context.update({
+                'results': results,
+                'query_image': search_query.query_image,
+                'msg': f'Found {len(results)} visually similar recipes'
+            })
+            
+            # Clean up old search queries
+            ImageSearchQuery.objects.filter(
+                user=request.user if request.user.is_authenticated else None,
+                created_at__lt=timezone.now() - timezone.timedelta(hours=1)
+            ).delete()
             
             return render(request, 'recipes/image_search_results.html', context)
 
+        except ValueError as e:
+            # Handle validation errors
+            context['error'] = str(e)
+            return render(request, 'recipes/image_search.html', context)
         except Exception as e:
+            # Handle unexpected errors
             logger.error(f"Error in image search: {str(e)}")
-            messages.error(request, "An error occurred during image search. Please try again.")
-            return render(request, 'recipes/image_search.html', {'error': str(e)})
+            context['error'] = "An unexpected error occurred. Please try again."
+            return render(request, 'recipes/image_search.html', context)
 
-    return render(request, 'recipes/image_search.html')
+    return render(request, 'recipes/image_search.html', context)

@@ -15,6 +15,7 @@ import dj_database_url
 from dotenv import load_dotenv
 load_dotenv()
 import os
+import torch
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -138,6 +139,17 @@ STATICFILES_STORAGE = 'whitenoise.storage.CompressedManifestStaticFilesStorage'
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
 
+# Ensure media directories exist
+REQUIRED_DIRS = [
+    os.path.join(MEDIA_ROOT, 'recipes'),
+    os.path.join(MEDIA_ROOT, 'searches'),
+    os.path.join(BASE_DIR, 'models'),
+]
+
+for directory in REQUIRED_DIRS:
+    if not os.path.exists(directory):
+        os.makedirs(directory)
+
 # Default primary key field type
 # https://docs.djangoproject.com/en/4.2/ref/settings/#default-auto-field
 
@@ -179,4 +191,20 @@ LOGGING = {
             'propagate': True,
         },
     },
+}
+
+# CLIP Model Settings
+CLIP_MODEL_ID = "openai/clip-vit-base-patch32"
+CLIP_CACHE_DIR = os.path.join(BASE_DIR, 'models')
+CLIP_DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+CLIP_BATCH_SIZE = 32
+CLIP_FEATURE_DIMENSION = 512
+
+# Cache settings
+CACHES = {
+    'default': {
+        'BACKEND': 'django.core.cache.backends.locmem.LocMemCache',
+        'LOCATION': 'unique-snowflake',
+        'TIMEOUT': 3600,  # 1 hour
+    }
 }

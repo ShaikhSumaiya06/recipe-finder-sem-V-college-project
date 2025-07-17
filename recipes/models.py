@@ -9,16 +9,19 @@ import numpy as np
 import tempfile
 import io
 from PIL import Image
-from .image_utils import extract_features, build_faiss_index, find_similar_images
+from .image_utils import extract_features, build_faiss_index, find_similar_images, batch_extract_features
 from django.db.models.signals import post_save, post_delete
 from django.dispatch import receiver
 from django.core.cache import cache
+from typing import List, Dict, Optional
+from tqdm import tqdm
 
 logger = logging.getLogger(__name__)
 
 # Cache keys
 FAISS_INDEX_KEY = 'recipe_faiss_index'
 RECIPE_IDS_KEY = 'recipe_ids_list'
+FEATURE_BATCH_SIZE = 32
 
 class MainIngredient(models.Model):
   id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
@@ -97,7 +100,7 @@ class Recipe(models.Model):
     def __str__(self) -> str:
         return self.recipe_name
 
-    def extract_image_features(self):
+    def extract_image_features(self) -> Optional[List[float]]:
         """Extract features from recipe image"""
         temp_path = None
         try:
@@ -165,27 +168,41 @@ class Recipe(models.Model):
             if cached_index and cached_ids:
                 return cached_index, cached_ids
             
-            # Get all recipes with features
-            recipes = Recipe.objects.exclude(image_features__isnull=True)
+            # Get all recipes with images
+            recipes = Recipe.objects.exclude(recipe_image='')
             
-            # Collect feature vectors and IDs
-            feature_vectors = []
+            # Collect image paths and IDs
+            image_paths = []
             recipe_ids = []
             
             for recipe in recipes:
-                if recipe.image_features:
-                    feature_vectors.append(np.array(recipe.image_features))
+                if hasattr(recipe.recipe_image, 'path') and os.path.exists(recipe.recipe_image.path):
+                    image_paths.append(recipe.recipe_image.path)
                     recipe_ids.append(str(recipe.id))
+            
+            if not image_paths:
+                return None, []
+            
+            # Extract features in batches
+            features_dict = batch_extract_features(image_paths, batch_size=FEATURE_BATCH_SIZE)
+            
+            # Build feature vectors list in the same order as recipe_ids
+            feature_vectors = []
+            valid_recipe_ids = []
+            
+            for path, recipe_id in zip(image_paths, recipe_ids):
+                if path in features_dict:
+                    feature_vectors.append(features_dict[path])
+                    valid_recipe_ids.append(recipe_id)
             
             # Build index
             if feature_vectors:
                 index = build_faiss_index(feature_vectors)
-                
-                # Cache the index and IDs
-                cache.set(FAISS_INDEX_KEY, index, timeout=3600)  # Cache for 1 hour
-                cache.set(RECIPE_IDS_KEY, recipe_ids, timeout=3600)
-                
-                return index, recipe_ids
+                if index:
+                    # Cache the index and IDs
+                    cache.set(FAISS_INDEX_KEY, index, timeout=3600)  # Cache for 1 hour
+                    cache.set(RECIPE_IDS_KEY, valid_recipe_ids, timeout=3600)
+                    return index, valid_recipe_ids
             
             return None, []
             
@@ -280,7 +297,7 @@ class ImageSearchQuery(models.Model):
     
     def extract_image_features(self):
         """Extract features from the query image"""
-        temp_file = None
+        temp_path = None
         try:
             if not self.query_image:
                 logger.error("No query image available")
@@ -288,7 +305,7 @@ class ImageSearchQuery(models.Model):
 
             # Create a unique temporary file name
             temp_dir = tempfile.gettempdir()
-            temp_name = f"recipe_search_{uuid.uuid4().hex[:8]}.jpg"
+            temp_name = f"search_{uuid.uuid4().hex[:8]}.jpg"
             temp_path = os.path.join(temp_dir, temp_name)
             
             # Read image data

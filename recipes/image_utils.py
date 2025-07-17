@@ -7,65 +7,91 @@ import logging
 from pathlib import Path
 import os
 from django.conf import settings
-from typing import List, Tuple, Optional
+from typing import List, Tuple, Optional, Dict
+import ftfy
+import regex
+from tqdm import tqdm
+from transformers import CLIPProcessor, CLIPModel
+from torch.utils.data import DataLoader
+from torchvision.transforms import Compose, Resize, CenterCrop, ToTensor, Normalize
 
 logger = logging.getLogger(__name__)
 
 # Initialize CLIP model
 try:
     device = "cuda" if torch.cuda.is_available() else "cpu"
-    model, preprocess = clip.load("ViT-B/32", device=device)
+    model_id = "openai/clip-vit-base-patch32"
+    model = CLIPModel.from_pretrained(model_id).to(device)
+    processor = CLIPProcessor.from_pretrained(model_id)
     logger.info(f"Successfully loaded CLIP model on {device}")
 except Exception as e:
     logger.error(f"Error loading CLIP model: {str(e)}")
     model = None
-    preprocess = None
+    processor = None
 
 # Initialize FAISS index
 FEATURE_DIMENSION = 512  # CLIP ViT-B/32 feature dimension
 index = faiss.IndexFlatIP(FEATURE_DIMENSION)  # Inner product index for cosine similarity
 
+def preprocess_image(image_path: str) -> Optional[torch.Tensor]:
+    """Preprocess image for CLIP model"""
+    try:
+        with Image.open(image_path) as image:
+            if image.mode != "RGB":
+                image = image.convert("RGB")
+            inputs = processor(images=image, return_tensors="pt", padding=True)
+            return inputs.to(device)
+    except Exception as e:
+        logger.error(f"Error preprocessing image {image_path}: {str(e)}")
+        return None
+
 def extract_features(image_path: str) -> Optional[np.ndarray]:
     """Extract feature vector from image using CLIP"""
     try:
-        if not model or not preprocess:
+        if not model or not processor:
             logger.error("CLIP model not initialized")
             return None
 
-        # Open and preprocess image
-        with Image.open(image_path) as image:
-            image = image.convert("RGB")
-            image_input = preprocess(image).unsqueeze(0).to(device)
-        
+        # Preprocess image
+        inputs = preprocess_image(image_path)
+        if inputs is None:
+            return None
+
         # Extract features
         with torch.no_grad():
-            image_features = model.encode_image(image_input)
+            image_features = model.get_image_features(**inputs)
             # Normalize features
-            image_features /= image_features.norm(dim=-1, keepdim=True)
+            image_features = image_features / image_features.norm(dim=-1, keepdim=True)
             # Convert to numpy and move to CPU if needed
             features = image_features.cpu().numpy()
-            
+
         return features.flatten()
-        
+
     except Exception as e:
         logger.error(f"Error extracting features: {str(e)}")
         return None
 
-def build_faiss_index(feature_vectors: List[np.ndarray]) -> faiss.Index:
+def build_faiss_index(feature_vectors: List[np.ndarray]) -> Optional[faiss.Index]:
     """Build FAISS index from feature vectors"""
     try:
-        # Create a new index
-        new_index = faiss.IndexFlatIP(FEATURE_DIMENSION)
+        if not feature_vectors:
+            return None
+
+        # Convert list to numpy array
+        features = np.vstack(feature_vectors)
         
-        # Add vectors to index
-        if feature_vectors:
-            vectors = np.stack(feature_vectors)
-            new_index.add(vectors)
-            
-        return new_index
+        # Normalize features
+        faiss.normalize_L2(features)
+        
+        # Build index
+        index = faiss.IndexFlatIP(FEATURE_DIMENSION)
+        index.add(features)
+        
+        return index
+        
     except Exception as e:
         logger.error(f"Error building FAISS index: {str(e)}")
-        return faiss.IndexFlatIP(FEATURE_DIMENSION)
+        return None
 
 def find_similar_images(query_features: np.ndarray, 
                        index: faiss.Index,
@@ -76,8 +102,9 @@ def find_similar_images(query_features: np.ndarray,
         if index.ntotal == 0:
             return []
             
-        # Ensure features are in correct shape
+        # Ensure features are in correct shape and normalized
         query_features = query_features.reshape(1, -1)
+        faiss.normalize_L2(query_features)
         
         # Search the index
         similarities, indices = index.search(query_features, min(k, index.ntotal))
@@ -86,7 +113,9 @@ def find_similar_images(query_features: np.ndarray,
         results = []
         for idx, sim in zip(indices[0], similarities[0]):
             if idx < len(recipe_ids):
-                results.append((recipe_ids[idx], float(sim)))
+                # Convert similarity score to percentage
+                similarity_score = (float(sim) + 1) / 2  # Convert from [-1,1] to [0,1]
+                results.append((recipe_ids[idx], similarity_score))
                 
         return results
         
@@ -94,43 +123,52 @@ def find_similar_images(query_features: np.ndarray,
         logger.error(f"Error searching FAISS index: {str(e)}")
         return []
 
-def compute_similarity(query_features: np.ndarray, stored_features: np.ndarray) -> float:
-    """Compute cosine similarity between two feature vectors"""
+def batch_extract_features(image_paths: List[str], batch_size: int = 32) -> Dict[str, np.ndarray]:
+    """Extract features from multiple images in batches"""
     try:
-        if query_features is None or stored_features is None:
-            return 0.0
-            
-        # Normalize features
-        query_features = query_features / np.linalg.norm(query_features)
-        stored_features = stored_features / np.linalg.norm(stored_features)
-        
-        # Compute similarity
-        similarity = np.dot(query_features, stored_features)
-        return float(similarity)
-        
-    except Exception as e:
-        logger.error(f"Error computing similarity: {str(e)}")
-        return 0.0
-
-def extract_text_features(text: str) -> Optional[np.ndarray]:
-    """Extract features from text using CLIP"""
-    try:
-        if not model:
+        if not model or not processor:
             logger.error("CLIP model not initialized")
-            return None
+            return {}
 
-        # Tokenize and encode text
-        text_tokens = clip.tokenize([text]).to(device)
-        
-        with torch.no_grad():
-            text_features = model.encode_text(text_tokens)
-            # Normalize features
-            text_features /= text_features.norm(dim=-1, keepdim=True)
-            # Convert to numpy and move to CPU if needed
-            features = text_features.cpu().numpy()
+        features_dict = {}
+        for i in tqdm(range(0, len(image_paths), batch_size), desc="Extracting features"):
+            batch_paths = image_paths[i:i + batch_size]
+            batch_images = []
+            valid_paths = []
             
-        return features.flatten()
+            # Preprocess batch
+            for path in batch_paths:
+                try:
+                    image = Image.open(path).convert("RGB")
+                    batch_images.append(image)
+                    valid_paths.append(path)
+                except Exception as e:
+                    logger.warning(f"Error loading image {path}: {str(e)}")
+                    continue
+            
+            if not batch_images:
+                continue
+                
+            # Process batch
+            try:
+                inputs = processor(images=batch_images, return_tensors="pt", padding=True)
+                inputs = inputs.to(device)
+                
+                with torch.no_grad():
+                    batch_features = model.get_image_features(**inputs)
+                    batch_features = batch_features / batch_features.norm(dim=-1, keepdim=True)
+                    batch_features = batch_features.cpu().numpy()
+                
+                # Store features
+                for path, features in zip(valid_paths, batch_features):
+                    features_dict[path] = features.flatten()
+                    
+            except Exception as e:
+                logger.error(f"Error processing batch: {str(e)}")
+                continue
+                
+        return features_dict
         
     except Exception as e:
-        logger.error(f"Error extracting text features: {str(e)}")
-        return None 
+        logger.error(f"Error in batch feature extraction: {str(e)}")
+        return {} 
