@@ -1,0 +1,227 @@
+{% extends 'main.html' %}
+{% block content %}
+<style>
+  .form-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .form-title {
+    color: var(--text-dark);
+    font-size: 2rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .form-group {
+    margin-bottom: 1.5rem;
+  }
+
+  .form-label {
+    display: block;
+    color: var(--text-dark);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+
+  .form-control {
+    width: 100%;
+    padding: 0.75rem;
+
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+  }
+
+  .form-control:focus {
+    border-color: var(--primary-color);
+    outline: none;
+  }
+
+  textarea.form-control {
+    min-height: 150px;
+    resize: vertical;
+  }
+
+  .form-select {
+    width: 100%;
+    padding: 0.75rem;
+   
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: white;
+    cursor: pointer;
+  }
+
+  .form-select:focus {
+    border-color: var(--primary-color);
+    outline: none;
+  }
+
+  .btn-submit {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+
+  .btn-submit:hover {
+    background: var(--primary-dark);
+  }
+
+  .allergens-group {
+    margin-top: 1rem;
+  }
+
+  .allergen-checkbox {
+    display: inline-block;
+    margin-right: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .allergen-label {
+    display: inline-flex;
+    align-items: center;
+    cursor: pointer;
+  }
+
+  .allergen-input {
+    margin-right: 0.5rem;
+  }
+
+  .current-image {
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+
+  .current-image img {
+    max-width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  }
+
+  @media (max-width: 768px) {
+    .form-container {
+      margin: 1rem;
+      padding: 1rem;
+    }
+
+    .form-title {
+      font-size: 1.5rem;
+    }
+  }
+</style>
+
+<div class="form-container">
+  <h1 class="form-title">Update Recipe</h1>
+  
+  <form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    
+    <div class="form-group">
+      <label class="form-label" for="recipe_name">Recipe Name</label>
+      <input type="text" class="form-control" id="recipe_name" name="recipe_name" value="{{ recipe.recipe_name }}" required>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="recipe_description">Description (Optional)</label>
+      <textarea class="form-control" id="recipe_description" name="recipe_description">{{ recipe.recipe_description }}</textarea>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="recipe_ingredients">Ingredients</label>
+      <textarea class="form-control" id="recipe_ingredients" name="recipe_ingredients" required>{{ recipe.recipe_ingredients }}</textarea>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="recipe_method">Method</label>
+      <textarea class="form-control" id="recipe_method" name="recipe_method" required>{{ recipe.recipe_method }}</textarea>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="main_ingredient">Main Ingredient</label>
+      <select class="form-select" id="main_ingredient" name="main_ingredient" required>
+        {% for ingredient in main_ingredients %}
+          <option value="{{ ingredient.ingredient_name }}" {% if ingredient == recipe.recipe_main_ingredient %}selected{% endif %}>
+            {{ ingredient.ingredient_name }}
+          </option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="cuisine">Cuisine</label>
+      <select class="form-select" id="cuisine" name="cuisine" required>
+        {% for cuisine_item in cuisines %}
+          <option value="{{ cuisine_item.cuisine_name }}" {% if cuisine_item == recipe.recipe_cuisine %}selected{% endif %}>
+            {{ cuisine_item.cuisine_name }}
+          </option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="recipe_type">Recipe Type</label>
+      <select class="form-select" id="recipe_type" name="recipe_type" required>
+        {% for type in recipe_types %}
+          <option value="{{ type.type_name }}" {% if type == recipe.recipe_type %}selected{% endif %}>
+            {{ type.type_name }}
+          </option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label" for="prep_time">Preparation Time</label>
+      <select class="form-select" id="prep_time" name="prep_time" required>
+        {% for time in prep_times %}
+          <option value="{{ time.prep_time }}" {% if time == recipe.recipe_prep_time %}selected{% endif %}>
+            {{ time.prep_time }}
+          </option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Allergens</label>
+      <div class="allergens-group">
+        {% for allergen in allergens %}
+          <div class="allergen-checkbox">
+            <label class="allergen-label">
+              <input type="checkbox" class="allergen-input" name="allergens" value="{{ allergen.id }}"
+                {% if allergen in recipe.allergens.all %}checked{% endif %}>
+              {{ allergen.name }}
+            </label>
+          </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label class="form-label">Recipe Image</label>
+      {% if recipe.recipe_image %}
+        <div class="current-image">
+          <img src="{{ recipe.recipe_image.url }}" alt="{{ recipe.recipe_name }}">
+          <p>Current image: {{ recipe.recipe_image.name }}</p>
+        </div>
+      {% endif %}
+      <input type="file" class="form-control" id="recipe_image" name="recipe_image" accept="image/*">
+      <small>Leave empty to keep current image</small>
+    </div>
+
+    <button type="submit" class="btn-submit">Update Recipe</button>
+  </form>
+</div>
+{% endblock %} 

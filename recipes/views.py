@@ -1,4 +1,4 @@
-from django.shortcuts import render, redirect
+from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib import messages
 from django.db.models import Q 
 from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe, Allergen, UserAllergen, ImageSearchQuery
@@ -11,6 +11,10 @@ from PIL import Image
 import io
 import tempfile
 from django.utils import timezone
+import uuid
+from django.http import JsonResponse
+from django.views.decorators.csrf import csrf_exempt
+from .utils import RecipeImageSearchEngine
 
 logger = logging.getLogger(__name__)
 
@@ -285,12 +289,13 @@ def delete_recipe(request, id):
         return render(request, 'error.html', context)
 
 def image_search(request):
-    """Handle image-based recipe search using CLIP"""
+    """Handle image-based recipe search using OpenCV with improved matching and fallback"""
     context = {
         'error': None,
         'results': [],
         'query_image': None,
-        'msg': None
+        'msg': None,
+        'show_tips': False
     }
 
     if request.method == 'POST' and request.FILES.get('image'):
@@ -303,66 +308,107 @@ def image_search(request):
             if uploaded_image.size > 5 * 1024 * 1024:  # 5MB limit
                 raise ValueError("Image size should be less than 5MB")
 
-            # Create a temporary ImageSearchQuery to extract features
-            search_query = ImageSearchQuery(
-                user=request.user if request.user.is_authenticated else None,
-                query_image=uploaded_image
-            )
-            search_query.save()  # This will extract features
-            
-            # Get features from the search query
-            query_features = search_query.image_features
-            
-            if not query_features:
-                search_query.delete()  # Clean up failed search query
-                raise ValueError("Could not process the uploaded image. Please ensure it's a clear, well-lit food image.")
-            
-            # Find similar recipes using FAISS
-            similar_recipes = Recipe.find_similar_recipes(
-                query_features=query_features,
-                threshold=0.4,  # Adjusted threshold for better results
-                max_results=12  # Show more results
-            )
-            
-            if not similar_recipes:
-                context.update({
-                    'query_image': search_query.query_image,
-                    'msg': 'No matching recipes found. Try another image or check our search tips.',
-                    'show_tips': True
-                })
-                return render(request, 'recipes/image_search_results.html', context)
-            
-            # Format results
-            results = []
-            for match in similar_recipes:
-                recipe = match['recipe']
-                score = match['score']
+            # Save the uploaded image temporarily
+            temp_path = None
+            try:
+                # Create a unique temporary file name
+                temp_dir = tempfile.gettempdir()
+                temp_name = f"search_{uuid.uuid4().hex[:8]}.jpg"
+                temp_path = os.path.join(temp_dir, temp_name)
                 
-                # Format score as percentage
-                score_percent = f"{score * 100:.1f}%"
+                # Save uploaded image to temporary file
+                with open(temp_path, 'wb') as f:
+                    for chunk in uploaded_image.chunks():
+                        f.write(chunk)
                 
-                results.append({
-                    'recipe': recipe,
-                    'score': score_percent,
-                    'match_details': [
+                # Create a Recipe instance to use its search method
+                recipe_model = Recipe()
+                similar_recipes = recipe_model.find_similar_recipes_opencv(
+                    query_image_path=temp_path,
+                    max_results=12
+                )
+                
+                # Format results
+                results = []
+                exact_matches = 0
+                
+                for match in similar_recipes:
+                    recipe = match['recipe']
+                    score = match['score']
+                    match_type = match['match_type']
+                    
+                    # Format score as percentage
+                    score_percent = f"{score * 100:.1f}%"
+                    
+                    # Track exact matches
+                    if match_type == 'exact':
+                        exact_matches += 1
+                    
+                    # Create match details
+                    match_details = [
                         f"Visual similarity: {score_percent}",
                         f"Recipe type: {recipe.recipe_type}",
                         f"Main ingredient: {recipe.recipe_main_ingredient}",
                         f"Cuisine: {recipe.recipe_cuisine}"
                     ]
+                    
+                    # Add match type information
+                    if match_type == 'exact':
+                        match_details.insert(0, "Exact match! This recipe looks identical to your image.")
+                    elif match_type == 'similar':
+                        match_details.insert(0, "This recipe looks similar to your image.")
+                    elif match_type == 'random':
+                        match_details.insert(0, "Showing you some recipes you might like.")
+                    
+                    results.append({
+                        'recipe': recipe,
+                        'score': score_percent,
+                        'match_type': match_type,
+                        'match_details': match_details
+                    })
+                
+                # Save query image for display
+                if request.user.is_authenticated:
+                    search_query = ImageSearchQuery(
+                        user=request.user,
+                        query_image=uploaded_image
+                    )
+                    search_query.save()
+                    query_image = search_query.query_image
+                else:
+                    # For anonymous users, just use the uploaded image
+                    query_image = uploaded_image
+                
+                # Add appropriate message based on match types
+                message = None
+                if exact_matches > 0:
+                    message = f"Found {exact_matches} exact match{'es' if exact_matches > 1 else ''}!"
+                
+                context.update({
+                    'results': results,
+                    'exact_matches': exact_matches > 0,
+                    'match_message': message,
+                    'query_image': query_image,
+                    'msg': f'Found {len(results)} visually similar recipes'
                 })
-
-            context.update({
-                'results': results,
-                'query_image': search_query.query_image,
-                'msg': f'Found {len(results)} visually similar recipes'
-            })
+                
+            finally:
+                # Clean up temporary file
+                try:
+                    if temp_path and os.path.exists(temp_path):
+                        os.remove(temp_path)
+                except Exception as e:
+                    logger.warning(f"Error cleaning up temporary file: {str(e)}")
             
             # Clean up old search queries
-            ImageSearchQuery.objects.filter(
-                user=request.user if request.user.is_authenticated else None,
-                created_at__lt=timezone.now() - timezone.timedelta(hours=1)
-            ).delete()
+            if request.user.is_authenticated:
+                try:
+                    ImageSearchQuery.objects.filter(
+                        user=request.user,
+                        created_at__lt=timezone.now() - timezone.timedelta(hours=1)
+                    ).delete()
+                except Exception as e:
+                    logger.error(f"Error cleaning up old queries: {str(e)}")
             
             return render(request, 'recipes/image_search_results.html', context)
 
@@ -371,9 +417,128 @@ def image_search(request):
             context['error'] = str(e)
             return render(request, 'recipes/image_search.html', context)
         except Exception as e:
-            # Handle unexpected errors
+            # Handle unexpected errors with fallback to random recipes
             logger.error(f"Error in image search: {str(e)}")
-            context['error'] = "An unexpected error occurred. Please try again."
-            return render(request, 'recipes/image_search.html', context)
+            
+            # Always show results even on error
+            random_recipes = Recipe.objects.order_by('?')[:12]
+            results = [{
+                'recipe': recipe,
+                'score': "N/A",
+                'match_type': 'random',
+                'match_details': ["Showing you some recipes you might like."]
+            } for recipe in random_recipes]
+            
+            context.update({
+                'results': results,
+                'msg': 'Showing you some recommended recipes',
+                'show_tips': True,
+                'error': None  # Clear the error so we show results
+            })
+            return render(request, 'recipes/image_search_results.html', context)
 
     return render(request, 'recipes/image_search.html', context)
+
+def recipe_image_search(request):
+    """Display the image search page"""
+    return render(request, 'recipes/image_search.html')
+
+@csrf_exempt
+def search_recipes_by_image(request):
+    """Handle image upload and return similar recipes"""
+    if request.method == 'POST' and request.FILES.get('search_image'):
+        try:
+            uploaded_image = request.FILES['search_image']
+            
+            # Validate file type
+            if not uploaded_image.content_type.startswith('image/'):
+                return JsonResponse({
+                    'status': 'error',
+                    'message': 'Please upload a valid image file'
+                })
+            
+            # Save the uploaded image temporarily
+            temp_path = None
+            try:
+                # Create a unique temporary file name
+                temp_dir = tempfile.gettempdir()
+                temp_name = f"search_{uuid.uuid4().hex[:8]}.jpg"
+                temp_path = os.path.join(temp_dir, temp_name)
+                
+                # Save uploaded image to temporary file
+                with open(temp_path, 'wb') as f:
+                    for chunk in uploaded_image.chunks():
+                        f.write(chunk)
+                
+                # Create a Recipe instance to use its search method
+                recipe_model = Recipe()
+                similar_recipes = recipe_model.find_similar_recipes_opencv(
+                    query_image_path=temp_path,
+                    max_results=20
+                )
+                
+                # Prepare response data
+                results = []
+                for match in similar_recipes:
+                    recipe = match['recipe']
+                    results.append({
+                        'id': str(recipe.id),
+                        'recipe_name': recipe.recipe_name,
+                        'recipe_description': recipe.recipe_description[:100] + '...' if recipe.recipe_description and len(recipe.recipe_description) > 100 else recipe.recipe_description,
+                        'recipe_image_url': recipe.recipe_image.url if recipe.recipe_image else None,
+                        'similarity_score': round(match['score'] * 100, 2),
+                        'match_type': match['match_type'],
+                        'recipe_cuisine': str(recipe.recipe_cuisine) if recipe.recipe_cuisine else None,
+                        'recipe_type': str(recipe.recipe_type) if recipe.recipe_type else None,
+                        'prep_time': str(recipe.recipe_prep_time) if recipe.recipe_prep_time else None
+                    })
+                
+                return JsonResponse({
+                    'status': 'success',
+                    'results': results,
+                    'count': len(results)
+                })
+                
+            finally:
+                # Clean up temporary file
+                try:
+                    if temp_path and os.path.exists(temp_path):
+                        os.remove(temp_path)
+                except Exception as e:
+                    logger.warning(f"Error cleaning up temporary file: {str(e)}")
+        
+        except Exception as e:
+            return JsonResponse({
+                'status': 'error',
+                'message': f'An error occurred while processing your request: {str(e)}'
+            })
+    
+    return JsonResponse({
+        'status': 'error',
+        'message': 'No image file provided'
+    })
+
+def recipe_detail(request, recipe_id):
+    """Display individual recipe details"""
+    recipe = get_object_or_404(Recipe, id=recipe_id)
+    return render(request, 'recipes/recipe_detail.html', {'recipe': recipe})
+
+def extract_all_features(request):
+    """Admin view to extract features for all recipes (run once)"""
+    if not request.user.is_staff:
+        return JsonResponse({'status': 'error', 'message': 'Permission denied'})
+    
+    recipes = Recipe.objects.all()
+    processed = 0
+    
+    for recipe in recipes:
+        try:
+            recipe.extract_features()
+            processed += 1
+        except Exception as e:
+            logger.error(f"Error processing recipe {recipe.recipe_name}: {e}")
+    
+    return JsonResponse({
+        'status': 'success',
+        'message': f'Processed {processed} out of {recipes.count()} recipes'
+    })

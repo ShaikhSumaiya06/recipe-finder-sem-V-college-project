@@ -77,7 +77,7 @@
   <div class="objects-grid">
     {% for obj in objects %}
       {% if obj_type == 'main-ingredients' %}
-        <a href="{% url 'main-ingredients-id' obj.id %}" class="object-card">
+        <a href="{% url 'main-ingredient' obj.id %}" class="object-card">
           <div class="object-content">
             <div class="object-icon">
               <i class="fas fa-carrot"></i>
@@ -86,7 +86,7 @@
           </div>
         </a>
       {% elif obj_type == 'cuisines' %}
-        <a href="{% url 'cuisines-id' obj.id %}" class="object-card">
+        <a href="{% url 'cuisine' obj.id %}" class="object-card">
           <div class="object-content">
             <div class="object-icon">
               <i class="fas fa-globe-americas"></i>
@@ -95,7 +95,7 @@
           </div>
         </a>
       {% elif obj_type == 'recipe_types' %}
-        <a href="{% url 'recipe-types-id' obj.id %}" class="object-card">
+        <a href="{% url 'recipe-type' obj.id %}" class="object-card">
           <div class="object-content">
             <div class="object-icon">
               <i class="fas fa-utensils"></i>

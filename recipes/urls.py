@@ -14,4 +14,9 @@ urlpatterns = [
     path('main-ingredients/<uuid:id>/', views.handle_main_ingredients, name='main-ingredient'),
     path('recipe-types/<uuid:id>/', views.handle_recipe_types, name='recipe-type'),
     path('cuisines/<uuid:id>/', views.handle_cuisines, name='cuisine'),
+
+    path('image-search/', views.recipe_image_search, name='recipe_image_search'),
+    path('search-by-image/', views.search_recipes_by_image, name='search_recipes_by_image'),
+    path('recipe/<uuid:recipe_id>/', views.recipe_detail, name='recipe_detail'),
+    path('admin/extract-features/', views.extract_all_features, name='extract_all_features'),
 ]

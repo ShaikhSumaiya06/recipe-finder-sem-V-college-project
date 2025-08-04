@@ -1727,3 +1727,1334 @@ WARNING 2025-07-17 11:27:15,339 basehttp 28752 24536 "GET /robots.txt?486869 HTT
 INFO 2025-07-17 11:27:22,329 basehttp 28752 21876 "GET /recipes/image-search/ HTTP/1.1" 200 13644
 WARNING 2025-07-17 11:27:22,375 log 28752 24536 Not Found: /robots.txt
 WARNING 2025-07-17 11:27:22,376 basehttp 28752 24536 "GET /robots.txt?486869 HTTP/1.1" 404 3216
+INFO 2025-08-04 12:02:15,463 image_utils 44200 33276 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:02:33,974 image_utils 11692 32448 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:02:34,034 autoreload 11692 32448 Watching for file changes with StatReloader
+INFO 2025-08-04 12:02:38,921 basehttp 11692 39296 "GET / HTTP/1.1" 200 26525
+INFO 2025-08-04 12:02:39,181 basehttp 11692 39296 "GET /static/stylesheets/main.css HTTP/1.1" 200 8244
+INFO 2025-08-04 12:02:39,194 basehttp 11692 40924 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-04 12:02:40,859 basehttp 11692 39296 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-04 12:02:40,859 basehttp 11692 40924 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-04 12:02:40,891 basehttp 11692 40676 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-04 12:02:40,894 basehttp 11692 6268 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-04 12:02:40,897 basehttp 11692 40924 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-04 12:02:40,908 basehttp 11692 39296 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-04 12:02:40,918 basehttp 11692 40924 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-04 12:02:40,918 basehttp 11692 41016 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-04 12:02:40,919 basehttp 11692 40676 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-04 12:02:40,932 basehttp 11692 39296 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-04 12:02:40,938 basehttp 11692 26620 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-08-04 12:02:40,976 basehttp 11692 6268 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+WARNING 2025-08-04 12:02:43,703 log 11692 6268 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:02:43,704 basehttp 11692 6268 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 12:02:44,157 basehttp 11692 39296 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-04 12:02:44,161 basehttp 11692 6268 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-04 12:02:44,164 basehttp 11692 26620 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-04 12:02:44,460 basehttp 11692 26620 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-04 12:02:52,783 basehttp 11692 12160 "GET /recipes/60190f30-1417-4538-92a3-5f11f8a7d741/ HTTP/1.1" 200 12297
+WARNING 2025-08-04 12:02:54,457 log 11692 12160 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:02:54,459 basehttp 11692 12160 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 12:02:59,923 basehttp 11692 12160 "GET /recipes/search/ HTTP/1.1" 200 16224
+WARNING 2025-08-04 12:03:01,509 log 11692 26680 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:03:01,511 basehttp 11692 26680 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 12:03:02,780 basehttp 11692 26680 "GET /recipes/image-search/ HTTP/1.1" 200 13463
+WARNING 2025-08-04 12:03:05,160 log 11692 26680 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:03:05,161 basehttp 11692 26680 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 12:03:21,951 basehttp 11692 12740 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 12:03:23,641 log 11692 12740 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:03:23,642 basehttp 11692 12740 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 12:03:29,911 log 11692 5792 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-04 12:03:29,915 basehttp 11692 5792 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3323
+INFO 2025-08-04 12:03:29,961 basehttp 11692 12740 "GET / HTTP/1.1" 200 26525
+INFO 2025-08-04 12:03:33,481 basehttp 11692 24056 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+WARNING 2025-08-04 12:03:37,051 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:03:37,052 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 12:03:51,997 log 11692 28716 Not Found: /favicon.ico
+WARNING 2025-08-04 12:03:51,998 basehttp 11692 28716 "GET /favicon.ico HTTP/1.1" 404 3212
+WARNING 2025-08-04 12:03:53,526 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:03:53,527 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 12:04:10,082 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:04:10,083 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 12:04:18,027 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:04:18,028 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 12:04:19,235 basehttp 11692 28716 "GET /recipes/image-search/ HTTP/1.1" 200 13463
+WARNING 2025-08-04 12:04:21,259 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:04:21,261 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 12:04:27,205 views 11692 28716 Error in image search: NOT NULL constraint failed: recipes_imagesearchquery.user_id
+INFO 2025-08-04 12:04:27,208 basehttp 11692 28716 "POST /recipes/image-search/ HTTP/1.1" 200 14163
+INFO 2025-08-04 12:04:27,227 basehttp 11692 28716 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-04 12:04:27,228 basehttp 11692 41576 "GET /static/images/logo.png HTTP/1.1" 304 0
+WARNING 2025-08-04 12:04:28,777 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:04:28,779 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 12:04:37,611 views 11692 28716 Error in image search: NOT NULL constraint failed: recipes_imagesearchquery.user_id
+INFO 2025-08-04 12:04:37,615 basehttp 11692 28716 "POST /recipes/image-search/ HTTP/1.1" 200 14163
+WARNING 2025-08-04 12:04:39,188 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:04:39,189 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 12:05:08,702 log 11692 28716 Not Found: /serviceworker.js
+WARNING 2025-08-04 12:05:08,703 basehttp 11692 28716 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 12:13:46,407 autoreload 11692 32448 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 12:14:13,868 image_utils 8352 27660 Successfully loaded CLIP model on cpu
+
+INFO 2025-08-04 12:14:13,981 autoreload 33404 38704 Watching for file changes with StatReloader
+INFO 2025-08-04 12:14:39,410 image_utils 41112 23688 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:15:18,094 image_utils 21784 34880 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:15:40,034 autoreload 33404 38704 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-04 12:15:49,713 image_utils 38480 9636 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:15:50,421 autoreload 38480 9636 Watching for file changes with StatReloader
+INFO 2025-08-04 12:16:11,342 autoreload 38480 9636 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 12:16:38,531 image_utils 41440 41832 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:16:38,896 autoreload 41440 41832 Watching for file changes with StatReloader
+INFO 2025-08-04 12:16:40,760 image_utils 38160 36460 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:16:40,883 autoreload 38160 36460 Watching for file changes with StatReloader
+INFO 2025-08-04 12:17:12,576 autoreload 38160 36460 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-04 12:17:12,728 autoreload 41440 41832 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-04 12:17:52,588 image_utils 18856 12644 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:17:52,593 image_utils 40064 34648 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:17:52,917 autoreload 40064 34648 Watching for file changes with StatReloader
+INFO 2025-08-04 12:17:52,918 autoreload 18856 12644 Watching for file changes with StatReloader
+INFO 2025-08-04 12:18:45,868 autoreload 18856 12644 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 12:18:46,010 autoreload 40064 34648 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 12:19:32,438 image_utils 21368 23792 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:19:32,708 autoreload 21368 23792 Watching for file changes with StatReloader
+INFO 2025-08-04 12:19:32,750 image_utils 1628 7532 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:19:32,983 autoreload 1628 7532 Watching for file changes with StatReloader
+INFO 2025-08-04 12:20:24,380 autoreload 1628 7532 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 12:20:24,726 autoreload 21368 23792 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 12:21:11,719 image_utils 26876 42416 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:21:11,962 autoreload 26876 42416 Watching for file changes with StatReloader
+INFO 2025-08-04 12:21:11,983 image_utils 18364 26632 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 12:21:12,164 autoreload 18364 26632 Watching for file changes with StatReloader
+INFO 2025-08-04 12:24:55,901 autoreload 26876 42416 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\image_utils.py changed, reloading.
+INFO 2025-08-04 12:24:55,949 autoreload 18364 26632 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-04 12:25:57,645 image_utils 12744 5932 Successfully loaded CLIP model on cpu
+
+INFO 2025-08-04 12:25:57,717 autoreload 41036 18268 Watching for file changes with StatReloader
+INFO 2025-08-04 12:25:57,717 autoreload 12744 5932 Watching for file changes with StatReloader
+WARNING 2025-08-04 13:29:42,548 log 12744 19308 Not Found: /favicon.ico
+WARNING 2025-08-04 13:29:42,557 basehttp 12744 19308 "GET /favicon.ico HTTP/1.1" 404 3212
+WARNING 2025-08-04 13:29:43,679 log 12744 19308 Not Found: /serviceworker.js
+WARNING 2025-08-04 13:29:43,680 basehttp 12744 19308 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 17:45:16,290 image_utils 16560 18776 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:45:48,930 image_utils 10772 13040 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:46:10,437 image_utils 15680 17700 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:46:10,975 autoreload 15680 17700 Watching for file changes with StatReloader
+INFO 2025-08-04 17:48:18,840 autoreload 15680 17700 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\image_utils.py changed, reloading.
+INFO 2025-08-04 17:48:41,444 image_utils 17044 18596 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:48:41,452 image_utils 17044 18596 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:48:41,562 autoreload 17044 18596 Watching for file changes with StatReloader
+INFO 2025-08-04 17:49:01,868 autoreload 17044 18596 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 17:49:21,715 image_utils 17476 15904 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:49:21,719 image_utils 17476 15904 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:49:21,784 autoreload 17476 15904 Watching for file changes with StatReloader
+INFO 2025-08-04 17:49:30,268 autoreload 17476 15904 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-04 17:49:55,511 image_utils 16596 7636 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:49:55,524 image_utils 16596 7636 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:49:55,690 autoreload 16596 7636 Watching for file changes with StatReloader
+INFO 2025-08-04 17:50:49,525 image_utils 3988 17796 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:50:49,533 image_utils 3988 17796 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:51:09,394 image_utils 5144 1736 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:51:09,396 image_utils 5144 1736 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:51:09,479 autoreload 5144 1736 Watching for file changes with StatReloader
+INFO 2025-08-04 17:51:46,244 autoreload 5144 1736 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 17:52:04,895 image_utils 13224 10616 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:52:04,897 image_utils 13224 10616 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:52:04,993 autoreload 13224 10616 Watching for file changes with StatReloader
+INFO 2025-08-04 17:52:11,118 basehttp 13224 5336 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 17:52:11,703 log 13224 9140 Not Found: /robots.txt
+WARNING 2025-08-04 17:52:11,706 basehttp 13224 9140 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+INFO 2025-08-04 17:52:11,779 basehttp 13224 15900 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-04 17:52:11,792 basehttp 13224 5336 "GET /static/stylesheets/main.css HTTP/1.1" 200 8244
+INFO 2025-08-04 17:52:12,860 basehttp 13224 2844 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-04 17:52:13,047 basehttp 13224 16424 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-04 17:52:13,054 basehttp 13224 12044 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-04 17:52:13,062 basehttp 13224 5500 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-04 17:52:13,071 basehttp 13224 2844 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-04 17:52:13,092 basehttp 13224 5500 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-04 17:52:13,095 basehttp 13224 19412 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-04 17:52:13,113 basehttp 13224 15452 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-04 17:52:13,131 basehttp 13224 2844 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-04 17:52:13,190 basehttp 13224 19412 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-04 17:52:13,197 basehttp 13224 2844 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-04 17:52:13,232 basehttp 13224 5500 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-04 17:52:13,257 basehttp 13224 12044 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-04 17:52:16,809 basehttp 13224 5500 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-04 17:52:16,810 basehttp 13224 2844 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-04 17:52:16,890 basehttp 13224 12044 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+WARNING 2025-08-04 17:52:18,532 log 13224 10464 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:52:18,538 basehttp 13224 10464 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 17:52:19,946 log 13224 15256 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:52:19,951 basehttp 13224 15256 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 17:52:21,561 basehttp 13224 10464 "GET /recipes/image-search/ HTTP/1.1" 200 10279
+WARNING 2025-08-04 17:52:21,844 log 13224 16392 Not Found: /robots.txt
+WARNING 2025-08-04 17:52:21,847 basehttp 13224 16392 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 17:52:22,242 log 13224 10464 Not Found: /favicon.ico
+WARNING 2025-08-04 17:52:22,243 basehttp 13224 10464 "GET /favicon.ico HTTP/1.1" 404 3212
+WARNING 2025-08-04 17:52:24,441 log 13224 11580 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:52:24,442 basehttp 13224 11580 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 17:52:25,274 log 13224 16368 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:52:25,275 basehttp 13224 16368 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 17:52:32,638 basehttp 13224 15120 "POST /recipes/search-by-image/ HTTP/1.1" 200 48
+INFO 2025-08-04 17:52:34,582 autoreload 13224 10616 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-04 17:53:04,457 image_utils 15300 4144 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:53:04,460 image_utils 15300 4144 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:53:04,552 autoreload 15300 4144 Watching for file changes with StatReloader
+INFO 2025-08-04 17:53:15,501 image_utils 6088 15120 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:53:15,504 image_utils 6088 15120 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:53:35,913 image_utils 16316 16916 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:53:35,914 image_utils 16316 16916 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:53:51,636 autoreload 15300 4144 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\utils.py changed, reloading.
+INFO 2025-08-04 17:54:16,536 image_utils 5072 14424 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:54:16,551 image_utils 3900 19352 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:54:16,559 image_utils 3900 19352 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:54:16,559 image_utils 5072 14424 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:54:16,834 autoreload 5072 14424 Watching for file changes with StatReloader
+INFO 2025-08-04 17:54:47,771 basehttp 5072 7052 "GET /recipes/image-search/ HTTP/1.1" 200 10279
+WARNING 2025-08-04 17:54:47,969 log 5072 14476 Not Found: /robots.txt
+WARNING 2025-08-04 17:54:47,971 basehttp 5072 14476 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 17:54:50,403 log 5072 7052 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:54:50,404 basehttp 5072 7052 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 17:54:50,663 log 5072 9004 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:54:50,664 basehttp 5072 9004 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 17:55:16,281 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:16,637 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:16,953 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:17,902 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:18,151 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:18,169 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:18,247 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:18,773 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:19,110 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:19,944 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:20,312 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:20,514 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:32,446 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:32,673 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:55:32,934 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+INFO 2025-08-04 17:55:33,126 basehttp 5072 12340 "POST /recipes/search-by-image/ HTTP/1.1" 200 5554
+ERROR 2025-08-04 17:56:02,224 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:02,701 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:02,916 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:03,771 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:04,080 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:04,115 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:04,197 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:04,654 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:04,914 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:05,701 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:06,021 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:06,273 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:19,033 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:19,246 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:56:19,559 models 5072 12340 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+INFO 2025-08-04 17:56:19,654 basehttp 5072 12340 "POST /recipes/search-by-image/ HTTP/1.1" 200 5554
+INFO 2025-08-04 17:57:35,709 autoreload 5072 14424 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\utils.py changed, reloading.
+INFO 2025-08-04 17:58:07,048 image_utils 300 16916 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:58:07,053 image_utils 300 16916 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:58:21,835 image_utils 4760 10976 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 17:58:21,838 image_utils 4760 10976 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 17:58:21,917 autoreload 4760 10976 Watching for file changes with StatReloader
+INFO 2025-08-04 17:58:29,628 basehttp 4760 18920 "GET /recipes/image-search/ HTTP/1.1" 200 10279
+WARNING 2025-08-04 17:58:32,403 log 4760 18920 Not Found: /serviceworker.js
+WARNING 2025-08-04 17:58:32,405 basehttp 4760 18920 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 17:58:41,683 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:42,050 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:42,333 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:43,312 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:43,614 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:43,630 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:43,705 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:44,405 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:44,676 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:45,654 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:45,938 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:58:46,199 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:59:03,398 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:59:03,739 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+ERROR 2025-08-04 17:59:04,099 models 4760 18392 Error comparing features: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\batch_distance.cpp:282: error: (-215:Assertion failed) (type == CV_8U && dtype == CV_32S) || dtype == CV_32F in function 'cv::batchDistance'
+
+INFO 2025-08-04 17:59:04,292 basehttp 4760 18392 "POST /recipes/search-by-image/ HTTP/1.1" 200 5554
+INFO 2025-08-04 18:00:56,444 autoreload 4760 10976 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-04 18:01:21,535 image_utils 8364 4560 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:01:21,539 image_utils 8364 4560 Successfully initialized OpenCV SIFT detector
+INFO 2025-08-04 18:01:21,705 autoreload 8364 4560 Watching for file changes with StatReloader
+INFO 2025-08-04 18:02:32,943 image_utils 6744 18364 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:02:32,964 image_utils 6744 18364 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:07:04,051 image_utils 18724 20556 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:07:04,054 image_utils 18724 20556 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:07:04,847 models 18724 20556 Successfully extracted features for Tomato Potato Rice with Dal
+INFO 2025-08-04 18:07:05,694 models 18724 20556 Successfully extracted features for Simple Vegan Cabbage and Rice Stir-fry
+INFO 2025-08-04 18:07:06,671 models 18724 20556 Successfully extracted features for Spanish Paella
+INFO 2025-08-04 18:07:08,274 models 18724 20556 Successfully extracted features for Creamy Mashed Potatoes
+INFO 2025-08-04 18:07:08,874 models 18724 20556 Successfully extracted features for Miso Soup
+INFO 2025-08-04 18:07:08,939 models 18724 20556 Successfully extracted features for Ratatouille
+INFO 2025-08-04 18:07:09,144 models 18724 20556 Successfully extracted features for Pad Thai
+INFO 2025-08-04 18:07:10,081 models 18724 20556 Successfully extracted features for Margherita Pizza
+INFO 2025-08-04 18:07:10,586 models 18724 20556 Successfully extracted features for Teriyaki Salmon
+INFO 2025-08-04 18:07:11,978 models 18724 20556 Successfully extracted features for Chocolate Chip Cookies
+INFO 2025-08-04 18:07:12,492 models 18724 20556 Successfully extracted features for Vegetable Stir Fry
+INFO 2025-08-04 18:07:12,893 models 18724 20556 Successfully extracted features for Beef Tacos
+ERROR 2025-08-04 18:07:23,929 models 18724 20556 Error extracting features for recipe Greek Salad: OpenCV(4.11.0) D:\a\opencv-python\opencv-python\opencv\modules\core\src\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 294838272 bytes in function 'cv::OutOfMemoryError'
+
+INFO 2025-08-04 18:07:24,907 models 18724 20556 Successfully extracted features for Chicken Curry
+INFO 2025-08-04 18:07:25,767 models 18724 20556 Successfully extracted features for Spaghetti Carbonara
+INFO 2025-08-04 18:08:02,225 image_utils 12576 12988 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:08:02,231 image_utils 12576 12988 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:08:21,402 image_utils 18392 20420 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:08:21,402 image_utils 18392 20420 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:08:21,644 autoreload 18392 20420 Watching for file changes with StatReloader
+INFO 2025-08-04 18:08:28,807 basehttp 18392 18068 "GET /recipes/image-search/ HTTP/1.1" 200 10279
+WARNING 2025-08-04 18:08:29,120 log 18392 20992 Not Found: /robots.txt
+WARNING 2025-08-04 18:08:29,120 basehttp 18392 20992 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:08:31,878 log 18392 20540 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:08:31,879 basehttp 18392 20540 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:08:44,034 basehttp 18392 18144 "POST /recipes/search-by-image/ HTTP/1.1" 200 414
+INFO 2025-08-04 18:08:59,389 basehttp 18392 19672 "POST /recipes/search-by-image/ HTTP/1.1" 200 386
+INFO 2025-08-04 18:09:11,129 basehttp 18392 19672 "POST /recipes/search-by-image/ HTTP/1.1" 200 433
+INFO 2025-08-04 18:16:00,405 image_utils 5380 5960 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:16:00,408 image_utils 5380 5960 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:16:17,594 image_utils 21064 17332 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:16:17,596 image_utils 21064 17332 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:16:17,697 autoreload 21064 17332 Watching for file changes with StatReloader
+INFO 2025-08-04 18:16:28,310 basehttp 21064 11796 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 18:16:28,774 log 21064 11720 Not Found: /robots.txt
+WARNING 2025-08-04 18:16:28,775 basehttp 21064 11720 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:16:40,709 log 21064 16532 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:16:40,710 basehttp 21064 16532 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:16:44,093 basehttp 21064 16532 "GET /recipes/image-search/ HTTP/1.1" 200 10279
+WARNING 2025-08-04 18:16:44,199 log 21064 15300 Not Found: /robots.txt
+WARNING 2025-08-04 18:16:44,201 basehttp 21064 15300 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:16:46,518 log 21064 6576 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:16:46,519 basehttp 21064 6576 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:17:30,783 basehttp 21064 15596 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+WARNING 2025-08-04 18:17:30,887 log 21064 20888 Not Found: /robots.txt
+WARNING 2025-08-04 18:17:30,888 basehttp 21064 20888 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+INFO 2025-08-04 18:17:31,011 basehttp 21064 19424 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-04 18:17:31,012 basehttp 21064 15596 "GET /static/stylesheets/main.css HTTP/1.1" 200 8244
+INFO 2025-08-04 18:17:31,333 basehttp 21064 15596 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-04 18:17:43,892 basehttp 21064 1496 "POST /recipes/search-by-image/ HTTP/1.1" 200 414
+INFO 2025-08-04 18:17:46,694 basehttp 21064 14156 "GET /recipes/0271d082-8508-42d9-9737-daee2fe2f62b/ HTTP/1.1" 200 12295
+WARNING 2025-08-04 18:17:46,771 log 21064 13016 Not Found: /robots.txt
+WARNING 2025-08-04 18:17:46,774 basehttp 21064 13016 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:17:48,975 log 21064 14156 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:17:48,976 basehttp 21064 14156 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:17:53,851 basehttp 21064 14156 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 18:17:53,913 log 21064 13016 Not Found: /robots.txt
+WARNING 2025-08-04 18:17:53,914 basehttp 21064 13016 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:17:56,022 log 21064 8140 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:17:56,022 basehttp 21064 8140 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:18:26,967 basehttp 21064 5400 "GET /sign-up/ HTTP/1.1" 200 8756
+WARNING 2025-08-04 18:18:27,089 log 21064 3632 Not Found: /robots.txt
+WARNING 2025-08-04 18:18:27,091 basehttp 21064 3632 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+INFO 2025-08-04 18:18:29,404 basehttp 21064 5400 "GET /log-in/ HTTP/1.1" 200 7987
+WARNING 2025-08-04 18:18:29,484 log 21064 3632 Not Found: /robots.txt
+WARNING 2025-08-04 18:18:29,485 basehttp 21064 3632 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:18:29,642 log 21064 5400 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:18:29,643 basehttp 21064 5400 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:18:31,575 log 21064 5400 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:18:31,576 basehttp 21064 5400 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:18:40,109 basehttp 21064 5400 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 18:18:40,229 log 21064 19644 Not Found: /robots.txt
+WARNING 2025-08-04 18:18:40,231 basehttp 21064 19644 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+INFO 2025-08-04 18:18:42,935 basehttp 21064 5400 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 18:18:43,024 log 21064 19644 Not Found: /robots.txt
+WARNING 2025-08-04 18:18:43,029 basehttp 21064 19644 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:18:45,461 log 21064 14492 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:18:45,462 basehttp 21064 14492 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:19:49,727 basehttp 21064 20004 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-04 18:20:01,476 basehttp 21064 18236 "GET /recipes/3779860c-7976-4462-aad4-543e8342582a/ HTTP/1.1" 200 12291
+WARNING 2025-08-04 18:20:01,591 log 21064 7812 Not Found: /robots.txt
+WARNING 2025-08-04 18:20:01,593 basehttp 21064 7812 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:20:05,578 log 21064 18236 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:20:05,580 basehttp 21064 18236 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:20:14,131 basehttp 21064 18236 "GET / HTTP/1.1" 200 26525
+WARNING 2025-08-04 18:20:14,281 log 21064 19512 Not Found: /robots.txt
+WARNING 2025-08-04 18:20:14,284 basehttp 21064 19512 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:20:17,272 log 21064 18236 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:20:17,275 basehttp 21064 18236 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:20:18,585 basehttp 21064 18236 "GET /sign-up/ HTTP/1.1" 200 8756
+WARNING 2025-08-04 18:20:18,708 log 21064 19512 Not Found: /robots.txt
+WARNING 2025-08-04 18:20:18,715 basehttp 21064 19512 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:20:20,775 log 21064 12580 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:20:20,776 basehttp 21064 12580 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:20:49,468 basehttp 21064 12580 "POST /sign-up/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:20:49,479 basehttp 21064 12580 "GET /log-in/ HTTP/1.1" 200 7987
+WARNING 2025-08-04 18:20:49,603 log 21064 11928 Not Found: /robots.txt
+WARNING 2025-08-04 18:20:49,610 basehttp 21064 11928 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:20:49,651 log 21064 19396 Not Found: /robots.txt
+WARNING 2025-08-04 18:20:49,652 basehttp 21064 19396 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:20:51,775 log 21064 12580 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:20:51,776 basehttp 21064 12580 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:21:03,547 basehttp 21064 3648 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:21:05,507 basehttp 21064 3648 "GET / HTTP/1.1" 200 26731
+WARNING 2025-08-04 18:21:05,601 log 21064 19168 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:05,602 basehttp 21064 19168 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:05,622 log 21064 19168 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:05,623 basehttp 21064 19168 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:07,820 log 21064 3648 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:07,821 basehttp 21064 3648 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:21:09,688 basehttp 21064 3648 "GET /profiles/5 HTTP/1.1" 200 9417
+WARNING 2025-08-04 18:21:09,786 log 21064 19168 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:09,787 basehttp 21064 19168 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:11,912 log 21064 3648 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:11,912 basehttp 21064 3648 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:21:17,051 log 21064 18872 Internal Server Error: /recipes/cuisines/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 200, in get_cuisines
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'cuisines-id' not found. 'cuisines-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:21:17,060 basehttp 21064 18872 "GET /recipes/cuisines/ HTTP/1.1" 500 204251
+WARNING 2025-08-04 18:21:17,176 log 21064 20704 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:17,182 basehttp 21064 20704 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:17,543 log 21064 18872 Not Found: /favicon.ico
+WARNING 2025-08-04 18:21:17,546 basehttp 21064 18872 "GET /favicon.ico HTTP/1.1" 404 3212
+WARNING 2025-08-04 18:21:19,251 log 21064 18872 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:19,252 basehttp 21064 18872 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:21:23,047 log 21064 18872 Internal Server Error: /recipes/cuisines/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 200, in get_cuisines
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'cuisines-id' not found. 'cuisines-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:21:23,051 basehttp 21064 18872 "GET /recipes/cuisines/ HTTP/1.1" 500 204090
+WARNING 2025-08-04 18:21:23,133 log 21064 20704 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:23,134 basehttp 21064 20704 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:25,118 log 21064 16764 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:25,120 basehttp 21064 16764 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:21:26,981 log 21064 11760 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:26,982 basehttp 21064 11760 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:29,130 log 21064 16764 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:29,131 basehttp 21064 16764 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:21:30,555 log 21064 16764 Internal Server Error: /recipes/recipe-types/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 192, in get_recipe_types
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'recipe-types-id' not found. 'recipe-types-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:21:30,558 basehttp 21064 16764 "GET /recipes/recipe-types/ HTTP/1.1" 500 203108
+WARNING 2025-08-04 18:21:30,632 log 21064 11760 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:30,634 basehttp 21064 11760 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:32,036 log 21064 11760 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:32,037 basehttp 21064 11760 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:32,790 log 21064 16764 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:32,792 basehttp 21064 16764 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:21:34,335 log 21064 16764 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:34,335 basehttp 21064 16764 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:21:35,242 log 21064 15668 Internal Server Error: /recipes/main-ingredients/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 184, in get_main_ingredients
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'main-ingredients-id' not found. 'main-ingredients-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:21:35,246 basehttp 21064 15668 "GET /recipes/main-ingredients/ HTTP/1.1" 500 207606
+WARNING 2025-08-04 18:21:35,353 log 21064 20124 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:35,354 basehttp 21064 20124 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:37,658 log 21064 15668 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:37,659 basehttp 21064 15668 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:21:38,143 log 21064 20124 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:38,146 basehttp 21064 20124 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:40,221 log 21064 15668 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:40,222 basehttp 21064 15668 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:21:49,042 basehttp 21064 15668 "GET /recipes/create-recipe/ HTTP/1.1" 200 16281
+WARNING 2025-08-04 18:21:49,111 log 21064 20124 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:49,112 basehttp 21064 20124 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:51,171 log 21064 18340 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:51,172 basehttp 21064 18340 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:21:54,368 log 21064 18340 Internal Server Error: /recipes/main-ingredients/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 184, in get_main_ingredients
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'main-ingredients-id' not found. 'main-ingredients-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:21:54,373 basehttp 21064 18340 "GET /recipes/main-ingredients/ HTTP/1.1" 500 207618
+WARNING 2025-08-04 18:21:54,442 log 21064 19540 Not Found: /robots.txt
+WARNING 2025-08-04 18:21:54,445 basehttp 21064 19540 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:21:56,524 log 21064 18340 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:21:56,525 basehttp 21064 18340 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:22:01,053 log 21064 15352 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:01,055 basehttp 21064 15352 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:03,018 log 21064 2848 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:03,020 basehttp 21064 2848 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:22:04,783 basehttp 21064 2848 "GET /recipes/search/ HTTP/1.1" 200 16410
+WARNING 2025-08-04 18:22:04,846 log 21064 15352 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:04,848 basehttp 21064 15352 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:06,832 log 21064 2848 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:06,833 basehttp 21064 2848 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:22:09,530 basehttp 21064 2848 "POST /recipes/search/ HTTP/1.1" 200 10612
+WARNING 2025-08-04 18:22:09,595 log 21064 15352 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:09,596 basehttp 21064 15352 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:11,659 log 21064 14676 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:11,661 basehttp 21064 14676 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:22:13,482 basehttp 21064 14676 "GET /recipes/search/ HTTP/1.1" 200 16410
+WARNING 2025-08-04 18:22:13,545 log 21064 5636 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:13,546 basehttp 21064 5636 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:15,501 log 21064 14676 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:15,502 basehttp 21064 14676 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:22:17,900 basehttp 21064 14676 "POST /recipes/search/ HTTP/1.1" 200 9425
+WARNING 2025-08-04 18:22:17,961 log 21064 5636 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:17,962 basehttp 21064 5636 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+INFO 2025-08-04 18:22:19,885 basehttp 21064 14676 "GET /recipes/search/ HTTP/1.1" 200 16410
+WARNING 2025-08-04 18:22:19,935 log 21064 5636 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:19,937 basehttp 21064 5636 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:19,984 log 21064 14676 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:19,985 basehttp 21064 14676 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:22:21,860 log 21064 14676 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:21,861 basehttp 21064 14676 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:22:32,460 basehttp 21064 14676 "POST /recipes/search/ HTTP/1.1" 200 22221
+WARNING 2025-08-04 18:22:32,594 log 21064 21316 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:32,595 basehttp 21064 21316 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:34,673 log 21064 14676 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:34,674 basehttp 21064 14676 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:22:41,351 basehttp 21064 13456 "GET /recipes/search/ HTTP/1.1" 200 16410
+WARNING 2025-08-04 18:22:41,416 log 21064 6904 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:41,417 basehttp 21064 6904 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:43,396 log 21064 13456 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:43,397 basehttp 21064 13456 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:22:49,271 log 21064 7244 Internal Server Error: /recipes/cuisines/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 200, in get_cuisines
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'cuisines-id' not found. 'cuisines-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:22:49,276 basehttp 21064 7244 "GET /recipes/cuisines/ HTTP/1.1" 500 204256
+WARNING 2025-08-04 18:22:49,332 log 21064 18392 Not Found: /robots.txt
+WARNING 2025-08-04 18:22:49,333 basehttp 21064 18392 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:22:51,411 log 21064 7244 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:22:51,412 basehttp 21064 7244 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:23:26,214 image_utils 18264 7488 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:23:26,222 image_utils 18264 7488 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:23:43,746 image_utils 19424 732 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:23:43,760 image_utils 19424 732 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:23:43,981 autoreload 19424 732 Watching for file changes with StatReloader
+WARNING 2025-08-04 18:23:46,333 log 19424 12916 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:23:46,336 basehttp 19424 12916 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:23:52,606 basehttp 19424 13420 "GET / HTTP/1.1" 200 26731
+WARNING 2025-08-04 18:23:52,941 log 19424 16696 Not Found: /robots.txt
+WARNING 2025-08-04 18:23:52,942 basehttp 19424 16696 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:23:58,791 log 19424 18612 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:23:58,792 basehttp 19424 18612 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:24:03,337 log 19424 14216 Internal Server Error: /recipes/cuisines/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 200, in get_cuisines
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'cuisines-id' not found. 'cuisines-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:24:03,342 basehttp 19424 14216 "GET /recipes/cuisines/ HTTP/1.1" 500 204241
+WARNING 2025-08-04 18:24:03,438 log 19424 16936 Not Found: /robots.txt
+WARNING 2025-08-04 18:24:03,439 basehttp 19424 16936 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:24:05,734 log 19424 14216 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:24:05,735 basehttp 19424 14216 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:24:09,942 log 19424 14216 Internal Server Error: /recipes/recipe-types/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 192, in get_recipe_types
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'recipe-types-id' not found. 'recipe-types-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:24:09,946 basehttp 19424 14216 "GET /recipes/recipe-types/ HTTP/1.1" 500 203098
+WARNING 2025-08-04 18:24:10,063 log 19424 16936 Not Found: /robots.txt
+WARNING 2025-08-04 18:24:10,064 basehttp 19424 16936 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:24:10,078 log 19424 16936 Not Found: /robots.txt
+WARNING 2025-08-04 18:24:10,079 basehttp 19424 16936 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:24:12,297 log 19424 15808 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:24:12,299 basehttp 19424 15808 "GET /serviceworker.js HTTP/1.1" 404 3227
+WARNING 2025-08-04 18:24:12,940 log 19424 12392 Not Found: /robots.txt
+WARNING 2025-08-04 18:24:12,943 basehttp 19424 12392 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:24:15,465 log 19424 15808 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:24:15,465 basehttp 19424 15808 "GET /serviceworker.js HTTP/1.1" 404 3227
+ERROR 2025-08-04 18:24:16,379 log 19424 18140 Internal Server Error: /recipes/main-ingredients/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 184, in get_main_ingredients
+    return render(request, 'obj.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 62, in render_to_string
+    return template.render(context, request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\backends\django.py", line 61, in render
+    return self.template.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 171, in render
+    return self._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 159, in render
+    return compiled_parent._render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 163, in _render
+    return self.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader_tags.py", line 65, in render
+    result = block.nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 241, in render
+    nodelist.append(node.render_annotated(context))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 325, in render
+    return nodelist.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in render
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 1000, in <listcomp>
+    return SafeString("".join([node.render_annotated(context) for node in self]))
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\base.py", line 961, in render_annotated
+    return self.render(context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\defaulttags.py", line 478, in render
+    url = reverse(view_name, args=args, kwargs=kwargs, current_app=current_app)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\base.py", line 88, in reverse
+    return resolver._reverse_with_prefix(view, prefix, *args, **kwargs)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\urls\resolvers.py", line 848, in _reverse_with_prefix
+    raise NoReverseMatch(msg)
+django.urls.exceptions.NoReverseMatch: Reverse for 'main-ingredients-id' not found. 'main-ingredients-id' is not a valid view function or pattern name.
+ERROR 2025-08-04 18:24:16,381 basehttp 19424 18140 "GET /recipes/main-ingredients/ HTTP/1.1" 500 207596
+WARNING 2025-08-04 18:24:16,460 log 19424 20812 Not Found: /robots.txt
+WARNING 2025-08-04 18:24:16,461 basehttp 19424 20812 "GET /robots.txt?487308 HTTP/1.1" 404 3216
+WARNING 2025-08-04 18:24:18,601 log 19424 18140 Not Found: /serviceworker.js
+WARNING 2025-08-04 18:24:18,605 basehttp 19424 18140 "GET /serviceworker.js HTTP/1.1" 404 3227
+INFO 2025-08-04 18:25:53,977 autoreload 19424 732 C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\RecipeShare\urls.py changed, reloading.
+INFO 2025-08-04 18:26:32,425 image_utils 21000 21264 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:26:32,432 image_utils 21000 21264 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:26:48,124 image_utils 6576 12436 Successfully loaded CLIP model on cpu
+INFO 2025-08-04 18:26:48,126 image_utils 6576 12436 Successfully initialized OpenCV ORB detector
+INFO 2025-08-04 18:26:48,207 autoreload 6576 12436 Watching for file changes with StatReloader
+INFO 2025-08-04 18:26:56,656 basehttp 6576 16872 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:26:57,174 basehttp 6576 3076 "GET /robots.txt?487308 HTTP/1.1" 200 162
+INFO 2025-08-04 18:27:01,363 basehttp 6576 19140 "GET /serviceworker.js HTTP/1.1" 200 858
+INFO 2025-08-04 18:27:04,067 basehttp 6576 18992 "GET /recipes/cuisines/ HTTP/1.1" 200 12339
+INFO 2025-08-04 18:27:04,660 basehttp 6576 19140 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:27:06,266 basehttp 6576 6936 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:06,941 basehttp 6576 6936 "GET /recipes/recipe-types/ HTTP/1.1" 200 12312
+INFO 2025-08-04 18:27:07,011 basehttp 6576 8204 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:09,327 basehttp 6576 6936 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:10,122 basehttp 6576 6936 "GET /recipes/main-ingredients/ HTTP/1.1" 200 13015
+INFO 2025-08-04 18:27:12,219 basehttp 6576 6936 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:12,803 basehttp 6576 6936 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:27:14,791 basehttp 6576 6936 "GET /recipes/create-recipe/ HTTP/1.1" 200 16281
+INFO 2025-08-04 18:27:15,474 basehttp 6576 6936 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:16,508 basehttp 6576 18676 "GET /recipes/image-search/ HTTP/1.1" 200 17887
+INFO 2025-08-04 18:27:16,588 basehttp 6576 16616 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:17,452 basehttp 6576 18676 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:19,039 basehttp 6576 21356 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:21,015 basehttp 6576 18676 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:27:23,174 basehttp 6576 18676 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:49,054 basehttp 6576 21096 "GET /recipes/0182c0f5-a5db-4dca-b95b-080fa0a36b9b/ HTTP/1.1" 200 13163
+INFO 2025-08-04 18:27:49,160 basehttp 6576 15648 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:51,488 basehttp 6576 21096 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:27:55,511 basehttp 6576 21096 "GET /profiles/5 HTTP/1.1" 200 9417
+INFO 2025-08-04 18:27:57,841 basehttp 6576 16608 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:10,681 basehttp 6576 16608 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:28:10,811 basehttp 6576 19976 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:13,112 basehttp 6576 16608 "GET /log-out/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:28:13,265 basehttp 6576 7784 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:16,006 basehttp 6576 16608 "GET / HTTP/1.1" 200 26525
+INFO 2025-08-04 18:28:18,844 basehttp 6576 16608 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:22,147 basehttp 6576 16608 "GET /log-in/ HTTP/1.1" 200 7987
+INFO 2025-08-04 18:28:24,256 basehttp 6576 16608 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:32,797 basehttp 6576 9896 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:28:36,111 basehttp 6576 9896 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:28:36,232 basehttp 6576 11892 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:38,439 basehttp 6576 9896 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:42,206 basehttp 6576 4988 "GET /recipes/image-search/ HTTP/1.1" 200 17887
+INFO 2025-08-04 18:28:44,472 basehttp 6576 4988 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:28:45,301 basehttp 6576 4988 "GET /recipes/create-recipe/ HTTP/1.1" 200 16281
+INFO 2025-08-04 18:28:47,510 basehttp 6576 4988 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:27,953 basehttp 6576 9144 "POST /recipes/create-recipe/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:29:30,531 basehttp 6576 9144 "GET / HTTP/1.1" 200 28343
+INFO 2025-08-04 18:29:30,665 basehttp 6576 18752 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,889 basehttp 6576 3964 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,910 basehttp 6576 3964 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,910 basehttp 6576 20024 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,924 basehttp 6576 21140 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,946 basehttp 6576 3964 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,965 basehttp 6576 21140 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,965 basehttp 6576 19144 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,970 basehttp 6576 20024 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:30,988 basehttp 6576 20248 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:31,003 basehttp 6576 3964 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:31,035 basehttp 6576 20024 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:31,087 basehttp 6576 19648 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_lHCzOXc.webp HTTP/1.1" 200 1088278
+INFO 2025-08-04 18:29:32,046 basehttp 6576 20024 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:32,046 basehttp 6576 19648 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:32,046 basehttp 6576 20248 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:32,052 basehttp 6576 3964 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:33,872 basehttp 6576 3964 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:40,481 basehttp 6576 12460 "GET /recipes/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 200 12287
+INFO 2025-08-04 18:29:40,565 basehttp 6576 12460 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_lHCzOXc.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:42,876 basehttp 6576 15308 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:46,724 basehttp 6576 15308 "GET /profiles/5 HTTP/1.1" 200 11029
+INFO 2025-08-04 18:29:46,983 basehttp 6576 15308 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_lHCzOXc.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:48,870 basehttp 6576 15308 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:53,080 basehttp 6576 19428 "GET /recipes/delete/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 200 8014
+INFO 2025-08-04 18:29:53,143 basehttp 6576 19260 "GET /robots.txt?487308 HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:55,089 basehttp 6576 19428 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:56,472 basehttp 6576 19428 "GET /profiles/5 HTTP/1.1" 200 11029
+INFO 2025-08-04 18:29:56,721 basehttp 6576 19428 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_lHCzOXc.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:29:58,570 basehttp 6576 19428 "GET /serviceworker.js HTTP/1.1" 304 0
+ERROR 2025-08-04 18:30:04,451 log 6576 18644 Internal Server Error: /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 274, in update_recipe
+    return render(request, 'recipes/update_recipe.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: recipes/update_recipe.html
+ERROR 2025-08-04 18:30:04,455 basehttp 6576 18644 "GET /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 500 98314
+INFO 2025-08-04 18:30:04,531 basehttp 6576 19896 "GET /robots.txt?487309 HTTP/1.1" 200 162
+INFO 2025-08-04 18:30:06,517 basehttp 6576 18948 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:30:14,527 basehttp 6576 18948 "GET /serviceworker.js HTTP/1.1" 304 0
+ERROR 2025-08-04 18:30:15,247 log 6576 18948 Internal Server Error: /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/
+Traceback (most recent call last):
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Admin\Desktop\test\recipe search\Recipe-Finder-With-image-search\recipes\views.py", line 274, in update_recipe
+    return render(request, 'recipes/update_recipe.html', context)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\shortcuts.py", line 24, in render
+    content = loader.render_to_string(template_name, context, request, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 61, in render_to_string
+    template = get_template(template_name, using=using)
+  File "C:\Users\Admin\AppData\Local\Programs\Python\Python310\lib\site-packages\django\template\loader.py", line 19, in get_template
+    raise TemplateDoesNotExist(template_name, chain=chain)
+django.template.exceptions.TemplateDoesNotExist: recipes/update_recipe.html
+ERROR 2025-08-04 18:30:15,250 basehttp 6576 18948 "GET /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 500 98314
+INFO 2025-08-04 18:30:17,323 basehttp 6576 21188 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:31:45,880 basehttp 6576 4680 "GET /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 200 18641
+INFO 2025-08-04 18:31:46,107 basehttp 6576 7980 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_lHCzOXc.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:31:48,813 basehttp 6576 7980 "GET /serviceworker.js HTTP/1.1" 304 0
+WARNING 2025-08-04 18:32:02,319 log 6576 21468 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-04 18:32:02,323 basehttp 6576 21468 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3676
+INFO 2025-08-04 18:32:02,326 basehttp 6576 21468 - Broken pipe from ('127.0.0.1', 50325)
+INFO 2025-08-04 18:32:02,334 basehttp 6576 7980 "GET /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 200 18641
+INFO 2025-08-04 18:33:54,436 basehttp 6576 15288 "GET /recipes/update/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 200 18560
+WARNING 2025-08-04 18:33:54,714 log 6576 15288 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-04 18:33:54,715 basehttp 6576 15288 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3676
+INFO 2025-08-04 18:33:54,758 basehttp 6576 15288 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_lHCzOXc.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:33:54,758 basehttp 6576 21152 "GET /robots.txt?487309 HTTP/1.1" 304 0
+INFO 2025-08-04 18:33:58,621 basehttp 6576 15288 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:09,846 basehttp 6576 15288 "GET / HTTP/1.1" 200 28343
+INFO 2025-08-04 18:34:12,663 basehttp 6576 15468 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:32,454 basehttp 6576 16228 "GET /recipes/delete/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 200 8004
+INFO 2025-08-04 18:34:34,547 basehttp 6576 16228 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:34,836 basehttp 6576 16228 "POST /recipes/delete/4c2b7993-7bcf-44f6-9059-767d3fbd7389/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:34:36,990 basehttp 6576 16228 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:34:39,220 basehttp 6576 16228 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:42,359 basehttp 6576 5360 "GET /log-out/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:34:44,220 basehttp 6576 5360 "GET / HTTP/1.1" 200 26525
+INFO 2025-08-04 18:34:44,279 basehttp 6576 19212 "GET /robots.txt?487309 HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:46,525 basehttp 6576 5360 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:46,577 basehttp 6576 5360 "GET /sign-up/ HTTP/1.1" 200 8756
+INFO 2025-08-04 18:34:48,601 basehttp 6576 5360 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:34:49,752 basehttp 6576 5360 "GET /log-in/ HTTP/1.1" 200 7987
+INFO 2025-08-04 18:34:51,860 basehttp 6576 8124 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:35:00,605 basehttp 6576 8124 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:35:05,384 basehttp 6576 8124 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:35:07,752 basehttp 6576 8124 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:35:11,547 basehttp 6576 7212 "GET /profiles/5 HTTP/1.1" 200 9417
+INFO 2025-08-04 18:35:13,683 basehttp 6576 7212 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:35:17,322 basehttp 6576 7212 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:35:19,996 basehttp 6576 7212 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:35:20,450 basehttp 6576 7212 "GET /recipes/create-recipe/ HTTP/1.1" 200 16281
+INFO 2025-08-04 18:35:22,715 basehttp 6576 20036 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:05,074 basehttp 6576 20036 "POST /recipes/create-recipe/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:36:09,164 basehttp 6576 20036 "GET / HTTP/1.1" 200 28273
+INFO 2025-08-04 18:36:09,268 basehttp 6576 21296 "GET /robots.txt?487309 HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:09,506 basehttp 6576 20036 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_XhniRgV.webp HTTP/1.1" 200 1088278
+INFO 2025-08-04 18:36:11,634 basehttp 6576 20036 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:17,715 basehttp 6576 10616 "GET /recipes/image-search/ HTTP/1.1" 200 17887
+INFO 2025-08-04 18:36:19,766 basehttp 6576 10616 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:22,012 basehttp 6576 10616 "GET /recipes/cuisines/ HTTP/1.1" 200 12339
+INFO 2025-08-04 18:36:24,106 basehttp 6576 10616 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:26,812 basehttp 6576 19996 "GET /recipes/recipe-types/ HTTP/1.1" 200 12312
+INFO 2025-08-04 18:36:28,953 basehttp 6576 19996 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:30,974 basehttp 6576 19996 "GET /recipes/main-ingredients/ HTTP/1.1" 200 13015
+INFO 2025-08-04 18:36:33,203 basehttp 6576 19996 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:34,741 basehttp 6576 19996 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:36:36,846 basehttp 6576 20928 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:40,139 basehttp 6576 20928 "POST /recipes/search/ HTTP/1.1" 200 10612
+INFO 2025-08-04 18:36:42,272 basehttp 6576 20928 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:43,614 basehttp 6576 20928 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:36:45,648 basehttp 6576 20928 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:54,645 basehttp 6576 15452 "POST /recipes/search/ HTTP/1.1" 200 9425
+INFO 2025-08-04 18:36:56,717 basehttp 6576 20808 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:36:57,193 basehttp 6576 20808 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:36:59,198 basehttp 6576 20808 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:07,588 basehttp 6576 2884 "POST /recipes/search/ HTTP/1.1" 200 9425
+INFO 2025-08-04 18:37:09,597 basehttp 6576 2884 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:09,699 basehttp 6576 2884 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:37:11,783 basehttp 6576 2884 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:20,647 basehttp 6576 7732 "POST /recipes/search/ HTTP/1.1" 200 19884
+INFO 2025-08-04 18:37:20,699 basehttp 6576 9068 "GET /robots.txt?487309 HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:22,751 basehttp 6576 7732 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:25,418 basehttp 6576 7732 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:37:27,476 basehttp 6576 20896 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:29,697 basehttp 6576 20896 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:34,974 basehttp 6576 20896 "GET / HTTP/1.1" 200 28273
+INFO 2025-08-04 18:37:35,220 basehttp 6576 20896 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_XhniRgV.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:37,272 basehttp 6576 19876 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:49,202 basehttp 6576 14156 "GET /?q=italian HTTP/1.1" 200 9317
+INFO 2025-08-04 18:37:51,326 basehttp 6576 14156 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:52,216 basehttp 6576 14156 "GET /?q=chicken HTTP/1.1" 200 10447
+INFO 2025-08-04 18:37:54,431 basehttp 6576 14156 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:37:58,025 basehttp 6576 14156 "GET /?q=vegetarian HTTP/1.1" 200 9317
+INFO 2025-08-04 18:38:00,119 basehttp 6576 14156 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:01,573 basehttp 6576 14156 "GET /?q=dessert HTTP/1.1" 200 9317
+INFO 2025-08-04 18:38:03,762 basehttp 6576 14156 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:04,345 basehttp 6576 14156 "GET /?q=chicken HTTP/1.1" 200 10447
+INFO 2025-08-04 18:38:06,589 basehttp 6576 16396 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:11,108 basehttp 6576 16396 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:38:13,213 basehttp 6576 16396 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:15,859 basehttp 6576 16396 "POST /recipes/search/ HTTP/1.1" 200 10603
+INFO 2025-08-04 18:38:17,985 basehttp 6576 20356 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:19,956 basehttp 6576 20356 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:38:21,963 basehttp 6576 20356 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:27,216 basehttp 6576 20356 "POST /recipes/search/ HTTP/1.1" 200 10603
+INFO 2025-08-04 18:38:29,265 basehttp 6576 20356 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:29,731 basehttp 6576 20356 "GET /recipes/search/ HTTP/1.1" 200 16410
+INFO 2025-08-04 18:38:31,799 basehttp 6576 20772 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:33,998 basehttp 6576 20772 "GET /recipes/image-search/ HTTP/1.1" 200 17887
+INFO 2025-08-04 18:38:34,059 basehttp 6576 15204 "GET /robots.txt?487309 HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:36,012 basehttp 6576 20772 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:47,403 basehttp 6576 5360 "POST /recipes/search-by-image/ HTTP/1.1" 200 433
+INFO 2025-08-04 18:38:50,176 basehttp 6576 5360 "GET /recipes/b5d27838-f8b1-4997-82ed-cf712a504545/ HTTP/1.1" 200 12550
+INFO 2025-08-04 18:38:52,244 basehttp 6576 5360 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:38:54,614 basehttp 6576 5360 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:09,800 basehttp 6576 21168 "POST /recipes/search-by-image/ HTTP/1.1" 200 748
+INFO 2025-08-04 18:39:09,810 basehttp 6576 21168 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_XhniRgV.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:13,989 basehttp 6576 15476 "GET /recipes/0271d082-8508-42d9-9737-daee2fe2f62b/ HTTP/1.1" 200 12481
+INFO 2025-08-04 18:39:16,616 basehttp 6576 15476 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:18,305 basehttp 6576 152 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:21,232 basehttp 6576 15476 "GET / HTTP/1.1" 200 28273
+INFO 2025-08-04 18:39:23,819 basehttp 6576 10488 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:25,569 basehttp 6576 10488 "GET /profiles/5 HTTP/1.1" 200 10959
+INFO 2025-08-04 18:39:27,918 basehttp 6576 10488 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:31,651 basehttp 6576 17232 "GET /recipes/delete/41635bf3-58b9-4345-8a98-455cdd161cb6/ HTTP/1.1" 200 8021
+INFO 2025-08-04 18:39:33,941 basehttp 6576 17232 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:36,363 basehttp 6576 17232 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:36,521 basehttp 6576 17232 "GET /recipes/update/41635bf3-58b9-4345-8a98-455cdd161cb6/ HTTP/1.1" 200 18500
+INFO 2025-08-04 18:39:36,608 basehttp 6576 17232 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_XhniRgV.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:39,073 basehttp 6576 17232 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:48,785 basehttp 6576 6784 "POST /recipes/update/41635bf3-58b9-4345-8a98-455cdd161cb6/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:39:48,811 basehttp 6576 6784 "GET /recipes/41635bf3-58b9-4345-8a98-455cdd161cb6/ HTTP/1.1" 200 12228
+INFO 2025-08-04 18:39:51,191 basehttp 6576 6784 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:54,862 basehttp 6576 18044 "GET / HTTP/1.1" 200 28276
+INFO 2025-08-04 18:39:54,952 basehttp 6576 21368 "GET /robots.txt?487309 HTTP/1.1" 304 0
+INFO 2025-08-04 18:39:57,654 basehttp 6576 2420 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:40:00,410 basehttp 6576 2420 "GET /profiles/5 HTTP/1.1" 200 10962
+INFO 2025-08-04 18:40:00,639 basehttp 6576 2420 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min_XhniRgV.webp HTTP/1.1" 304 0
+INFO 2025-08-04 18:40:02,671 basehttp 6576 5144 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:40:03,772 basehttp 6576 5144 "GET /recipes/delete/41635bf3-58b9-4345-8a98-455cdd161cb6/ HTTP/1.1" 200 8022
+INFO 2025-08-04 18:40:05,844 basehttp 6576 5144 "POST /recipes/delete/41635bf3-58b9-4345-8a98-455cdd161cb6/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:40:05,918 basehttp 6576 12520 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:40:14,227 basehttp 6576 5144 "GET / HTTP/1.1" 200 26731
+INFO 2025-08-04 18:40:17,151 basehttp 6576 5144 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-04 18:40:20,148 basehttp 6576 5144 "GET /log-out/ HTTP/1.1" 302 0
+INFO 2025-08-04 18:40:22,049 basehttp 6576 5144 "GET / HTTP/1.1" 200 26525
+INFO 2025-08-04 18:40:24,563 basehttp 6576 5144 "GET /serviceworker.js HTTP/1.1" 304 0

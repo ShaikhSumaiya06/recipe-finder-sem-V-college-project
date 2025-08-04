@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /recipes/search-by-image/
+Disallow: /recipes/image-search/
+
+Sitemap: https://your-domain.com/sitemap.xml 
