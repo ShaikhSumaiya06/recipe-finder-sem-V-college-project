@@ -3058,3 +3058,728 @@ INFO 2025-08-04 18:40:17,151 basehttp 6576 5144 "GET /serviceworker.js HTTP/1.1"
 INFO 2025-08-04 18:40:20,148 basehttp 6576 5144 "GET /log-out/ HTTP/1.1" 302 0
 INFO 2025-08-04 18:40:22,049 basehttp 6576 5144 "GET / HTTP/1.1" 200 26525
 INFO 2025-08-04 18:40:24,563 basehttp 6576 5144 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:11:30,098 image_utils 18648 12948 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:11:30,098 image_utils 18648 12948 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:11:45,079 image_utils 11692 18484 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:11:45,092 image_utils 11692 18484 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:11:45,154 autoreload 11692 18484 Watching for file changes with StatReloader
+INFO 2025-08-07 17:12:26,323 basehttp 11692 6768 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:12:26,328 basehttp 11692 8996 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:12:26,329 basehttp 11692 23528 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:12:26,330 basehttp 11692 12684 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:12:26,332 basehttp 11692 11636 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:12:26,357 basehttp 11692 1628 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:12:26,366 basehttp 11692 11636 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:12:26,377 basehttp 11692 23528 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:12:26,380 basehttp 11692 12684 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:12:26,387 basehttp 11692 6768 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-07 17:12:26,392 basehttp 11692 8996 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-07 17:12:26,394 basehttp 11692 1628 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-07 17:12:28,633 basehttp 11692 1628 "GET /serviceworker.js HTTP/1.1" 200 858
+INFO 2025-08-07 17:12:29,643 basehttp 11692 8996 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-07 17:12:29,645 basehttp 11692 6768 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-07 17:12:29,659 basehttp 11692 1628 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-08-07 17:13:04,451 basehttp 11692 7868 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:15:29,661 image_utils 7068 14296 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:15:29,665 image_utils 7068 14296 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:15:44,872 image_utils 15980 18936 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:15:44,887 image_utils 15980 18936 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:15:44,991 autoreload 15980 18936 Watching for file changes with StatReloader
+INFO 2025-08-07 17:15:55,402 basehttp 11692 21548 "GET /?ide_webview_request_time=1754567152644 HTTP/1.1" 200 26672
+INFO 2025-08-07 17:15:55,465 basehttp 11692 21548 "GET /static/stylesheets/main.css HTTP/1.1" 200 8658
+INFO 2025-08-07 17:15:55,484 basehttp 11692 8716 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:16:00,251 basehttp 11692 8716 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:16:00,251 basehttp 11692 21548 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+WARNING 2025-08-07 17:16:00,332 log 11692 22804 Not Found: /@vite/client
+WARNING 2025-08-07 17:16:00,332 basehttp 11692 22804 "GET /@vite/client HTTP/1.1" 404 3568
+INFO 2025-08-07 17:16:41,974 basehttp 11692 10672 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,974 basehttp 11692 3848 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,981 basehttp 11692 10312 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,993 basehttp 11692 10312 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,993 basehttp 11692 10672 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,993 basehttp 11692 9388 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,993 basehttp 11692 3848 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,996 basehttp 11692 6344 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:41,998 basehttp 11692 19652 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:42,005 basehttp 11692 19652 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:42,016 basehttp 11692 19652 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:42,016 basehttp 11692 6344 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:44,291 basehttp 11692 6344 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:50,327 basehttp 11692 19652 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:50,327 basehttp 11692 3848 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:50,327 basehttp 11692 6344 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:16:57,090 basehttp 11692 6344 "GET /?q= HTTP/1.1" 200 26672
+INFO 2025-08-07 17:16:59,353 basehttp 11692 6344 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:11,522 basehttp 11692 23224 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:15,459 basehttp 11692 23224 "GET /?q= HTTP/1.1" 200 26672
+INFO 2025-08-07 17:17:17,657 basehttp 11692 1736 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:19,084 basehttp 11692 1736 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+INFO 2025-08-07 17:17:21,078 basehttp 11692 1736 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,883 basehttp 11692 1736 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,892 basehttp 11692 1736 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,899 basehttp 11692 1736 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,902 basehttp 11692 1736 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,911 basehttp 11692 1736 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,914 basehttp 11692 20408 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,920 basehttp 11692 20408 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:24,921 basehttp 11692 1736 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:25,076 basehttp 11692 20408 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:25,077 basehttp 11692 1736 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:25,085 basehttp 11692 16440 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:25,098 basehttp 11692 14208 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:17:27,687 basehttp 11692 18380 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:28,942 basehttp 11692 7196 "GET /?ide_webview_request_time=1754567487267 HTTP/1.1" 200 26672
+INFO 2025-08-07 17:21:28,987 basehttp 11692 7196 "GET /static/stylesheets/main.css HTTP/1.1" 200 8765
+INFO 2025-08-07 17:21:28,993 basehttp 11692 7196 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:30,236 basehttp 11692 17836 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:30,246 basehttp 11692 17792 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:30,249 basehttp 11692 9268 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:21:30,251 basehttp 11692 16352 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+WARNING 2025-08-07 17:21:30,375 log 11692 16352 Not Found: /@vite/client
+WARNING 2025-08-07 17:21:30,375 basehttp 11692 16352 "GET /@vite/client HTTP/1.1" 404 3568
+INFO 2025-08-07 17:21:42,722 basehttp 11692 14752 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,726 basehttp 11692 12372 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,731 basehttp 11692 21424 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,745 basehttp 11692 12372 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,745 basehttp 11692 19844 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,753 basehttp 11692 21424 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,753 basehttp 11692 20376 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,756 basehttp 11692 18572 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,771 basehttp 11692 21424 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,772 basehttp 11692 19844 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,782 basehttp 11692 20376 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:42,783 basehttp 11692 18572 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:45,406 basehttp 11692 18572 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:21:49,204 basehttp 11692 18572 "GET / HTTP/1.1" 200 26672
+INFO 2025-08-07 17:21:49,264 basehttp 11692 18572 "GET /static/stylesheets/main.css HTTP/1.1" 200 8765
+INFO 2025-08-07 17:21:49,277 basehttp 11692 8508 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:21:49,354 basehttp 11692 14244 "GET /robots.txt?487379 HTTP/1.1" 200 162
+INFO 2025-08-07 17:21:49,653 basehttp 11692 8508 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:21:49,664 basehttp 11692 18572 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:21:49,678 basehttp 11692 8508 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:21:49,683 basehttp 11692 18572 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:21:49,703 basehttp 11692 20572 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:21:49,704 basehttp 11692 18372 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:21:49,720 basehttp 11692 8508 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:21:49,721 basehttp 11692 11908 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:21:49,727 basehttp 11692 20572 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-07 17:21:49,730 basehttp 11692 7216 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:21:49,736 basehttp 11692 18572 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-07 17:21:49,741 basehttp 11692 18372 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-07 17:21:49,780 basehttp 11692 18572 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:21:51,325 basehttp 11692 18572 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:22:00,639 basehttp 11692 17160 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+INFO 2025-08-07 17:22:05,464 basehttp 11692 17160 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:22:08,509 basehttp 11692 5264 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+WARNING 2025-08-07 17:22:08,514 log 11692 10624 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-07 17:22:08,515 basehttp 11692 10624 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 3676
+INFO 2025-08-07 17:23:11,894 basehttp 11692 20896 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,895 basehttp 11692 10304 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,897 basehttp 11692 19128 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,904 basehttp 11692 11880 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,911 basehttp 11692 14864 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,912 basehttp 11692 10304 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,913 basehttp 11692 19128 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,913 basehttp 11692 20896 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,913 basehttp 11692 1012 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,913 basehttp 11692 11880 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,924 basehttp 11692 11880 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:11,925 basehttp 11692 20896 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:13,760 basehttp 11692 11880 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:19,781 basehttp 11692 11880 "GET / HTTP/1.1" 200 26672
+INFO 2025-08-07 17:23:19,850 basehttp 11692 11880 "GET /static/stylesheets/main.css HTTP/1.1" 200 8753
+INFO 2025-08-07 17:23:19,862 basehttp 11692 13988 "GET /robots.txt?487379 HTTP/1.1" 304 0
+INFO 2025-08-07 17:23:19,863 basehttp 11692 18316 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:23:20,249 basehttp 11692 18316 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:23:20,252 basehttp 11692 11880 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:23:20,265 basehttp 11692 11880 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:23:20,268 basehttp 11692 17496 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:23:20,271 basehttp 11692 19336 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:23:20,274 basehttp 11692 18316 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:23:20,277 basehttp 11692 13980 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:23:20,280 basehttp 11692 11880 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:23:20,286 basehttp 11692 18316 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:23:20,287 basehttp 11692 17496 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-07 17:23:20,290 basehttp 11692 13980 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-07 17:23:20,294 basehttp 11692 19336 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-07 17:23:20,310 basehttp 11692 21864 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:23:21,308 basehttp 11692 21864 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:24:02,242 basehttp 11692 12140 "GET / HTTP/1.1" 200 26672
+INFO 2025-08-07 17:24:02,298 basehttp 11692 12140 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-07 17:24:02,300 basehttp 11692 21540 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:24:02,507 basehttp 11692 21540 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:24:02,512 basehttp 11692 12140 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:24:02,515 basehttp 11692 268 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:24:02,515 basehttp 11692 20408 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:24:02,517 basehttp 11692 21540 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:24:02,519 basehttp 11692 14284 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:24:02,549 basehttp 11692 20408 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:24:02,552 basehttp 11692 21540 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:24:02,552 basehttp 11692 12140 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-07 17:24:02,559 basehttp 11692 21540 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:24:02,560 basehttp 11692 14284 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-07 17:24:02,564 basehttp 11692 6312 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:24:02,565 basehttp 11692 268 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-07 17:24:02,858 basehttp 11692 268 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:24:16,144 basehttp 11692 19392 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+INFO 2025-08-07 17:24:18,001 basehttp 11692 19392 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:24:44,365 basehttp 11692 11388 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-07 17:24:44,420 basehttp 11692 11388 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-07 17:24:44,424 basehttp 11692 17452 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:24:44,433 basehttp 11692 15744 "GET /robots.txt?487379 HTTP/1.1" 304 0
+INFO 2025-08-07 17:24:44,655 basehttp 11692 17452 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:24:44,659 basehttp 11692 11388 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:24:44,659 basehttp 11692 13548 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:24:44,668 basehttp 11692 23076 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:24:44,669 basehttp 11692 11388 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:24:44,669 basehttp 11692 9684 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:24:44,693 basehttp 11692 13548 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:24:44,693 basehttp 11692 21064 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:24:44,697 basehttp 11692 9684 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:24:44,698 basehttp 11692 17452 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-07 17:24:44,699 basehttp 11692 23076 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-07 17:24:44,704 basehttp 11692 21064 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:24:44,706 basehttp 11692 11388 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-07 17:24:45,734 basehttp 11692 21064 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:24:50,688 basehttp 11692 22664 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+INFO 2025-08-07 17:24:52,534 basehttp 11692 22664 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:24:54,413 basehttp 11692 19972 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-07 17:24:54,413 basehttp 11692 11056 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-07 17:24:54,423 basehttp 11692 22664 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-08-07 17:32:45,553 image_utils 12308 2828 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:32:45,559 image_utils 12308 2828 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:33:08,328 image_utils 12380 9336 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:33:08,339 image_utils 12380 9336 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:33:27,933 autoreload 11692 18484 C:\Users\Admin\Desktop\test\recipe search\new\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-07 17:33:48,448 image_utils 9088 5068 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:33:48,459 image_utils 9088 5068 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:33:48,635 autoreload 9088 5068 Watching for file changes with StatReloader
+INFO 2025-08-07 17:33:49,049 image_utils 1224 22728 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:33:49,051 image_utils 1224 22728 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:36:57,314 autoreload 9088 5068 C:\Users\Admin\Desktop\test\recipe search\new\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-07 17:37:22,333 image_utils 20540 3056 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:37:22,337 image_utils 20540 3056 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:37:22,353 image_utils 17180 21020 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:37:22,353 image_utils 17180 21020 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:37:22,415 autoreload 20540 3056 Watching for file changes with StatReloader
+INFO 2025-08-07 17:38:52,437 autoreload 20540 3056 C:\Users\Admin\Desktop\test\recipe search\new\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-07 17:39:17,483 image_utils 8212 21820 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:39:17,498 image_utils 8212 21820 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:39:17,647 autoreload 8212 21820 Watching for file changes with StatReloader
+INFO 2025-08-07 17:39:17,836 image_utils 17572 13048 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:39:17,837 image_utils 17572 13048 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:42:41,947 image_utils 13304 13972 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:42:41,947 image_utils 13304 13972 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:44:48,406 image_utils 21144 12480 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:44:48,413 image_utils 21144 12480 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:45:12,516 image_utils 10780 19832 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:45:12,517 image_utils 10780 19832 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:46:00,318 autoreload 8212 21820 C:\Users\Admin\Desktop\test\recipe search\new\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-07 17:46:22,196 image_utils 6392 22672 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:46:22,196 image_utils 6392 22672 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:46:22,317 autoreload 6392 22672 Watching for file changes with StatReloader
+INFO 2025-08-07 17:46:26,437 image_utils 10964 14832 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:46:26,445 image_utils 10964 14832 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:46:55,864 image_utils 20388 15992 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:46:55,864 image_utils 20388 15992 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:47:26,750 image_utils 10964 2424 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:47:26,750 image_utils 10964 2424 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:47:41,755 image_utils 6992 8224 Successfully loaded CLIP model on cpu
+INFO 2025-08-07 17:47:41,755 image_utils 6992 8224 Successfully initialized OpenCV ORB detector
+INFO 2025-08-07 17:47:41,811 autoreload 6992 8224 Watching for file changes with StatReloader
+INFO 2025-08-07 17:48:59,138 basehttp 6392 8060 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-07 17:48:59,297 basehttp 6392 12332 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:48:59,297 basehttp 6392 8060 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-07 17:49:00,967 basehttp 6392 15352 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:49:00,967 basehttp 6392 22568 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:49:00,969 basehttp 6392 12088 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:49:00,972 basehttp 6392 13160 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:49:00,972 basehttp 6392 21656 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:49:00,979 basehttp 6392 15352 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:49:00,982 basehttp 6392 22568 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:49:00,991 basehttp 6392 12088 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:49:00,999 basehttp 6392 21656 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-07 17:49:01,006 basehttp 6392 13160 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-07 17:49:01,024 basehttp 6392 15352 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-07 17:49:01,026 basehttp 6392 5204 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:49:01,467 basehttp 6392 5204 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:49:05,380 basehttp 6392 5204 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+INFO 2025-08-07 17:49:27,852 basehttp 6392 12368 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-07 17:50:34,496 basehttp 6392 13780 "GET /recipes/image-search/ HTTP/1.1" 200 17701
+INFO 2025-08-07 17:50:37,084 basehttp 6392 11376 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:46,499 basehttp 6392 8044 "POST /recipes/search-by-image/ HTTP/1.1" 200 424
+INFO 2025-08-07 17:50:46,525 basehttp 6392 8044 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,956 basehttp 6392 16096 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,956 basehttp 6392 8044 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,970 basehttp 6392 10032 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,972 basehttp 6392 16096 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,976 basehttp 6392 12252 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,976 basehttp 6392 8044 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,977 basehttp 6392 13284 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:51,980 basehttp 6392 10096 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:53,727 basehttp 6392 10096 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:50:56,529 basehttp 6392 20456 "GET /robots.txt?487380 HTTP/1.1" 200 162
+INFO 2025-08-07 17:50:58,322 basehttp 6392 10096 "GET /serviceworker.js HTTP/1.1" 304 0
+INFO 2025-08-07 17:51:04,186 basehttp 6392 10096 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-07 17:51:04,240 basehttp 6392 10096 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-07 17:51:04,252 basehttp 6392 8820 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-07 17:51:04,605 basehttp 6392 21456 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-07 17:51:04,605 basehttp 6392 8732 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-07 17:51:04,606 basehttp 6392 8820 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-07 17:51:04,608 basehttp 6392 10096 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-07 17:51:04,612 basehttp 6392 8252 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-07 17:51:04,616 basehttp 6392 8820 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-07 17:51:04,629 basehttp 6392 8820 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-07 17:51:04,631 basehttp 6392 10096 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-07 17:51:04,632 basehttp 6392 21292 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-07 17:51:04,636 basehttp 6392 8252 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-07 17:51:05,733 basehttp 6392 8252 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 11:36:21,647 image_utils 10044 14228 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 11:36:21,666 image_utils 10044 14228 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 11:37:39,233 image_utils 6024 7464 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 11:37:39,246 image_utils 6024 7464 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 11:49:07,908 image_utils 16140 8776 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 11:49:07,942 image_utils 16140 8776 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 11:59:46,617 image_utils 14180 8856 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 11:59:46,617 image_utils 14180 8856 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:00:04,565 image_utils 21536 19608 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:00:04,565 image_utils 21536 19608 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:00:04,673 autoreload 21536 19608 Watching for file changes with StatReloader
+INFO 2025-08-16 12:00:15,122 basehttp 21536 1528 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-16 12:00:15,513 basehttp 21536 21676 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-16 12:00:15,525 basehttp 21536 1528 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-16 12:00:16,873 basehttp 21536 1528 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-16 12:00:16,891 basehttp 21536 14740 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-16 12:00:16,896 basehttp 21536 17712 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-16 12:00:16,901 basehttp 21536 18372 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-16 12:00:16,906 basehttp 21536 21612 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-16 12:00:16,913 basehttp 21536 1528 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-16 12:00:16,957 basehttp 21536 14740 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-16 12:00:16,961 basehttp 21536 18372 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:00:16,965 basehttp 21536 21340 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-16 12:00:16,969 basehttp 21536 17712 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-16 12:00:18,371 basehttp 21536 21340 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-16 12:00:18,375 basehttp 21536 18372 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-16 12:00:18,395 basehttp 21536 17712 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-16 12:00:58,087 basehttp 21536 17420 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-16 12:00:58,145 basehttp 21536 17420 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-16 12:00:58,156 basehttp 21536 15864 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-16 12:00:58,680 basehttp 21536 15864 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-16 12:00:58,733 basehttp 21536 11036 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-16 12:00:58,735 basehttp 21536 17420 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-16 12:00:58,735 basehttp 21536 2708 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-16 12:00:58,740 basehttp 21536 15864 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-16 12:00:58,740 basehttp 21536 8264 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-16 12:00:58,784 basehttp 21536 17420 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-16 12:00:58,789 basehttp 21536 2708 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-16 12:00:58,792 basehttp 21536 15864 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-16 12:00:58,795 basehttp 21536 15100 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-16 12:00:58,798 basehttp 21536 11036 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-16 12:00:58,806 basehttp 21536 8264 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-16 12:00:58,807 basehttp 21536 2708 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:01:00,819 basehttp 21536 2708 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-16 12:01:00,822 basehttp 21536 8264 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-16 12:01:00,841 basehttp 21536 15100 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-08-16 12:01:15,492 basehttp 21536 3448 "GET /log-in/ HTTP/1.1" 200 7987
+INFO 2025-08-16 12:01:23,735 basehttp 21536 10936 "POST /log-in/ HTTP/1.1" 200 8063
+INFO 2025-08-16 12:01:33,074 basehttp 21536 10936 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:01:34,926 basehttp 21536 10936 "GET / HTTP/1.1" 200 27304
+INFO 2025-08-16 12:03:35,890 basehttp 21536 17980 "GET / HTTP/1.1" 200 27369
+INFO 2025-08-16 12:03:59,769 basehttp 21536 7468 "GET / HTTP/1.1" 200 27396
+INFO 2025-08-16 12:03:59,810 basehttp 21536 7468 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:03:59,819 basehttp 21536 7468 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,000 basehttp 21536 7468 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,018 basehttp 21536 7468 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,021 basehttp 21536 7028 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,022 basehttp 21536 14364 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,033 basehttp 21536 7028 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,035 basehttp 21536 7468 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,038 basehttp 21536 17848 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,040 basehttp 21536 14364 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,044 basehttp 21536 13840 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,045 basehttp 21536 18456 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,070 basehttp 21536 18456 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,070 basehttp 21536 13840 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:00,070 basehttp 21536 14364 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:04:23,504 basehttp 21536 14364 "GET / HTTP/1.1" 200 27436
+INFO 2025-08-16 12:04:23,553 basehttp 21536 14364 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-16 12:04:23,554 basehttp 21536 13840 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-16 12:04:23,810 basehttp 21536 7028 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-16 12:04:23,815 basehttp 21536 13840 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-16 12:04:23,822 basehttp 21536 14364 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-16 12:04:23,823 basehttp 21536 17848 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-16 12:04:23,824 basehttp 21536 18456 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-16 12:04:23,832 basehttp 21536 7028 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-16 12:04:23,842 basehttp 21536 7468 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-16 12:04:23,867 basehttp 21536 7468 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:04:23,868 basehttp 21536 7028 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-16 12:04:23,869 basehttp 21536 17848 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-16 12:04:23,873 basehttp 21536 18456 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-16 12:04:23,875 basehttp 21536 14364 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-16 12:04:23,878 basehttp 21536 13840 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-16 12:04:23,920 basehttp 21536 13840 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:04:38,859 basehttp 21536 13840 "GET / HTTP/1.1" 200 27456
+INFO 2025-08-16 12:04:38,882 basehttp 21536 14364 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-16 12:04:38,882 basehttp 21536 13840 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-16 12:04:39,784 basehttp 21536 7028 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-16 12:04:39,789 basehttp 21536 13840 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-16 12:04:39,791 basehttp 21536 14364 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-16 12:04:39,792 basehttp 21536 17848 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-16 12:04:39,795 basehttp 21536 18456 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-16 12:04:39,803 basehttp 21536 7028 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-16 12:04:39,809 basehttp 21536 7468 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-16 12:04:39,832 basehttp 21536 17848 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-16 12:04:39,836 basehttp 21536 7468 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:04:39,837 basehttp 21536 7028 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-16 12:04:39,838 basehttp 21536 18456 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-16 12:04:39,845 basehttp 21536 14364 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-16 12:04:39,849 basehttp 21536 13840 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-16 12:04:39,900 basehttp 21536 13840 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:20:02,668 basehttp 21536 8796 "GET /profiles/3 HTTP/1.1" 200 11317
+INFO 2025-08-16 12:20:02,709 basehttp 21536 8796 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:02,713 basehttp 21536 20260 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:03,669 basehttp 21536 20260 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:03,695 basehttp 21536 20260 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:13,827 basehttp 21536 20260 "GET / HTTP/1.1" 200 27456
+INFO 2025-08-16 12:20:14,096 basehttp 21536 8796 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,096 basehttp 21536 20260 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,112 basehttp 21536 8796 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,112 basehttp 21536 20260 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,115 basehttp 21536 5936 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,135 basehttp 21536 20260 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,136 basehttp 21536 5580 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,136 basehttp 21536 8796 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,140 basehttp 21536 5936 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,141 basehttp 21536 15664 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:20:14,143 basehttp 21536 14940 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:21:21,520 basehttp 21536 14940 "GET /log-out/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:21:23,694 basehttp 21536 14940 "GET / HTTP/1.1" 200 26683
+INFO 2025-08-16 12:21:26,742 basehttp 21536 14940 "GET /sign-up/ HTTP/1.1" 200 8756
+INFO 2025-08-16 12:22:08,332 basehttp 21536 14940 "GET /log-in/ HTTP/1.1" 200 7987
+INFO 2025-08-16 12:25:57,497 autoreload 21536 19608 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\base\views.py changed, reloading.
+INFO 2025-08-16 12:26:48,944 image_utils 13336 13316 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:26:48,944 image_utils 13336 13316 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:26:49,027 autoreload 13336 13316 Watching for file changes with StatReloader
+INFO 2025-08-16 12:28:14,169 autoreload 13336 13316 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-16 12:28:34,530 image_utils 22380 17748 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:28:34,533 image_utils 22380 17748 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:28:34,609 autoreload 22380 17748 Watching for file changes with StatReloader
+INFO 2025-08-16 12:28:35,302 basehttp 22380 18076 "GET /log-in/ HTTP/1.1" 200 8039
+INFO 2025-08-16 12:28:35,337 basehttp 22380 18076 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:35,350 basehttp 22380 18076 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:37,660 basehttp 22380 18076 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:47,074 basehttp 22380 18076 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:28:50,802 basehttp 22380 18076 "GET / HTTP/1.1" 200 27456
+INFO 2025-08-16 12:28:51,111 basehttp 22380 12196 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,111 basehttp 22380 18076 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,111 basehttp 22380 15096 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,127 basehttp 22380 2652 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,137 basehttp 22380 1176 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,156 basehttp 22380 1176 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,158 basehttp 22380 12196 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,159 basehttp 22380 2652 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,159 basehttp 22380 15096 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,162 basehttp 22380 992 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,179 basehttp 22380 15096 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:51,180 basehttp 22380 992 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:28:54,564 basehttp 22380 992 "GET /profiles/3 HTTP/1.1" 200 16191
+INFO 2025-08-16 12:28:57,558 autoreload 22380 17748 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-16 12:29:57,972 image_utils 22240 12516 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:29:57,973 image_utils 22240 12516 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:29:58,020 autoreload 22240 12516 Watching for file changes with StatReloader
+INFO 2025-08-16 12:33:20,750 autoreload 22240 12516 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\base\views.py changed, reloading.
+INFO 2025-08-16 12:33:52,663 image_utils 20992 15872 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:33:52,663 image_utils 20992 15872 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:33:52,725 autoreload 20992 15872 Watching for file changes with StatReloader
+INFO 2025-08-16 12:34:51,796 image_utils 3448 2756 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:34:51,796 image_utils 3448 2756 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:35:20,912 image_utils 22160 17392 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:35:20,912 image_utils 22160 17392 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:35:44,042 image_utils 12596 2584 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:35:44,042 image_utils 12596 2584 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:36:14,563 image_utils 18164 1200 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:36:14,563 image_utils 18164 1200 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:36:29,518 image_utils 14124 16640 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:36:29,518 image_utils 14124 16640 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:36:29,563 autoreload 14124 16640 Watching for file changes with StatReloader
+INFO 2025-08-16 12:36:35,461 basehttp 14124 16688 "GET /profiles/3 HTTP/1.1" 200 17918
+INFO 2025-08-16 12:36:35,502 basehttp 14124 16296 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:35,504 basehttp 14124 16688 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:35,507 basehttp 14124 18392 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:36,507 basehttp 14124 18392 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,454 basehttp 14124 18392 "GET / HTTP/1.1" 200 29183
+INFO 2025-08-16 12:36:41,858 basehttp 14124 18392 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,861 basehttp 14124 22236 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,863 basehttp 14124 16016 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,883 basehttp 14124 21068 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,883 basehttp 14124 16332 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,883 basehttp 14124 18392 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,884 basehttp 14124 22236 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,884 basehttp 14124 16016 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,890 basehttp 14124 15316 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,896 basehttp 14124 21068 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:41,897 basehttp 14124 16016 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:43,236 basehttp 14124 16016 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:43,236 basehttp 14124 15316 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:36:43,236 basehttp 14124 21068 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:37:11,023 basehttp 14124 16332 - Broken pipe from ('127.0.0.1', 51143)
+INFO 2025-08-16 12:37:11,023 basehttp 14124 22236 - Broken pipe from ('127.0.0.1', 51140)
+INFO 2025-08-16 12:37:11,028 basehttp 14124 18392 - Broken pipe from ('127.0.0.1', 51132)
+INFO 2025-08-16 12:37:11,028 basehttp 14124 15316 - Broken pipe from ('127.0.0.1', 51144)
+INFO 2025-08-16 12:37:11,028 basehttp 14124 16016 - Broken pipe from ('127.0.0.1', 51141)
+INFO 2025-08-16 12:37:11,028 basehttp 14124 21068 - Broken pipe from ('127.0.0.1', 51142)
+INFO 2025-08-16 12:37:35,081 basehttp 14124 11112 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-16 12:37:35,287 basehttp 14124 11112 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-16 12:37:35,288 basehttp 14124 18536 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-16 12:37:37,085 basehttp 14124 20196 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-16 12:37:37,085 basehttp 14124 16804 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-16 12:37:37,088 basehttp 14124 16976 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-16 12:37:37,095 basehttp 14124 17184 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-16 12:37:37,101 basehttp 14124 21216 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-16 12:37:37,106 basehttp 14124 16804 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-16 12:37:37,113 basehttp 14124 20196 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-16 12:37:37,115 basehttp 14124 17184 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-16 12:37:37,137 basehttp 14124 16976 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-16 12:37:37,149 basehttp 14124 17184 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-16 12:37:37,150 basehttp 14124 21216 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-16 12:37:37,156 basehttp 14124 16804 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-16 12:37:37,158 basehttp 14124 20528 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-16 12:37:41,441 basehttp 14124 20528 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-16 12:37:41,443 basehttp 14124 21216 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-16 12:37:41,455 basehttp 14124 16804 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-08-16 12:37:46,164 basehttp 14124 16804 "GET /recipes/b5d27838-f8b1-4997-82ed-cf712a504545/ HTTP/1.1" 200 16125
+INFO 2025-08-16 12:37:56,812 basehttp 14124 8708 "GET /log-in/ HTTP/1.1" 200 8411
+INFO 2025-08-16 12:38:07,630 basehttp 14124 16468 "GET /sign-up/ HTTP/1.1" 200 9312
+INFO 2025-08-16 12:38:46,220 basehttp 14124 14356 "POST /sign-up/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:38:46,231 basehttp 14124 14356 "GET /log-in/ HTTP/1.1" 200 8502
+INFO 2025-08-16 12:39:00,515 basehttp 14124 13252 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:39:04,162 basehttp 14124 13252 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 12:39:12,246 basehttp 14124 13252 "GET /profiles/6 HTTP/1.1" 200 17427
+INFO 2025-08-16 12:39:22,867 basehttp 14124 13252 "GET /recipes/image-search/ HTTP/1.1" 200 19765
+INFO 2025-08-16 12:39:28,266 basehttp 14124 13252 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 12:41:02,828 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19697
+INFO 2025-08-16 12:41:15,933 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:41:16,327 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19784
+INFO 2025-08-16 12:41:29,132 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:41:29,532 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19784
+INFO 2025-08-16 12:41:33,967 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:41:34,357 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19784
+INFO 2025-08-16 12:41:38,695 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:41:39,037 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19797
+INFO 2025-08-16 12:41:44,487 basehttp 14124 7336 "GET /recipes/create-recipe/ HTTP/1.1" 200 18159
+INFO 2025-08-16 12:41:46,903 basehttp 14124 7336 "GET /recipes/image-search/ HTTP/1.1" 200 19765
+INFO 2025-08-16 12:41:51,225 basehttp 14124 7336 "GET /profiles/6 HTTP/1.1" 200 18611
+INFO 2025-08-16 12:42:03,343 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19722
+INFO 2025-08-16 12:42:10,701 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:42:11,082 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19801
+INFO 2025-08-16 12:42:17,078 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:42:17,547 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19801
+INFO 2025-08-16 12:42:23,319 basehttp 14124 7336 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:42:23,707 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19801
+INFO 2025-08-16 12:42:31,204 basehttp 14124 7336 "GET /profiles/6 HTTP/1.1" 200 18611
+WARNING 2025-08-16 12:42:39,027 log 14124 7336 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+WARNING 2025-08-16 12:42:39,027 basehttp 14124 7336 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4419
+INFO 2025-08-16 12:44:09,771 basehttp 14124 7336 "GET /profiles/6 HTTP/1.1" 200 18611
+INFO 2025-08-16 12:44:09,832 basehttp 14124 19636 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:44:09,833 basehttp 14124 7336 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+WARNING 2025-08-16 12:44:09,853 log 14124 7336 Not Found: /.well-known/appspecific/com.chrome.devtools.json
+INFO 2025-08-16 12:44:09,854 basehttp 14124 19636 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+WARNING 2025-08-16 12:44:09,857 basehttp 14124 7336 "GET /.well-known/appspecific/com.chrome.devtools.json HTTP/1.1" 404 4419
+INFO 2025-08-16 12:44:10,810 basehttp 14124 7336 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:44:18,234 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19722
+INFO 2025-08-16 12:44:18,270 basehttp 14124 7336 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:44:49,375 basehttp 14124 7336 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19722
+INFO 2025-08-16 12:44:49,395 basehttp 14124 7336 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-16 12:45:17,440 basehttp 14124 7336 "GET /profiles/6 HTTP/1.1" 200 18635
+INFO 2025-08-16 12:45:17,503 basehttp 14124 7336 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,174 basehttp 14124 7336 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 12:45:27,203 basehttp 14124 7336 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,490 basehttp 14124 7336 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,490 basehttp 14124 19636 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,499 basehttp 14124 7336 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,499 basehttp 14124 19636 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,508 basehttp 14124 7336 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,517 basehttp 14124 7336 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,524 basehttp 14124 19636 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,538 basehttp 14124 7336 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,539 basehttp 14124 19636 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,547 basehttp 14124 7336 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:27,547 basehttp 14124 19636 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:29,170 basehttp 14124 19636 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:29,170 basehttp 14124 7336 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:29,170 basehttp 14124 7484 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:45:31,468 basehttp 14124 7484 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 19722
+INFO 2025-08-16 12:45:31,510 basehttp 14124 7484 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:49:15,193 basehttp 14124 7484 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 24699
+INFO 2025-08-16 12:49:15,225 basehttp 14124 7484 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:49:35,233 basehttp 14124 7484 "POST /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:49:35,625 basehttp 14124 7484 "GET /recipes/1e9cf8a6-0ee2-43cc-b2a0-0a9839e9915a/ HTTP/1.1" 200 24778
+INFO 2025-08-16 12:49:47,183 basehttp 14124 7484 "GET /profiles/6 HTTP/1.1" 200 18635
+INFO 2025-08-16 12:49:47,208 basehttp 14124 7484 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:49:56,400 basehttp 14124 7484 "GET /recipes/image-search/ HTTP/1.1" 200 19765
+INFO 2025-08-16 12:50:00,627 basehttp 14124 7484 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 12:50:04,737 basehttp 14124 7484 "GET /recipes/af27eea2-e612-48a2-adf5-caa760c051a6/ HTTP/1.1" 200 24164
+INFO 2025-08-16 12:50:19,030 basehttp 14124 7484 "POST /recipes/af27eea2-e612-48a2-adf5-caa760c051a6/ HTTP/1.1" 302 0
+INFO 2025-08-16 12:50:19,193 basehttp 14124 7484 "GET /recipes/af27eea2-e612-48a2-adf5-caa760c051a6/ HTTP/1.1" 200 24251
+INFO 2025-08-16 12:50:19,238 basehttp 14124 7484 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:50:29,411 basehttp 14124 7484 "GET /profiles/6 HTTP/1.1" 200 19426
+INFO 2025-08-16 12:50:40,161 basehttp 14124 7484 "GET /recipes/af27eea2-e612-48a2-adf5-caa760c051a6/ HTTP/1.1" 200 24172
+INFO 2025-08-16 12:52:12,646 autoreload 14124 16640 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-16 12:52:49,232 image_utils 10824 7720 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:52:49,246 image_utils 10824 7720 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:52:49,320 autoreload 10824 7720 Watching for file changes with StatReloader
+INFO 2025-08-16 12:53:00,163 autoreload 10824 7720 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\views.py changed, reloading.
+INFO 2025-08-16 12:53:30,767 image_utils 11008 5420 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:53:30,767 image_utils 11008 5420 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:53:30,820 autoreload 11008 5420 Watching for file changes with StatReloader
+INFO 2025-08-16 12:56:43,074 autoreload 11008 5420 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\models.py changed, reloading.
+INFO 2025-08-16 12:57:11,665 image_utils 16228 4548 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 12:57:11,665 image_utils 16228 4548 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 12:57:11,734 autoreload 16228 4548 Watching for file changes with StatReloader
+ERROR 2025-08-16 12:57:18,886 log 16228 13344 Internal Server Error: /recipes/af27eea2-e612-48a2-adf5-caa760c051a6/
+Traceback (most recent call last):
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+sqlite3.OperationalError: no such table: recipes_review
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "F:\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\views.py", line 184, in handle_recipe_pages
+    user_review = Review.objects.filter(user=request.user, recipe=recipe).first()
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 1104, in first
+    for obj in queryset[:1]:
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 384, in __iter__
+    self._fetch_all()
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 1935, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "F:\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1622, in execute_sql
+    cursor.execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "F:\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+django.db.utils.OperationalError: no such table: recipes_review
+ERROR 2025-08-16 12:57:18,886 basehttp 16228 13344 "GET /recipes/af27eea2-e612-48a2-adf5-caa760c051a6/ HTTP/1.1" 500 139774
+WARNING 2025-08-16 12:57:19,490 log 16228 13344 Not Found: /favicon.ico
+WARNING 2025-08-16 12:57:19,491 basehttp 16228 13344 "GET /favicon.ico HTTP/1.1" 404 4308
+WARNING 2025-08-16 12:57:26,395 log 16228 13344 Not Found: /recipes/
+WARNING 2025-08-16 12:57:26,396 basehttp 16228 13344 "GET /recipes/ HTTP/1.1" 404 8659
+INFO 2025-08-16 12:57:33,170 basehttp 16228 13344 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 12:57:33,212 basehttp 16228 13344 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:33,212 basehttp 16228 2756 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,347 basehttp 16228 2756 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,347 basehttp 16228 13344 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,347 basehttp 16228 4032 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,362 basehttp 16228 13344 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,362 basehttp 16228 2756 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,362 basehttp 16228 4032 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,427 basehttp 16228 13344 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,427 basehttp 16228 2756 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,427 basehttp 16228 4032 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,436 basehttp 16228 13344 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,439 basehttp 16228 4032 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,443 basehttp 16228 2756 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:34,444 basehttp 16228 13344 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:40,058 basehttp 16228 13344 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:40,058 basehttp 16228 4032 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 12:57:40,064 basehttp 16228 2756 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+ERROR 2025-08-16 12:57:44,087 log 16228 2756 Internal Server Error: /recipes/9c54ee73-e107-4d05-9a45-5ab77f9d2665/
+Traceback (most recent call last):
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+sqlite3.OperationalError: no such table: recipes_review
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "F:\Python310\lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "F:\Python310\lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\recipes\views.py", line 184, in handle_recipe_pages
+    user_review = Review.objects.filter(user=request.user, recipe=recipe).first()
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 1104, in first
+    for obj in queryset[:1]:
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 384, in __iter__
+    self._fetch_all()
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 1935, in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+  File "F:\Python310\lib\site-packages\django\db\models\query.py", line 91, in __iter__
+    results = compiler.execute_sql(
+  File "F:\Python310\lib\site-packages\django\db\models\sql\compiler.py", line 1622, in execute_sql
+    cursor.execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 122, in execute
+    return super().execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 79, in execute
+    return self._execute_with_wrappers(
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 92, in _execute_with_wrappers
+    return executor(sql, params, many, context)
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 100, in _execute
+    with self.db.wrap_database_errors:
+  File "F:\Python310\lib\site-packages\django\db\utils.py", line 91, in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+  File "F:\Python310\lib\site-packages\django\db\backends\utils.py", line 105, in _execute
+    return self.cursor.execute(sql, params)
+  File "F:\Python310\lib\site-packages\django\db\backends\sqlite3\base.py", line 360, in execute
+    return super().execute(query, params)
+django.db.utils.OperationalError: no such table: recipes_review
+ERROR 2025-08-16 12:57:44,104 basehttp 16228 2756 "GET /recipes/9c54ee73-e107-4d05-9a45-5ab77f9d2665/ HTTP/1.1" 500 139929
+INFO 2025-08-16 13:03:05,791 autoreload 16228 4548 G:\major projects\Recipe-Finder-With-image-search\Recipe-Finder-With-image-search\RecipeShare\settings.py changed, reloading.
+INFO 2025-08-16 13:05:39,887 image_utils 15232 15244 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 13:05:39,887 image_utils 15232 15244 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 13:06:04,195 image_utils 9124 4544 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 13:06:04,195 image_utils 9124 4544 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 13:06:44,547 image_utils 21596 17772 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 13:06:44,547 image_utils 21596 17772 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 13:06:59,569 image_utils 19556 17064 Successfully loaded CLIP model on cpu
+INFO 2025-08-16 13:06:59,569 image_utils 19556 17064 Successfully initialized OpenCV ORB detector
+INFO 2025-08-16 13:06:59,638 autoreload 19556 17064 Watching for file changes with StatReloader
+INFO 2025-08-16 13:07:14,812 basehttp 19556 21668 "GET /recipes/9c54ee73-e107-4d05-9a45-5ab77f9d2665/ HTTP/1.1" 200 26157
+INFO 2025-08-16 13:07:14,844 basehttp 19556 21668 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 13:07:14,845 basehttp 19556 14540 "GET /static/images/logo.png HTTP/1.1" 304 0
+INFO 2025-08-16 13:07:14,854 basehttp 19556 21668 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:07:15,200 basehttp 19556 21668 "GET /static/images/favicon.png HTTP/1.1" 304 0
+INFO 2025-08-16 13:07:33,247 basehttp 19556 21668 "POST /recipes/9c54ee73-e107-4d05-9a45-5ab77f9d2665/ HTTP/1.1" 302 0
+INFO 2025-08-16 13:07:33,371 basehttp 19556 21668 "GET /recipes/9c54ee73-e107-4d05-9a45-5ab77f9d2665/ HTTP/1.1" 200 28225
+INFO 2025-08-16 13:07:51,085 basehttp 19556 21668 "GET /profiles/6 HTTP/1.1" 200 19559
+INFO 2025-08-16 13:07:51,109 basehttp 19556 21668 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,662 basehttp 19556 21668 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 13:08:07,888 basehttp 19556 21668 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,895 basehttp 19556 14540 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,895 basehttp 19556 1080 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,911 basehttp 19556 21668 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,912 basehttp 19556 14540 "GET /media/recipes/images.jpeg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,915 basehttp 19556 1080 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,925 basehttp 19556 1080 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,935 basehttp 19556 14540 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,943 basehttp 19556 14540 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:07,944 basehttp 19556 1080 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:09,647 basehttp 19556 21668 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:09,647 basehttp 19556 1080 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:09,648 basehttp 19556 14540 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 304 0
+INFO 2025-08-16 13:08:13,516 basehttp 19556 1080 "GET /recipes/create-recipe/ HTTP/1.1" 200 18159
+INFO 2025-08-16 13:13:52,093 basehttp 19556 15244 "GET /profiles/6 HTTP/1.1" 200 19559
+INFO 2025-08-16 13:13:52,125 basehttp 19556 15244 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
+INFO 2025-08-16 13:14:35,693 basehttp 19556 19168 "GET / HTTP/1.1" 200 28767
+INFO 2025-08-16 13:14:43,022 basehttp 19556 19168 "GET /recipes/28a71988-2ee4-4263-a50b-9ab4f739f0fe/ HTTP/1.1" 200 26074

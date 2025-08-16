@@ -1,9 +1,12 @@
 from django.shortcuts import render, redirect, get_object_or_404
 from django.contrib import messages
-from django.db.models import Q 
-from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe, Allergen, UserAllergen, ImageSearchQuery
+from django.db.models import Q, Avg
+from .models import MainIngredient, Cuisine, PrepTime, Type, Recipe, Allergen, UserAllergen, ImageSearchQuery, Rating, Favorite, Review
 from django.core.files.storage import default_storage
 from django.core.files.base import ContentFile
+from django.contrib.auth.decorators import login_required
+from django.http import JsonResponse
+from django.views.decorators.csrf import csrf_exempt
 import json
 import logging
 import os
@@ -12,8 +15,6 @@ import io
 import tempfile
 from django.utils import timezone
 import uuid
-from django.http import JsonResponse
-from django.views.decorators.csrf import csrf_exempt
 from .utils import RecipeImageSearchEngine
 
 logger = logging.getLogger(__name__)
@@ -39,36 +40,35 @@ def recipes(request):
     }
     if request.method == 'POST':
         form = request.POST
-        # create recipe
+        files = request.FILES
+        
+        # add recipe logic...
+        recipe = Recipe(
+            recipe_name=form['recipe-name'],
+            recipe_description=form.get('recipe-description', ''),
+            recipe_method=form.get('recipe-method', ''),
+            recipe_ingredients=form.get('recipe-ingredients', ''),
+            recipe_image=files.get('recipe-image'),
+            recipe_author=request.user
+        )
+        
+        # Handle foreign keys
+        if form.get('recipe-cuisine'):
+            recipe.recipe_cuisine_id = form['recipe-cuisine']
+        if form.get('recipe-type'):
+            recipe.recipe_type_id = form['recipe-type']
+        if form.get('recipe-main-ingredient'):
+            recipe.recipe_main_ingredient_id = form['recipe-main-ingredient']
+        if form.get('recipe-prep-time'):
+            recipe.recipe_prep_time_id = form['recipe-prep-time']
+        
         try:
-            recipe = Recipe (
-            recipe_author= request.user, 
-            recipe_name = form['recipe_name'],
-            recipe_method = form['recipe_method'],
-            recipe_ingredients = form['recipe_ingredients'],
-            recipe_cuisine = Cuisine.objects.get(cuisine_name = form['cuisine']),
-            recipe_main_ingredient = MainIngredient.objects.get(ingredient_name = form['main_ingredient']),
-            recipe_type = Type.objects.get(type_name = form['recipe_type']),
-            recipe_prep_time = PrepTime.objects.get(prep_time = form['prep_time']),
-            )
-
-            # include optional fields if they exist
-            if form['recipe_description'] != '':
-                recipe.recipe_description = form['recipe_description']
-            if 'recipe_image' in request.FILES:
-                recipe.recipe_image = request.FILES['recipe_image']
             recipe.save()
-
-            # Add allergens
-            allergen_ids = form.getlist('allergens')
-            if allergen_ids:
-                recipe.allergens.add(*allergen_ids)
-
-            return redirect('home')
-        # handle errors
+            messages.success(request, 'Recipe created successfully!')
+            return redirect('recipe', id=recipe.id)
         except Exception as e:
-            messages.warning(request, e)
-
+            messages.error(request, f'Error creating recipe: {str(e)}')
+    
     return render(request, 'recipes/create_recipe.html', context)
 
 def advanced_search(request):
@@ -167,11 +167,112 @@ def advanced_search(request):
     return render(request, 'recipes/search.html', context)
 
 def handle_recipe_pages(request, id):
-    recipe = Recipe.objects.get(id=id)
+    recipe = get_object_or_404(Recipe, id=id)
+    
+    # Get average rating and user's rating
+    avg_rating = Rating.objects.filter(rating_recipe=recipe).aggregate(avg=Avg('rating'))['avg']
+    avg_rating = round(avg_rating, 1) if avg_rating else 0
+    
+    user_rating = None
+    is_favorite = False
+    user_review = None
+    
+    if request.user.is_authenticated:
+        user_rating_obj = Rating.objects.filter(rated_user=request.user, rating_recipe=recipe).first()
+        user_rating = user_rating_obj.rating if user_rating_obj else None
+        is_favorite = Favorite.objects.filter(user=request.user, recipe=recipe).exists()
+        user_review = Review.objects.filter(user=request.user, recipe=recipe).first()
+    
+    # Get all reviews for this recipe
+    reviews = Review.objects.filter(recipe=recipe).select_related('user', 'rating').order_by('-created_at')
+    
+    # Handle POST requests for rating, reviews, and favorites
+    if request.method == 'POST':
+        if not request.user.is_authenticated:
+            messages.error(request, 'You must be logged in to rate or favorite recipes.')
+            return redirect('log-in')
+        
+        action = request.POST.get('action')
+        
+        if action == 'rate':
+            rating_value = int(request.POST.get('rating', 0))
+            review_text = request.POST.get('review', '').strip()
+            
+            if 1 <= rating_value <= 5:
+                # Create or update rating
+                rating_obj, created = Rating.objects.get_or_create(
+                    rated_user=request.user, 
+                    rating_recipe=recipe,
+                    defaults={'rating': rating_value}
+                )
+                if not created:
+                    rating_obj.rating = rating_value
+                    rating_obj.save()
+                
+                # Create or update review
+                if review_text:
+                    review_obj, review_created = Review.objects.get_or_create(
+                        user=request.user,
+                        recipe=recipe,
+                        defaults={
+                            'rating': rating_obj,
+                            'review_text': review_text
+                        }
+                    )
+                    if not review_created:
+                        review_obj.review_text = review_text
+                        review_obj.rating = rating_obj
+                        review_obj.save()
+                        messages.success(request, 'Your review has been updated!')
+                    else:
+                        messages.success(request, 'Thank you for your review!')
+                else:
+                    messages.success(request, f'You rated this recipe {rating_value} stars!')
+            else:
+                messages.error(request, 'Invalid rating value.')
+        
+        elif action == 'update_review':
+            review_text = request.POST.get('review', '').strip()
+            if user_review and review_text:
+                user_review.review_text = review_text
+                user_review.save()
+                messages.success(request, 'Your review has been updated!')
+            else:
+                messages.error(request, 'Could not update review.')
+        
+        elif action == 'delete_review':
+            if user_review:
+                user_review.delete()
+                messages.success(request, 'Your review has been deleted!')
+            else:
+                messages.error(request, 'Review not found.')
+        
+        elif action == 'favorite':
+            favorite_obj, created = Favorite.objects.get_or_create(
+                user=request.user,
+                recipe=recipe,
+                defaults={'date_added': timezone.now().date()}
+            )
+            if created:
+                messages.success(request, 'Recipe added to favorites!')
+            else:
+                messages.info(request, 'Recipe is already in your favorites.')
+        
+        elif action == 'unfavorite':
+            Favorite.objects.filter(user=request.user, recipe=recipe).delete()
+            messages.success(request, 'Recipe removed from favorites!')
+        
+        return redirect('recipe', id=id)
     
     context = {
         'recipe': recipe,
-        
+        'avg_rating': avg_rating,
+        'user_rating': user_rating,
+        'is_favorite': is_favorite,
+        'user_review': user_review,
+        'reviews': reviews,
+        'total_ratings': Rating.objects.filter(rating_recipe=recipe).count(),
+        'total_reviews': reviews.count(),
     }
     return render(request, 'recipes/recipe.html', context)
 

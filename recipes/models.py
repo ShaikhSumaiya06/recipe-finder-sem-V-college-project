@@ -570,6 +570,22 @@ class Rating(models.Model):
   def __str__(self) -> str:
     return str(self.rating)
 
+class Review(models.Model):
+    id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
+    user = models.ForeignKey(User, on_delete=models.CASCADE, related_name='reviews')
+    recipe = models.ForeignKey(Recipe, on_delete=models.CASCADE, related_name='reviews')
+    rating = models.ForeignKey(Rating, on_delete=models.CASCADE, null=True, blank=True, related_name='review')
+    review_text = models.TextField(max_length=1000, blank=True, null=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+    updated_at = models.DateTimeField(auto_now=True)
+    
+    class Meta:
+        unique_together = ('user', 'recipe')  # One review per user per recipe
+        ordering = ['-created_at']
+    
+    def __str__(self):
+        return f"{self.user.username} - {self.recipe.recipe_name[:50]}"
+
 class ImageSearchQuery(models.Model):
     """Model to store image search queries"""
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
@@ -758,3 +774,45 @@ class ImageSearchQuery(models.Model):
       except Exception as e:
           logger.error(f"Error finding similar recipes: {str(e)}")
           return []
+
+
+
+
+
+
+
+class Favorite(models.Model):
+    user = models.ForeignKey(
+        User,
+        on_delete=models.CASCADE,
+        db_column='user_id',
+        null=True,
+        blank=True,
+        default=None  # Use None since it's a FK
+    )
+
+    recipe = models.ForeignKey(
+        Recipe,
+        on_delete=models.CASCADE,
+        db_column='recipe_id',
+        null=True,
+        blank=True,
+        default=None
+    )
+
+    date_added = models.DateField(
+        null=True,
+        blank=True,
+        default=None  # You could use `timezone.now` later, but avoid callable here
+    )
+
+    class Meta:
+        db_table = 'FAVORITE'
+        verbose_name = 'Favorite'
+        verbose_name_plural = 'Favorites'
+
+    def __str__(self):
+        user_name = self.user.username if self.user else "Unknown"
+        recipe_title = self.recipe.recipe_name if self.recipe else "No Recipe"
+        return f"{user_name} - {recipe_title}"
+

@@ -1,0 +1,470 @@
+{% extends 'main.html' %}
+{% block content %}
+
+<style>
+  :root {
+    --primary-color: #1a73e8;
+    --secondary-color: #f8f9fa;
+    --accent-color: #34a853;
+    --text-dark: #202124;
+    --text-light: #5f6368;
+    --border-color: #e0e0e0;
+  }
+
+  .profile-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: white;
+  }
+
+  .profile-header {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    padding: 2rem;
+    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 2rem;
+  }
+
+  .profile-avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background-color: rgba(255,255,255,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    border: 4px solid rgba(255,255,255,0.3);
+  }
+
+  .profile-info h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+  }
+
+  .profile-stats {
+    display: flex;
+    gap: 2rem;
+    margin-top: 1rem;
+  }
+
+  .stat-item {
+    text-align: center;
+  }
+
+  .stat-number {
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .stat-label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+  }
+
+  .profile-content {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 2rem;
+  }
+
+  .profile-sidebar {
+    background: var(--secondary-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    height: fit-content;
+  }
+
+  .sidebar-section {
+    margin-bottom: 2rem;
+  }
+
+  .sidebar-section h3 {
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 0.5rem;
+  }
+
+  .user-details {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .detail-item {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.5rem;
+    border-radius: 6px;
+    background: white;
+  }
+
+  .detail-icon {
+    color: var(--primary-color);
+    width: 20px;
+  }
+
+  .profile-main {
+    background: white;
+  }
+
+  .section-tabs {
+    display: flex;
+    border-bottom: 2px solid var(--border-color);
+    margin-bottom: 2rem;
+  }
+
+  .tab-button {
+    padding: 1rem 2rem;
+    border: none;
+    background: none;
+    color: var(--text-light);
+    font-weight: 500;
+    cursor: pointer;
+    border-bottom: 3px solid transparent;
+    transition: all 0.3s ease;
+  }
+
+  .tab-button.active {
+    color: var(--primary-color);
+    border-bottom-color: var(--primary-color);
+  }
+
+  .tab-content {
+    display: none;
+  }
+
+  .tab-content.active {
+    display: block;
+  }
+
+  .recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .recipe-card {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+  }
+
+  .recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  }
+
+  .recipe-image {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+
+  .recipe-content {
+    padding: 1.5rem;
+  }
+
+  .recipe-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.8rem;
+    color: var(--text-dark);
+  }
+
+  .recipe-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+    color: var(--text-light);
+  }
+
+  .review-card {
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+    background: white;
+  }
+
+  .review-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+
+  .review-meta-section {
+    text-align: right;
+  }
+
+  .review-date {
+    color: var(--text-light);
+    font-size: 0.8rem;
+    display: block;
+    margin-top: 0.5rem;
+  }
+
+  .review-text {
+    background: var(--secondary-color);
+    padding: 1rem;
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-color);
+    margin-top: 1rem;
+  }
+
+  .review-text p {
+    margin: 0;
+    line-height: 1.6;
+    color: var(--text-dark);
+  }
+
+  .review-edited {
+    display: inline-block;
+    margin-top: 1rem;
+    color: var(--text-light);
+    font-style: italic;
+    font-size: 0.8rem;
+  }
+
+  .recipe-name {
+    font-weight: 600;
+    color: var(--primary-color);
+  }
+
+  .rating-stars {
+    color: #ffc107;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 3rem;
+    color: var(--text-light);
+  }
+
+  .empty-state i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+  }
+
+  @media (max-width: 768px) {
+    .profile-content {
+      grid-template-columns: 1fr;
+    }
+    
+    .profile-header {
+      flex-direction: column;
+      text-align: center;
+    }
+    
+    .recipe-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<div class="profile-container">
+  <!-- Profile Header -->
+  <div class="profile-header">
+    <div class="profile-avatar">
+      <i class="fas fa-user"></i>
+    </div>
+    <div class="profile-info">
+      <h1>{{ profile_user.get_full_name|default:profile_user.username }}</h1>
+      <p>@{{ profile_user.username }}</p>
+      <div class="profile-stats">
+        <div class="stat-item">
+          <div class="stat-number">{{ total_recipes }}</div>
+          <div class="stat-label">Recipes</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">{{ total_favorites }}</div>
+          <div class="stat-label">Favorites</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">{{ total_reviews }}</div>
+          <div class="stat-label">Reviews</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">{{ avg_rating }}</div>
+          <div class="stat-label">Avg Rating</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="profile-content">
+    <!-- Sidebar -->
+    <div class="profile-sidebar">
+      <div class="sidebar-section">
+        <h3><i class="fas fa-user me-2"></i>User Details</h3>
+        <div class="user-details">
+          <div class="detail-item">
+            <i class="fas fa-user detail-icon"></i>
+            <span>{{ profile_user.get_full_name|default:"Not provided" }}</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-at detail-icon"></i>
+            <span>{{ profile_user.username }}</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-envelope detail-icon"></i>
+            <span>{{ profile_user.email|default:"Not provided" }}</span>
+          </div>
+          <div class="detail-item">
+            <i class="fas fa-calendar detail-icon"></i>
+            <span>Joined {{ profile_user.date_joined|date:"M Y" }}</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="profile-main">
+      <div class="section-tabs">
+        <button class="tab-button active" onclick="showTab('recipes')">
+          <i class="fas fa-utensils me-2"></i>Recipes
+        </button>
+        <button class="tab-button" onclick="showTab('favorites')">
+          <i class="fas fa-heart me-2"></i>Favorites
+        </button>
+        <button class="tab-button" onclick="showTab('reviews')">
+          <i class="fas fa-star me-2"></i>Reviews
+        </button>
+      </div>
+
+      <!-- Recipes Tab -->
+      <div id="recipes-tab" class="tab-content active">
+        {% if recipes %}
+        <div class="recipe-grid">
+          {% for recipe in recipes %}
+          <div class="recipe-card">
+            <img src="{{ recipe.recipe_image.url }}" alt="{{ recipe.recipe_name }}" class="recipe-image">
+            <div class="recipe-content">
+              <h3 class="recipe-title">{{ recipe.recipe_name }}</h3>
+              <div class="recipe-meta">
+                <span><i class="fas fa-clock me-1"></i>{{ recipe.recipe_prep_time }}</span>
+                <span><i class="fas fa-globe me-1"></i>{{ recipe.recipe_cuisine }}</span>
+              </div>
+              <a href="{% url 'recipe' recipe.id %}" class="btn btn-primary mt-2">View Recipe</a>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty-state">
+          <i class="fas fa-utensils"></i>
+          <h3>No recipes yet</h3>
+          <p>This user hasn't shared any recipes.</p>
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Favorites Tab -->
+      <div id="favorites-tab" class="tab-content">
+        {% if favorite_recipes %}
+        <div class="recipe-grid">
+          {% for recipe in favorite_recipes %}
+          <div class="recipe-card">
+            <img src="{{ recipe.recipe_image.url }}" alt="{{ recipe.recipe_name }}" class="recipe-image">
+            <div class="recipe-content">
+              <h3 class="recipe-title">{{ recipe.recipe_name }}</h3>
+              <div class="recipe-meta">
+                <span><i class="fas fa-user me-1"></i>{{ recipe.recipe_author }}</span>
+                <span><i class="fas fa-clock me-1"></i>{{ recipe.recipe_prep_time }}</span>
+              </div>
+              <a href="{% url 'recipe' recipe.id %}" class="btn btn-primary mt-2">View Recipe</a>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+        {% else %}
+        <div class="empty-state">
+          <i class="fas fa-heart"></i>
+          <h3>No favorites yet</h3>
+          <p>This user hasn't favorited any recipes.</p>
+        </div>
+        {% endif %}
+      </div>
+
+      <!-- Reviews Tab -->
+      <div id="reviews-tab" class="tab-content">
+        {% if user_reviews %}
+        {% for review in user_reviews %}
+        <div class="review-card">
+          <div class="review-header">
+            <a href="{% url 'recipe' review.recipe.id %}" class="recipe-name">
+              {{ review.recipe.recipe_name }}
+            </a>
+            <div class="review-meta-section">
+              {% if review.rating %}
+              <div class="rating-stars">
+                {% for i in "12345" %}
+                  {% if forloop.counter <= review.rating.rating %}
+                    <i class="fas fa-star"></i>
+                  {% else %}
+                    <i class="far fa-star"></i>
+                  {% endif %}
+                {% endfor %}
+              </div>
+              {% endif %}
+              <small class="review-date">{{ review.created_at|date:"M d, Y" }}</small>
+            </div>
+          </div>
+          
+          {% if review.review_text %}
+          <div class="review-text">
+            <p>{{ review.review_text }}</p>
+          </div>
+          {% endif %}
+          
+          {% if review.updated_at != review.created_at %}
+          <small class="review-edited">Updated {{ review.updated_at|date:"M d, Y" }}</small>
+          {% endif %}
+        </div>
+        {% endfor %}
+        {% else %}
+        <div class="empty-state">
+          <i class="fas fa-star"></i>
+          <h3>No reviews yet</h3>
+          <p>This user hasn't reviewed any recipes.</p>
+        </div>
+        {% endif %}
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+function showTab(tabName) {
+  // Hide all tab contents
+  const tabContents = document.querySelectorAll('.tab-content');
+  tabContents.forEach(tab => tab.classList.remove('active'));
+  
+  // Remove active class from all buttons
+  const tabButtons = document.querySelectorAll('.tab-button');
+  tabButtons.forEach(button => button.classList.remove('active'));
+  
+  // Show selected tab
+  document.getElementById(tabName + '-tab').classList.add('active');
+  
+  // Add active class to clicked button
+  event.target.classList.add('active');
+}
+</script>
+
+{% endblock %} 
