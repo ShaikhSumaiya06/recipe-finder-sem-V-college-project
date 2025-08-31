@@ -3783,3 +3783,174 @@ INFO 2025-08-16 13:13:52,093 basehttp 19556 15244 "GET /profiles/6 HTTP/1.1" 200
 INFO 2025-08-16 13:13:52,125 basehttp 19556 15244 "GET /static/stylesheets/main.css HTTP/1.1" 304 0
 INFO 2025-08-16 13:14:35,693 basehttp 19556 19168 "GET / HTTP/1.1" 200 28767
 INFO 2025-08-16 13:14:43,022 basehttp 19556 19168 "GET /recipes/28a71988-2ee4-4263-a50b-9ab4f739f0fe/ HTTP/1.1" 200 26074
+INFO 2025-08-28 17:38:05,737 autoreload 8274 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:38:28,348 autoreload 8511 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:38:44,487 autoreload 8775 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:39:26,590 autoreload 9025 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:40:00,399 autoreload 9238 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:40:44,092 autoreload 9470 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:41:37,096 autoreload 9751 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:50:26,176 image_utils 10033 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 17:50:26,181 image_utils 10033 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 17:50:36,647 image_utils 10232 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 17:50:36,647 image_utils 10232 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 17:50:36,665 autoreload 10232 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 17:53:57,483 image_utils 10375 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 17:53:57,483 image_utils 10375 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 17:54:04,449 image_utils 10381 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 17:54:04,450 image_utils 10381 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 17:54:04,467 autoreload 10381 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 18:10:15,376 image_utils 10594 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 18:10:15,376 image_utils 10594 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 18:10:27,290 image_utils 10599 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 18:10:27,291 image_utils 10599 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 18:10:27,308 autoreload 10599 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 18:11:04,414 image_utils 10821 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 18:11:04,414 image_utils 10821 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 18:11:11,507 image_utils 10826 8213203968 Successfully loaded CLIP model on cpu
+INFO 2025-08-28 18:11:11,508 image_utils 10826 8213203968 Successfully initialized OpenCV ORB detector
+INFO 2025-08-28 18:11:11,523 autoreload 10826 8213203968 Watching for file changes with StatReloader
+INFO 2025-08-28 18:11:44,864 basehttp 10826 6124302336 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-28 18:11:44,917 basehttp 10826 6124302336 "GET /static/stylesheets/main.css HTTP/1.1" 200 8752
+INFO 2025-08-28 18:11:44,918 basehttp 10826 6141128704 "GET /static/images/logo.png HTTP/1.1" 200 21085
+INFO 2025-08-28 18:11:46,857 basehttp 10826 13928411136 "GET /media/recipes/images.jpeg HTTP/1.1" 200 21838
+INFO 2025-08-28 18:11:46,862 basehttp 10826 6141128704 "GET /media/recipes/maxresdefault.jpg HTTP/1.1" 200 165896
+INFO 2025-08-28 18:11:46,863 basehttp 10826 13894758400 "GET /media/recipes/Boursin-Cheese-Creamy-Mashed-Potatoes-6-scaled.jpg HTTP/1.1" 200 172697
+INFO 2025-08-28 18:11:46,865 basehttp 10826 13928411136 "GET /media/recipes/FP-Authentic-pad-Thai-in-a-plate-500x375.jpg HTTP/1.1" 200 55770
+INFO 2025-08-28 18:11:46,867 basehttp 10826 6124302336 "GET /media/recipes/cabbage-stir-fry-recipe.jpg HTTP/1.1" 200 210607
+INFO 2025-08-28 18:11:46,870 basehttp 10826 13877932032 "GET /media/recipes/img_3879-2-1.jpg HTTP/1.1" 200 255390
+INFO 2025-08-28 18:11:46,871 basehttp 10826 13894758400 "GET /media/recipes/228285teriyaki-salmonFranceC2x1-fb191a8944364b408f02e853ab2a427a.jpg HTTP/1.1" 200 138477
+INFO 2025-08-28 18:11:46,873 basehttp 10826 6141128704 "GET /media/recipes/PIZZA-MARGHERITA.jpg HTTP/1.1" 200 230628
+INFO 2025-08-28 18:11:46,874 basehttp 10826 13877932032 "GET /media/recipes/Beef-Tacos-1024x767.webp HTTP/1.1" 200 141576
+INFO 2025-08-28 18:11:46,874 basehttp 10826 13928411136 "GET /media/recipes/choc-chip-cookies-image1-197537-1.webp HTTP/1.1" 200 282234
+INFO 2025-08-28 18:11:46,878 basehttp 10826 6124302336 "GET /media/recipes/Thai-Vegetable-Stir-Fry-with-Lime-and-Ginger_done.png HTTP/1.1" 200 554037
+INFO 2025-08-28 18:11:46,880 basehttp 10826 13911584768 "GET /media/recipes/IMG_3950.jpeg HTTP/1.1" 200 1232190
+INFO 2025-08-28 18:11:48,074 basehttp 10826 13911584768 "GET /static/images/favicon.png HTTP/1.1" 200 10824
+INFO 2025-08-28 18:11:51,481 basehttp 10826 13928411136 "GET /media/recipes/creamy_carbonara.jpg HTTP/1.1" 200 135524
+INFO 2025-08-28 18:11:51,483 basehttp 10826 6124302336 "GET /media/recipes/Chicken-Curry.jpg HTTP/1.1" 200 148670
+INFO 2025-08-28 18:11:51,486 basehttp 10826 13911584768 "GET /media/recipes/20240905221054-pk-greek-salad-0214-min.webp HTTP/1.1" 200 1088278
+INFO 2025-08-28 18:11:55,823 basehttp 10826 13911584768 "GET /recipes/image-search/ HTTP/1.1" 200 18073
+INFO 2025-08-28 18:12:04,535 basehttp 10826 13911584768 "GET /log-in/ HTTP/1.1" 200 8411
+INFO 2025-08-28 18:12:22,154 basehttp 10826 13911584768 "GET /recipes/image-search/ HTTP/1.1" 200 18073
+INFO 2025-08-28 18:12:24,436 basehttp 10826 13911584768 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-28 18:12:34,330 basehttp 10826 13911584768 "GET /recipes/5abbacbe-2241-4b6e-8a69-6627a28c2900/ HTTP/1.1" 200 22868
+INFO 2025-08-29 13:35:06,212 image_utils 2153 8275151872 Successfully loaded CLIP model on cpu
+INFO 2025-08-29 13:35:06,215 image_utils 2153 8275151872 Successfully initialized OpenCV ORB detector
+INFO 2025-08-29 13:35:12,280 image_utils 2166 8275151872 Successfully loaded CLIP model on cpu
+INFO 2025-08-29 13:35:12,281 image_utils 2166 8275151872 Successfully initialized OpenCV ORB detector
+INFO 2025-08-29 13:35:12,299 autoreload 2166 8275151872 Watching for file changes with StatReloader
+INFO 2025-08-29 13:35:16,412 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-29 13:35:54,705 basehttp 2166 6341865472 "GET /recipes/image-search/ HTTP/1.1" 200 18073
+INFO 2025-08-29 13:37:02,500 basehttp 2166 6341865472 "POST /recipes/search-by-image/ HTTP/1.1" 200 48
+INFO 2025-08-29 13:37:58,481 basehttp 2166 6341865472 "POST /recipes/search-by-image/ HTTP/1.1" 200 48
+INFO 2025-08-29 13:38:02,631 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-29 13:39:07,055 basehttp 2166 6341865472 "GET /recipes/image-search/ HTTP/1.1" 200 18073
+INFO 2025-08-29 13:39:15,525 basehttp 2166 6341865472 "POST /recipes/search-by-image/ HTTP/1.1" 200 48
+INFO 2025-08-29 13:39:56,879 basehttp 2166 6341865472 "POST /recipes/search-by-image/ HTTP/1.1" 200 48
+INFO 2025-08-29 13:40:00,792 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-29 13:40:35,741 basehttp 2166 6341865472 "GET /recipes/search/ HTTP/1.1" 200 16596
+INFO 2025-08-29 13:40:41,478 basehttp 2166 6341865472 "POST /recipes/search/ HTTP/1.1" 200 27164
+INFO 2025-08-29 13:40:53,982 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-29 13:40:55,130 basehttp 2166 6341865472 "GET /recipes/image-search/ HTTP/1.1" 200 18073
+INFO 2025-08-29 13:40:57,263 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-29 13:41:04,598 basehttp 2166 6341865472 "GET /?q=pizza HTTP/1.1" 200 10795
+INFO 2025-08-29 13:41:16,471 basehttp 2166 6341865472 "GET /?q=potato HTTP/1.1" 200 12012
+INFO 2025-08-29 13:41:24,570 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 27055
+INFO 2025-08-29 13:41:33,651 basehttp 2166 6341865472 "GET /sign-up/ HTTP/1.1" 200 9312
+INFO 2025-08-29 13:42:19,437 basehttp 2166 6341865472 "POST /sign-up/ HTTP/1.1" 302 0
+INFO 2025-08-29 13:42:19,441 basehttp 2166 6341865472 "GET /log-in/ HTTP/1.1" 200 8502
+INFO 2025-08-29 13:42:48,244 basehttp 2166 6341865472 "POST /log-in/ HTTP/1.1" 302 0
+INFO 2025-08-29 13:42:48,814 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 28772
+INFO 2025-08-29 13:42:58,116 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18058
+INFO 2025-08-29 13:43:27,241 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18058
+INFO 2025-08-29 13:43:30,144 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18058
+INFO 2025-08-29 13:43:35,100 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18058
+INFO 2025-08-29 13:44:04,101 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 28772
+INFO 2025-08-29 13:44:22,778 basehttp 2166 6341865472 "GET /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 200 26106
+INFO 2025-08-29 13:47:39,911 basehttp 2166 6341865472 "POST /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 302 0
+INFO 2025-08-29 13:47:40,008 basehttp 2166 6341865472 "GET /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 200 26210
+INFO 2025-08-29 15:26:29,725 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18538
+INFO 2025-08-29 15:26:46,012 basehttp 2166 6341865472 "GET /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 200 26135
+INFO 2025-08-29 15:27:12,044 basehttp 2166 6341865472 "POST /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 302 0
+INFO 2025-08-29 15:27:12,089 basehttp 2166 6341865472 "GET /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 200 26222
+INFO 2025-08-29 15:27:15,753 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18538
+INFO 2025-08-29 15:27:26,633 basehttp 2166 6341865472 "GET /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 200 26143
+INFO 2025-08-29 15:27:49,476 basehttp 2166 6341865472 "POST /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 302 0
+INFO 2025-08-29 15:27:49,520 basehttp 2166 6341865472 "GET /recipes/5032bb83-85b3-4ed8-bcfe-e8d08ef46aa0/ HTTP/1.1" 200 26193
+INFO 2025-08-29 15:27:52,505 basehttp 2166 6341865472 "GET /profiles/7 HTTP/1.1" 200 18058
+INFO 2025-08-29 15:28:25,011 basehttp 2166 6341865472 "GET /admin HTTP/1.1" 301 0
+INFO 2025-08-29 15:28:25,022 basehttp 2166 13850669056 "GET /admin/ HTTP/1.1" 302 0
+INFO 2025-08-29 15:28:25,046 basehttp 2166 13850669056 "GET /admin/login/?next=/admin/ HTTP/1.1" 200 3689
+INFO 2025-08-29 15:28:25,087 basehttp 2166 6341865472 "GET /static/admin/css/dark_mode.css HTTP/1.1" 200 2808
+INFO 2025-08-29 15:28:25,087 basehttp 2166 16139710464 "GET /static/admin/css/login.css HTTP/1.1" 200 951
+INFO 2025-08-29 15:28:25,087 basehttp 2166 16173363200 "GET /static/admin/js/theme.js HTTP/1.1" 200 1653
+INFO 2025-08-29 15:28:25,087 basehttp 2166 16106156032 "GET /static/admin/css/nav_sidebar.css HTTP/1.1" 200 2810
+INFO 2025-08-29 15:28:25,088 basehttp 2166 16156536832 "GET /static/admin/css/responsive.css HTTP/1.1" 200 16565
+INFO 2025-08-29 15:28:25,089 basehttp 2166 13850669056 "GET /static/admin/css/base.css HTTP/1.1" 200 22120
+INFO 2025-08-29 15:28:25,089 basehttp 2166 13850669056 "GET /static/admin/js/nav_sidebar.js HTTP/1.1" 200 3063
+WARNING 2025-08-29 15:28:25,583 log 2166 13850669056 Not Found: /favicon.ico
+WARNING 2025-08-29 15:28:25,583 basehttp 2166 13850669056 "GET /favicon.ico HTTP/1.1" 404 4308
+INFO 2025-08-29 15:28:37,810 basehttp 2166 13850669056 "POST /admin/login/?next=/admin/ HTTP/1.1" 302 0
+INFO 2025-08-29 15:28:37,820 basehttp 2166 13850669056 "GET /admin/ HTTP/1.1" 200 13624
+INFO 2025-08-29 15:28:37,841 basehttp 2166 13850669056 "GET /static/admin/css/dashboard.css HTTP/1.1" 200 441
+INFO 2025-08-29 15:28:37,844 basehttp 2166 13850669056 "GET /static/admin/img/icon-addlink.svg HTTP/1.1" 200 331
+INFO 2025-08-29 15:28:37,845 basehttp 2166 16156536832 "GET /static/admin/img/icon-changelink.svg HTTP/1.1" 200 380
+INFO 2025-08-29 15:28:44,302 basehttp 2166 13850669056 "GET /admin/recipes/recipe/b5d27838-f8b1-4997-82ed-cf712a504545/change/ HTTP/1.1" 200 5172763
+INFO 2025-08-29 15:28:44,310 basehttp 2166 16139710464 "GET /static/admin/js/core.js HTTP/1.1" 200 6208
+INFO 2025-08-29 15:28:44,312 basehttp 2166 16156536832 "GET /static/admin/css/forms.css HTTP/1.1" 200 8525
+INFO 2025-08-29 15:28:44,314 basehttp 2166 6341865472 "GET /static/admin/js/jquery.init.js HTTP/1.1" 200 347
+INFO 2025-08-29 15:28:44,315 basehttp 2166 16156536832 "GET /static/admin/js/actions.js HTTP/1.1" 200 8076
+INFO 2025-08-29 15:28:44,316 basehttp 2166 6341865472 "GET /static/admin/js/urlify.js HTTP/1.1" 200 7887
+INFO 2025-08-29 15:28:44,317 basehttp 2166 13850669056 "GET /static/admin/css/widgets.css HTTP/1.1" 200 11991
+INFO 2025-08-29 15:28:44,318 basehttp 2166 16139710464 "GET /static/admin/js/admin/RelatedObjectLookups.js HTTP/1.1" 200 9777
+INFO 2025-08-29 15:28:44,320 basehttp 2166 16106156032 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:28:44,320 basehttp 2166 16156536832 "GET /static/admin/js/prepopulate.js HTTP/1.1" 200 1531
+INFO 2025-08-29 15:28:44,323 basehttp 2166 16156536832 "GET /static/admin/js/prepopulate_init.js HTTP/1.1" 200 586
+INFO 2025-08-29 15:28:44,324 basehttp 2166 16173363200 "GET /static/admin/js/vendor/jquery/jquery.js HTTP/1.1" 200 285314
+INFO 2025-08-29 15:28:44,326 basehttp 2166 6341865472 "GET /static/admin/js/vendor/xregexp/xregexp.js HTTP/1.1" 200 325171
+INFO 2025-08-29 15:28:44,327 basehttp 2166 16173363200 "GET /static/admin/img/icon-deletelink.svg HTTP/1.1" 200 392
+INFO 2025-08-29 15:28:44,330 basehttp 2166 16173363200 "GET /static/admin/img/icon-viewlink.svg HTTP/1.1" 200 581
+INFO 2025-08-29 15:28:44,330 basehttp 2166 6341865472 "GET /static/admin/js/change_form.js HTTP/1.1" 200 606
+INFO 2025-08-29 15:29:01,456 basehttp 2166 6341865472 "GET /admin/auth/group/ HTTP/1.1" 200 10361
+INFO 2025-08-29 15:29:01,477 basehttp 2166 6341865472 "GET /static/admin/css/changelists.css HTTP/1.1" 200 6878
+INFO 2025-08-29 15:29:01,477 basehttp 2166 16156536832 "GET /static/admin/img/search.svg HTTP/1.1" 200 458
+INFO 2025-08-29 15:29:01,479 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:29:01,480 basehttp 2166 16156536832 "GET /static/admin/js/filters.js HTTP/1.1" 200 978
+INFO 2025-08-29 15:29:01,491 basehttp 2166 16156536832 "GET /static/admin/img/tooltag-add.svg HTTP/1.1" 200 331
+INFO 2025-08-29 15:29:02,816 basehttp 2166 16156536832 "GET /admin/auth/user/ HTTP/1.1" 200 16675
+INFO 2025-08-29 15:29:02,835 basehttp 2166 16173363200 "GET /static/admin/img/icon-yes.svg HTTP/1.1" 200 436
+INFO 2025-08-29 15:29:02,837 basehttp 2166 6341865472 "GET /static/admin/img/icon-no.svg HTTP/1.1" 200 560
+INFO 2025-08-29 15:29:02,838 basehttp 2166 16156536832 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:29:02,847 basehttp 2166 16156536832 "GET /static/admin/img/sorting-icons.svg HTTP/1.1" 200 1097
+INFO 2025-08-29 15:29:04,415 basehttp 2166 16156536832 "GET /admin/recipes/cuisine/ HTTP/1.1" 200 14406
+INFO 2025-08-29 15:29:04,435 basehttp 2166 16156536832 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:29:06,204 basehttp 2166 16156536832 "GET /admin/recipes/preptime/ HTTP/1.1" 200 13773
+INFO 2025-08-29 15:29:06,224 basehttp 2166 16156536832 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:06,345 basehttp 2166 16156536832 "GET /admin/recipes/type/ HTTP/1.1" 200 14327
+INFO 2025-08-29 15:30:06,369 basehttp 2166 16156536832 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:12,213 basehttp 2166 16156536832 - Broken pipe from ('127.0.0.1', 49483)
+INFO 2025-08-29 15:30:12,215 basehttp 2166 16173363200 "GET /admin/recipes/mainingredient/ HTTP/1.1" 200 15198
+INFO 2025-08-29 15:30:12,215 basehttp 2166 6341865472 - Broken pipe from ('127.0.0.1', 49480)
+INFO 2025-08-29 15:30:12,243 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:14,633 basehttp 2166 16173363200 "GET /admin/recipes/cuisine/ HTTP/1.1" 200 14406
+INFO 2025-08-29 15:30:14,655 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:15,533 basehttp 2166 16173363200 "GET /admin/recipes/ HTTP/1.1" 200 7920
+INFO 2025-08-29 15:30:18,772 basehttp 2166 16173363200 "GET /admin/recipes/type/ HTTP/1.1" 200 14327
+INFO 2025-08-29 15:30:18,798 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:20,660 basehttp 2166 16173363200 "GET /admin/auth/user/ HTTP/1.1" 200 16675
+INFO 2025-08-29 15:30:20,681 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:33,970 basehttp 2166 16173363200 "GET /admin/auth/user/?is_active__exact=1 HTTP/1.1" 200 17459
+INFO 2025-08-29 15:30:33,991 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:36,260 basehttp 2166 16173363200 "GET /admin/auth/user/? HTTP/1.1" 200 16675
+INFO 2025-08-29 15:30:36,282 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:30:54,509 basehttp 2166 16173363200 "GET /admin/auth/group/ HTTP/1.1" 200 10361
+INFO 2025-08-29 15:30:54,532 basehttp 2166 16173363200 "GET /admin/jsi18n/ HTTP/1.1" 200 3342
+INFO 2025-08-29 15:35:49,026 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 35031
+INFO 2025-08-29 15:36:03,012 basehttp 2166 6341865472 "GET /profiles/1 HTTP/1.1" 200 18559
+INFO 2025-08-29 15:36:27,865 basehttp 2166 6341865472 "GET / HTTP/1.1" 200 35031
+INFO 2025-08-29 15:36:36,518 basehttp 2166 6341865472 "GET /recipes/update/28a71988-2ee4-4263-a50b-9ab4f739f0fe/ HTTP/1.1" 200 20545
+INFO 2025-08-29 15:36:43,408 basehttp 2166 6341865472 "GET /recipes/6f904ff2-2106-498b-a26f-e2eff134d6ca/ HTTP/1.1" 200 26164
+INFO 2025-08-29 15:37:56,036 basehttp 2166 6341865472 "POST /recipes/6f904ff2-2106-498b-a26f-e2eff134d6ca/ HTTP/1.1" 302 0
+INFO 2025-08-29 15:37:56,069 basehttp 2166 6341865472 "GET /recipes/6f904ff2-2106-498b-a26f-e2eff134d6ca/ HTTP/1.1" 200 26268
+INFO 2025-08-29 15:38:09,882 basehttp 2166 6341865472 "GET /profiles/1 HTTP/1.1" 200 19089
+INFO 2025-08-29 15:39:37,355 basehttp 2166 6341865472 "GET /recipes/6f904ff2-2106-498b-a26f-e2eff134d6ca/ HTTP/1.1" 200 26193
